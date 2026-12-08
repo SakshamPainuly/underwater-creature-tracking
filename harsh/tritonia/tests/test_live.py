@@ -99,6 +99,19 @@ def test_engine_tracks_one_slug_and_finds_its_clicks():
             eng.stop()
 
 
+
+def test_pick_device_prefers_cuda_then_mps():
+    import types
+    from unittest import mock
+
+    def fake_torch(cuda: bool, mps: bool):
+        return types.SimpleNamespace(cuda=types.SimpleNamespace(is_available=lambda: cuda),
+                                     backends=types.SimpleNamespace(mps=types.SimpleNamespace(is_available=lambda: mps)))
+    for cuda, mps, want in [(True, True, "cuda"), (False, True, "mps"), (False, False, "cpu")]:
+        with mock.patch.dict(sys.modules, {"torch": fake_torch(cuda, mps)}):
+            assert Engine._pick_device() == want, (cuda, mps)
+
+
 if __name__ == "__main__":
     for fn in [v for k, v in dict(globals()).items() if k.startswith("test_")]:
         fn()
