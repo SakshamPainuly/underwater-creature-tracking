@@ -1,0 +1,332 @@
+[
+  {
+    "id": "fusion2012",
+    "reading_url": "https://www.upt.ro/img/files/2016-2017/doctorat/abilitare/ancuti/10_lucrari_reperezentative_Codruta_Ancuti.pdf",
+    "checked_date": "2026-09-22",
+    "status": "online_reading_link_only"
+  },
+  {
+    "id": "retinex2014",
+    "reading_url": "https://xueyangfu.github.io/paper/2014/ICIP/ICIP2014.pdf",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/retinex2014.pdf",
+    "pages": 5,
+    "bytes": 1888781,
+    "sha256": "13eee6072c372e040fafb29735605fdfdd89e3f44c4dfc4099843803d26c3fe4"
+  },
+  {
+    "id": "red2015",
+    "reading_url": "https://www.researchgate.net/publication/268694064_Automatic_Red-Channel_underwater_image_restoration",
+    "checked_date": "2026-09-22",
+    "status": "online_reading_link_only"
+  },
+  {
+    "id": "IBLA2017",
+    "reading_url": "https://escholarship.org/uc/item/07z345gx",
+    "checked_date": "2026-09-22",
+    "status": "online_reading_link_only"
+  },
+  {
+    "id": "haze_lines2017",
+    "reading_url": "https://berman-dana.github.io/UnderwaterColorRestoration/index.html",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/haze_lines2017.pdf",
+    "pages": 12,
+    "bytes": 5924464,
+    "sha256": "74a1636e8d919fe47bca271be3bcd6fe1db023293ce6457eb751fddd56f15dd5"
+  },
+  {
+    "id": "local_color2017",
+    "reading_url": "https://openaccess.thecvf.com/content_cvpr_2017_workshops/w12/html/Ancuti_Locally_Adaptive_Color_CVPR_2017_paper.html",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/local_color2017.pdf",
+    "pages": 9,
+    "bytes": 19766993,
+    "sha256": "d6330448628898918b211ad28c36849c7d95d288e10df5e775d708cdfd7dff99"
+  },
+  {
+    "id": "fusion2018",
+    "reading_url": "https://research.dial.uclouvain.be/entities/publication/a36d0652-c8d0-4b14-8c67-7b136c4e12ba",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/fusion2018.pdf",
+    "pages": 15,
+    "bytes": 33159254,
+    "sha256": "91ba2d545739d5042a0b4c8ad23ebbcfb7d335387cd9b36ad159061ce3b1ad3b"
+  },
+  {
+    "id": "revised_model2018",
+    "reading_url": "https://openaccess.thecvf.com/content_cvpr_2018/html/Akkaynak_A_Revised_Underwater_CVPR_2018_paper.html",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/revised_model2018.pdf",
+    "pages": 10,
+    "bytes": 1646070,
+    "sha256": "40af8a1e1589978bace63542b3d57ac6440b5b0e71854398aa0f44234f97eeee"
+  },
+  {
+    "id": "seathru2019",
+    "reading_url": "https://openaccess.thecvf.com/content_CVPR_2019/papers/Akkaynak_Sea-Thru_A_Method_for_Removing_Water_From_Underwater_Images_CVPR_2019_paper.pdf",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/seathru2019.pdf",
+    "pages": 10,
+    "bytes": 15670162,
+    "sha256": "c676a53a4969b84e5895dc6018c800388b6bf7ffded226b634d8d7d6cb75c54e"
+  },
+  {
+    "id": "UIEB_WaterNet",
+    "reading_url": "https://arxiv.org/abs/1901.05495",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/UIEB_WaterNet.pdf",
+    "pages": 14,
+    "bytes": 9529458,
+    "sha256": "4fac12425de87758b41059a3108c8cad7acc269a21bb35cad1136f033bb060df"
+  },
+  {
+    "id": "UWCNN2020",
+    "reading_url": "https://porikli.com/mysite/pdfs/porikli%202019%20-%20Underwater%20scene%20prior%20inspired%20deep%20underwater%20image%20and%20video%20enhancement.pdf",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/UWCNN2020.pdf",
+    "pages": 11,
+    "bytes": 5522595,
+    "sha256": "1814f6b001572dd564561b4f6205fdf7f898e823f82da0916d24270b962b7066"
+  },
+  {
+    "id": "FUnIE_GAN",
+    "reading_url": "https://arxiv.org/abs/1903.09766",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/FUnIE_GAN.pdf",
+    "pages": 10,
+    "bytes": 2368388,
+    "sha256": "7c959e64ecb0a95fec4d4bc7894f2772b3e517116e9fa7c60b80cf4b934ec4e3"
+  },
+  {
+    "id": "Shallow_UWnet",
+    "reading_url": "https://arxiv.org/abs/2101.02073",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/Shallow_UWnet.pdf",
+    "pages": 5,
+    "bytes": 374374,
+    "sha256": "c3cb92ef9744b47f752ef00ec78198a6646a256f0e23d0d7bcbf500309b08d0c"
+  },
+  {
+    "id": "Ucolor",
+    "reading_url": "https://arxiv.org/abs/2104.13015",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/Ucolor.pdf",
+    "pages": 16,
+    "bytes": 22782258,
+    "sha256": "9ac031257bf230621f35a876ffcb597d781a48eb71f1faebb9b58a4075cd1d3c"
+  },
+  {
+    "id": "Ushape_LSUI",
+    "reading_url": "https://arxiv.org/abs/2111.11843",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/Ushape_LSUI.pdf",
+    "pages": 14,
+    "bytes": 3349462,
+    "sha256": "691abe0ccb1d638dde43ea3b98012caf2879e442b63aa5d56a2bf6d087738eb4"
+  },
+  {
+    "id": "AutoEnhancer2022",
+    "reading_url": "https://openaccess.thecvf.com/content/ACCV2022/papers/Tang_AutoEnhancer_Transformer_on_U-Net_Architecture_search_for_Underwater_Image_Enhancement_ACCV_2022_paper.pdf",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/AutoEnhancer2022.pdf",
+    "pages": 18,
+    "bytes": 1686618,
+    "sha256": "6919e51100a9d32db2ee30aa8dbd8939d290770905fd501472b11d180668fa9b"
+  },
+  {
+    "id": "ACCDF2023",
+    "reading_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.1058019/full",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/ACCDF2023.pdf",
+    "pages": 15,
+    "bytes": 16679351,
+    "sha256": "19412b5d6699d4c701ee5e746e9b8c0582019cdf7a9c5d8400d175e6c763c479"
+  },
+  {
+    "id": "perceptual2020",
+    "reading_url": "https://arxiv.org/abs/2008.09697",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/perceptual2020.pdf",
+    "pages": 21,
+    "bytes": 32575064,
+    "sha256": "134b46a6da5b2bfb103be2a076d0a93ab70a00462f43a57350d89126cca648ad"
+  },
+  {
+    "id": "detection_audit2023",
+    "reading_url": "https://arxiv.org/abs/2311.18814",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/detection_audit2023.pdf",
+    "pages": 17,
+    "bytes": 25545030,
+    "sha256": "317d29919318588dbdd035fbfa1c490e1a70ce7a610b4ab1213bc5f2aea9198b"
+  },
+  {
+    "id": "detection_audit2024",
+    "reading_url": "https://arxiv.org/abs/2411.14626",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/detection_audit2024.pdf",
+    "pages": 16,
+    "bytes": 45525953,
+    "sha256": "be0535c10d71301924e191417f2039b3ebbb24b9d91c3b6df838cb8599854f47"
+  },
+  {
+    "id": "unified2026",
+    "reading_url": "https://www.mdpi.com/2313-433X/12/1/18",
+    "checked_date": "2026-09-22",
+    "status": "online_reading_link_only"
+  },
+  {
+    "id": "augmentation2026",
+    "reading_url": "https://openaccess.thecvf.com/content/WACV2026W/WVAQ/papers/Saleem_Enhancement_as_Augmentation_Improving_Detection_in_Highly_Degraded_Underwater_Images_WACVW_2026_paper.pdf",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/augmentation2026.pdf",
+    "pages": 10,
+    "bytes": 8249202,
+    "sha256": "0abd7bbb5120db8fcf14c7a9cb0bb79d42e2466c031f60ff482a43cf5cf6a4e2"
+  },
+  {
+    "id": "lobster_detection2020",
+    "reading_url": "https://academic.oup.com/icesjms/article/77/4/1308/5637822",
+    "checked_date": "2026-09-22",
+    "status": "online_reading_link_only"
+  },
+  {
+    "id": "LOBSTgER_2026",
+    "reading_url": "https://arxiv.org/abs/2602.05163",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/LOBSTgER_2026.pdf",
+    "pages": 12,
+    "bytes": 24058890,
+    "sha256": "ab0fed04bd14c0815cdff009f425e3a4180c0e8b81d6172085ecff2aac850551"
+  },
+  {
+    "id": "UIE_UnFold2024",
+    "reading_url": "https://arxiv.org/abs/2408.10653",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/UIE_UnFold2024.pdf",
+    "pages": 10,
+    "bytes": 7341077,
+    "sha256": "42ec56fd18c10c8060cac4b24042abbba444c6c978358ac983885e2729ee8f8d"
+  },
+  {
+    "id": "WF_Diff2024",
+    "reading_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zhao_Wavelet-based_Fourier_Information_Interaction_with_Frequency_Diffusion_Adjustment_for_Underwater_CVPR_2024_paper.pdf",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/WF_Diff2024.pdf",
+    "pages": 11,
+    "bytes": 9828539,
+    "sha256": "9cd1e5af7537182ab0636ed7e3101f977f4241adbc353896caa58a1fca0b1253"
+  },
+  {
+    "id": "UVEB2024",
+    "reading_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xie_UVEB_A_Large-scale_Benchmark_and_Baseline_Towards_Real-World_Underwater_Video_CVPR_2024_paper.pdf",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/UVEB2024.pdf",
+    "pages": 10,
+    "bytes": 7136716,
+    "sha256": "bcaa628cff1d1e23e48ed6af2d91f8d45e98560b53830bba6ce1a99899f6036d"
+  },
+  {
+    "id": "UnDIVE2025",
+    "reading_url": "https://openaccess.thecvf.com/content/WACV2025/html/Srinath_UnDIVE_Generalized_Underwater_Video_Enhancement_using_Generative_Priors_WACV_2025_paper.html",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/UnDIVE2025.pdf",
+    "pages": 12,
+    "bytes": 8973098,
+    "sha256": "191b9a0f08dbb9d65684f95b8a519ded7c68ed045885bcecfaadd94b9d1ee144"
+  },
+  {
+    "id": "WWE_UIE2026",
+    "reading_url": "https://openaccess.thecvf.com/content/WACV2026/papers/Cheng_WWE-UIE_A_Wavelet__White_Balance_Efficient_Network_for_Underwater_WACV_2026_paper.pdf",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/WWE_UIE2026.pdf",
+    "pages": 11,
+    "bytes": 3359329,
+    "sha256": "cb0bef90d8dddf008c5bc48feb7165885c8ca567e9dcd78f3799f061be9759a4"
+  },
+  {
+    "id": "pi_SUB2026",
+    "reading_url": "https://arxiv.org/abs/2608.10589",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/pi_SUB2026.pdf",
+    "pages": 13,
+    "bytes": 14355789,
+    "sha256": "c69af8da4e90daf30c8674fbb8f467a7c9bf564c6db7b98b6330cdfda0a7e97c"
+  },
+  {
+    "id": "LPD2026",
+    "reading_url": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1908061/full",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/LPD2026.pdf",
+    "pages": 19,
+    "bytes": 9809474,
+    "sha256": "d15b41dd8706ecc3afe057042947ef6f718cf687b26854bf750dffc1c015f4c5"
+  },
+  {
+    "id": "TPhISH2026",
+    "reading_url": "https://link.springer.com/article/10.1007/s00138-026-01903-z",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/TPhISH2026.pdf",
+    "pages": 17,
+    "bytes": 3403969,
+    "sha256": "f7dd6a0b0bcf4cdf8783114756349c0d35d51f4ccf367865d21cadb8a92064f1"
+  },
+  {
+    "id": "survey2019",
+    "reading_url": "https://arxiv.org/abs/1907.07863",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/survey2019.pdf",
+    "pages": 21,
+    "bytes": 9925350,
+    "sha256": "972c9f1a56e2a2b7d8aaafbb096a234827737176a20d6196a6c252235ddfaf3a"
+  },
+  {
+    "id": "survey2024",
+    "reading_url": "https://arxiv.org/abs/2405.19684",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/survey2024.pdf",
+    "pages": 20,
+    "bytes": 8612034,
+    "sha256": "00663931947d87c37b32cc4859403a21790c9f1ee2880f5ffcdd0a3eaf2c472a"
+  },
+  {
+    "id": "UIF2022",
+    "reading_url": "https://arxiv.org/abs/2205.09392",
+    "checked_date": "2026-09-22",
+    "status": "downloaded_valid_pdf",
+    "local_path": "papers/UIF2022.pdf",
+    "pages": 9,
+    "bytes": 9228315,
+    "sha256": "d53df0c5659b5572385591dc0553d55408c325a5418d173d71367643ca970beb"
+  }
+]

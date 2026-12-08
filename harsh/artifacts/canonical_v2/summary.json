@@ -1,0 +1,86 @@
+{
+  "version": "canonical-v2",
+  "derived_from": "canonical-v1 + annotation-audit-v1 (Claude visual review)",
+  "group_split_and_folds": "unchanged from canonical-v1 (same group -> split/fold assignment)",
+  "rules": [
+    "Assumed negatives kept only where the audit saw no lobster (verdict none).",
+    "Assumed negatives with verdict present/unsure are excluded until boxed.",
+    "Labelled frames with a wrong box (verdict box) are excluded until relabelled.",
+    "Labelled frames with missing boxes (verdict missing) are kept but marked positive_incomplete.",
+    "Unsampled labelled frames are unchanged; the audit suggests many of them are also under-annotated."
+  ],
+  "splits": {
+    "train": {
+      "images": 1371,
+      "groups": 31,
+      "boxes": 4233,
+      "negatives": 94,
+      "known_incomplete": 24
+    },
+    "val": {
+      "images": 281,
+      "groups": 7,
+      "boxes": 547,
+      "negatives": 28,
+      "known_incomplete": 5
+    },
+    "test": {
+      "images": 330,
+      "groups": 7,
+      "boxes": 1733,
+      "negatives": 0,
+      "known_incomplete": 10
+    }
+  },
+  "folds": {
+    "0": {
+      "images": 337,
+      "groups": 8,
+      "boxes": 960,
+      "negatives": 23,
+      "known_incomplete": 7
+    },
+    "1": {
+      "images": 330,
+      "groups": 7,
+      "boxes": 941,
+      "negatives": 32,
+      "known_incomplete": 5
+    },
+    "2": {
+      "images": 311,
+      "groups": 8,
+      "boxes": 964,
+      "negatives": 1,
+      "known_incomplete": 11
+    },
+    "3": {
+      "images": 335,
+      "groups": 7,
+      "boxes": 958,
+      "negatives": 25,
+      "known_incomplete": 3
+    },
+    "4": {
+      "images": 339,
+      "groups": 8,
+      "boxes": 957,
+      "negatives": 41,
+      "known_incomplete": 3
+    }
+  },
+  "excluded": {
+    "total": 123,
+    "by_reason": {
+      "assumed negative; audit verdict 'unsure' - needs boxes": 33,
+      "assumed negative; audit verdict 'present' - needs boxes": 86,
+      "audit found a wrong box - needs relabel": 4
+    },
+    "by_split": {
+      "train": 71,
+      "val": 40,
+      "test": 12
+    }
+  },
+  "content_fingerprint": "b59016bb204ad60ddf6027e0cd09bc489ede7b7526900d9ccadc819987b92ee8"
+}

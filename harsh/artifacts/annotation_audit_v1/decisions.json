@@ -1,0 +1,4330 @@
+{
+ "version": "annotation-audit-v1",
+ "reviewer": "Claude (visual review; not a domain expert)",
+ "reviewed": 331,
+ "of": 331,
+ "method": "Each frame viewed after a 1st-99th percentile per-channel contrast stretch (grey brightest channel for red-lit), with existing labels and the 5-epoch local YOLO model's detections (conf>=0.15) drawn as hints; suspicious regions zoomed. Labelled lobsters from the same deployment used as visual references. Points are approximate lobster centres (normalised x,y); they are not boxes.",
+ "caveats": [
+  "Model hints came from a model trained on a leaky split for 5 epochs; they were used only to direct attention.",
+  "'present' verdicts at medium confidence in 06_HERR_02 rest on banded shapes partly hidden by the bait bag.",
+  "Red-lit 13_CHOR_03 frames are too dark to confirm absence; 'none' there is low confidence.",
+  "Reviewed on 1440-px review copies, not full resolution."
+ ],
+ "summary": {
+  "negative/none": 122,
+  "negative/present": 86,
+  "negative/unsure": 33,
+  "positive/box": 4,
+  "positive/missing": 39,
+  "positive/ok": 41,
+  "positive/unsure": 6
+ },
+ "decisions": [
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_00001",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_00451",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_00901",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_01351",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_01801",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.42,
+     0.59
+    ]
+   ],
+   "note": "Dark elongated segmented shape under the bait bag could be a partly hidden lobster; also a fish left of the bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_02251",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_02701",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_03151",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_03601",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_04051",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.4,
+     0.393
+    ]
+   ],
+   "note": "Banded dark shape at top-left edge of bait bag; possibly a lobster partly under the bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_04501",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_04951",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.524,
+     0.478
+    ]
+   ],
+   "note": "Banded, segmented body right of the bait bag, like the labelled lobsters in this deployment."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_05401",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_05851",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.4,
+     0.345
+    ]
+   ],
+   "note": "Dark banded shape at upper-left of bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_06751",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.369,
+     0.564
+    ]
+   ],
+   "note": "Dark banded body at lower-left of the bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_07201",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.385,
+     0.564
+    ]
+   ],
+   "note": "Dark banded lobster-shaped body lying at lower-left of the bait bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_07651",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_08101",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.38,
+     0.573
+    ]
+   ],
+   "note": "Same banded body at lower-left of bag as in 07201."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_08551",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.383,
+     0.583
+    ]
+   ],
+   "note": "Dark banded shapes at lower-left of bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_09001",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_09451",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.449,
+     0.708
+    ]
+   ],
+   "note": "Banded body with legs directly below the bait bag; a crab sits on top of the bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_09901",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.469,
+     0.694
+    ]
+   ],
+   "note": "Banded body below the bag, same position as 09451."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_10351",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Crab at upper-left of bag; no lobster seen."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_11701",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_12151",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.39,
+     0.667
+    ]
+   ],
+   "note": "Banded lobster-like body at lower-left of the bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_12601",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.41,
+     0.625
+    ]
+   ],
+   "note": "Striped legs/antennae and body just below the bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_13051",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.515,
+     0.799
+    ]
+   ],
+   "note": "Dark elongated banded shape below-right of bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_00001",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.49,
+     0.83
+    ]
+   ],
+   "note": "Dark banded mass below the bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_00451",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_00901",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_01351",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_02251",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_03151",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.638,
+     0.411
+    ]
+   ],
+   "note": "Elongated banded body with antennae up-right of the bag, heading toward it; possible second animal under the bag on the left."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_04051",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.395,
+     0.2
+    ]
+   ],
+   "note": "Dark banded shape above the bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_04501",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_04951",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.39,
+     0.57
+    ]
+   ],
+   "note": "Dark banded shape at left of the bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_05401",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_05851",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_06301",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.422,
+     0.806
+    ]
+   ],
+   "note": "Banded lobster-shaped body with tail below the bag, matching the labelled lobster in GP299683_06301."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_06751",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.41,
+     0.875
+    ]
+   ],
+   "note": "Banded shape near the bottom, below the bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_07201",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.39,
+     0.875
+    ]
+   ],
+   "note": "Striped body near the bottom centre, below the bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_08101",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_08551",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.594,
+     0.569
+    ]
+   ],
+   "note": "Banded dark shape right of the bag."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_09001",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_09451",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.352,
+     0.569
+    ],
+    [
+     0.656,
+     0.542
+    ]
+   ],
+   "note": "Banded shapes either side of the bag."
+  },
+  {
+   "id": "06_HERR_11_CW_20200905_GP100004_00000",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_11_CW_20200905",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Fish feeding at the bait; no lobster seen."
+  },
+  {
+   "id": "06_HERR_11_CW_20200905_GP100004_00599",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_11_CW_20200905",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Fish at the bait."
+  },
+  {
+   "id": "06_HERR_11_CW_20200905_GP100004_01198",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_11_CW_20200905",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_11_CW_20200905_GP100004_02995",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_11_CW_20200905",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Model hit (0.34) is the bait itself."
+  },
+  {
+   "id": "06_HERR_11_CW_20200905_GP100004_06589",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_11_CW_20200905",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Model hits are the bait and fish."
+  },
+  {
+   "id": "06_HERR_11_CW_20200905_GP100004_11980",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_11_CW_20200905",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.648,
+     0.25
+    ]
+   ],
+   "note": "Banded object near the top right; model hit (0.27) is the bait."
+  },
+  {
+   "id": "06_HERR_11_CW_20200905_GP100004_15574",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_11_CW_20200905",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_11_CW_20200905_GP100004_21564",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_11_CW_20200905",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Model hit (0.24) is the bait."
+  },
+  {
+   "id": "06_HERR_11_CW_20200905_GP100004_28752",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_11_CW_20200905",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.55,
+     0.87
+    ]
+   ],
+   "note": "Faint shape in the model box (0.26) right of the bait."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_00000",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.625,
+     0.611
+    ]
+   ],
+   "note": "Lobster with claws above the orange bait bag; other crustacean shapes around the bag."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_01797",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.434,
+     0.68
+    ],
+    [
+     0.656,
+     0.54
+    ]
+   ],
+   "note": "Banded lobster left of the bag (model 0.17) and another up-right."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_02396",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.125,
+     0.68
+    ],
+    [
+     0.68,
+     0.5
+    ],
+    [
+     0.69,
+     0.79
+    ]
+   ],
+   "note": "Several lobsters: one clear at left edge with claws, others around the bag."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_03594",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.5,
+     0.375
+    ],
+    [
+     0.56,
+     0.68
+    ]
+   ],
+   "note": "Lobster above the bag (model 0.17) and another at the bag."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_05990",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.57,
+     0.32
+    ],
+    [
+     0.45,
+     0.72
+    ],
+    [
+     0.53,
+     0.9
+    ]
+   ],
+   "note": "Clear lobster near top centre; more at the bait bag."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_09584",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.453,
+     0.222
+    ],
+    [
+     0.45,
+     0.64
+    ]
+   ],
+   "note": "Clear lobster with claws at upper left-centre; another left of the bag."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_13777",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.648,
+     0.625
+    ],
+    [
+     0.1,
+     0.29
+    ]
+   ],
+   "note": "Lobster right of the bag (model 0.16) and one at the far left."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_14376",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.648,
+     0.625
+    ]
+   ],
+   "note": "Banded lobster up-right of the bag."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_14975",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.625,
+     0.68
+    ]
+   ],
+   "note": "Banded lobster right of the bag."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_17371",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.6,
+     0.76
+    ]
+   ],
+   "note": "Banded body right of the bag."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_17970",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.64,
+     0.757
+    ]
+   ],
+   "note": "Fish swarm at bag; faint banded shape to the right."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_18569",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.69,
+     0.85
+    ],
+    [
+     0.61,
+     0.75
+    ]
+   ],
+   "note": "Banded lobster lower right (model 0.19)."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_19767",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.645,
+     0.66
+    ]
+   ],
+   "note": "Lobster right of the bag (model 0.21)."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_20366",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.625,
+     0.736
+    ]
+   ],
+   "note": "Banded lobster right of the bag."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_20965",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.6,
+     0.667
+    ]
+   ],
+   "note": "Banded lobster up-right of the bag."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_22163",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.586,
+     0.667
+    ]
+   ],
+   "note": "Banded lobster on the right side of the bag."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_22762",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.55,
+     0.86
+    ],
+    [
+     0.77,
+     0.83
+    ]
+   ],
+   "note": "Banded shapes below the bag and to the right."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_23960",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.426,
+     0.597
+    ]
+   ],
+   "note": "Banded lobster up-left of the bag."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_24559",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.46,
+     0.68
+    ]
+   ],
+   "note": "Banded body left of the bag among fish."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_25158",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.44,
+     0.68
+    ]
+   ],
+   "note": "Banded body left of the bag among fish."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_25757",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.53,
+     0.78
+    ]
+   ],
+   "note": "Fish around the bag; possible banded body at lower left of the bag."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_26955",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.52,
+     0.71
+    ]
+   ],
+   "note": "Banded lobster against the bag (model 0.20)."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_27554",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.52,
+     0.81
+    ],
+    [
+     0.61,
+     0.94
+    ]
+   ],
+   "note": "Lobster at the bag (model 0.17) and crustacean below it."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_28153",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.5,
+     0.82
+    ],
+    [
+     0.66,
+     0.88
+    ]
+   ],
+   "note": "Banded lobsters left and right of the bag."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_29351",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.48,
+     0.78
+    ],
+    [
+     0.65,
+     0.86
+    ]
+   ],
+   "note": "Banded lobster left of the bag and another lower right (model 0.19)."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_29950",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.65,
+     0.96
+    ]
+   ],
+   "note": "Fish around the bag; banded shape at the bottom edge."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_30549",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.49,
+     0.76
+    ]
+   ],
+   "note": "Banded lobster left of the bag."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_31747",
+   "kind": "negative",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [],
+   "note": "Fish around the bag; no clear lobster."
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_00000",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": "Red-lit, very low contrast; labelled lobsters in this deployment are faint dark smudges, so absence cannot be confirmed."
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_00899",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_01798",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.43,
+     0.3
+    ]
+   ],
+   "note": "Elongated dark shape upper-left of the bait, similar to labelled lobsters here."
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_07192",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_09889",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_10788",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_11687",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.37,
+     0.4
+    ]
+   ],
+   "note": "Dark smudge in the model box (0.21) left of the bait."
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_13485",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_14384",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_15283",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_17081",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_17980",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_21576",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_22475",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.53,
+     0.43
+    ]
+   ],
+   "note": "Dark curved shape below the bait."
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_23374",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_29667",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.475,
+     0.4
+    ]
+   ],
+   "note": "Dark elongated body below-left of the bait, similar in look to labelled lobsters in this deployment."
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_31465",
+   "kind": "negative",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.45,
+     0.45
+    ]
+   ],
+   "note": "Dark elongated shape left of and below the bait."
+  },
+  {
+   "id": "18_ALRA_10_CW_20220623_GP050063_01798",
+   "kind": "negative",
+   "split": "train",
+   "group": "18_ALRA_10_CW_20220623",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.49,
+     0.25
+    ]
+   ],
+   "note": "Segmented crustacean with walking legs beside the bait (model 0.50)."
+  },
+  {
+   "id": "18_ALRA_12_CW_20220623_GP069667_14384",
+   "kind": "negative",
+   "split": "train",
+   "group": "18_ALRA_12_CW_20220623",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.47,
+     0.24
+    ],
+    [
+     0.25,
+     0.45
+    ]
+   ],
+   "note": "Clear lobster at the bait with banded tail; second banded lobster on the left (model 0.17)."
+  },
+  {
+   "id": "19_SUB1_03_CW_20220621_GP081811_11687",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_03_CW_20220621",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.58,
+     0.6
+    ]
+   ],
+   "note": "Banded tail/body at the bait (model 0.25)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_00000",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_00899",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_01798",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_02697",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_03596",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_04495",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_05394",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_06293",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_07192",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_08091",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_08990",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_09889",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_10788",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_11687",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_12586",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_13485",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_14384",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_15283",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_16182",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_17081",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_17980",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_18879",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_19778",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_20677",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_21576",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_22475",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_23374",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_24273",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_25172",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_26071",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_26970",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_29667",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_31465",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene, no animals visible (reviewed at reduced size)."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_00000",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_00899",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_03596",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.55,
+     0.86
+    ]
+   ],
+   "note": "Clear banded lobster at bottom centre (model 0.30)."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_05394",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_07192",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_08091",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_09889",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_10788",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_11687",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_13485",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_15283",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_16182",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_17081",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_17980",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_18879",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_19778",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_20677",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_21576",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_22475",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_23374",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_25172",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_26071",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_27869",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_28768",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_29667",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_31465",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Static scene around the bait; no animals visible."
+  },
+  {
+   "id": "19_SUB2_07_CW_20220622_GP020288_00000",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_SUB2_07_CW_20220622",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_SUB2_07_CW_20220622_GP020288_00899",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_SUB2_07_CW_20220622",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_SUB2_07_CW_20220622_GP020288_03596",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_SUB2_07_CW_20220622",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.585,
+     0.52
+    ]
+   ],
+   "note": "Banded lobster against the right side of the bait (zoomed)."
+  },
+  {
+   "id": "19_SUB2_07_CW_20220622_GP020288_17081",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_SUB2_07_CW_20220622",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.568,
+     0.65
+    ]
+   ],
+   "note": "Banded tail below-right of the bait."
+  },
+  {
+   "id": "19_SUB2_07_CW_20220622_GP020288_18879",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_SUB2_07_CW_20220622",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.518,
+     0.67
+    ]
+   ],
+   "note": "Banded body below the bait."
+  },
+  {
+   "id": "19_SUB2_07_CW_20220622_GP020288_22475",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_SUB2_07_CW_20220622",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.512,
+     0.65
+    ]
+   ],
+   "note": "Faint banding below the bait."
+  },
+  {
+   "id": "19_SUB2_07_CW_20220622_GP020288_24273",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_SUB2_07_CW_20220622",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.562,
+     0.49
+    ]
+   ],
+   "note": "Banded body right of the bait."
+  },
+  {
+   "id": "19_SUB2_07_CW_20220622_GP020288_25172",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_SUB2_07_CW_20220622",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.523,
+     0.67
+    ]
+   ],
+   "note": "Clear banded tail below the bait."
+  },
+  {
+   "id": "19_SUB2_07_CW_20220622_GP020288_26970",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_SUB2_07_CW_20220622",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.5,
+     0.61
+    ]
+   ],
+   "note": "Banded body below-left of the bait."
+  },
+  {
+   "id": "19_SUB2_07_CW_20220622_GP020288_28768",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_SUB2_07_CW_20220622",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.557,
+     0.56
+    ]
+   ],
+   "note": "Banded tail right-below of the bait."
+  },
+  {
+   "id": "19_SUB2_07_CW_20220622_GP020288_30566",
+   "kind": "negative",
+   "split": "val",
+   "group": "19_SUB2_07_CW_20220622",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.613,
+     0.49
+    ]
+   ],
+   "note": "Clear lobster with legs right of the bait."
+  },
+  {
+   "id": "21_MACK_12_BW_20220815_GP070027_05990",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_12_BW_20220815",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": "Dense fish swarm over the bait hides the seabed; no lobster seen."
+  },
+  {
+   "id": "21_MACK_12_BW_20220815_GP070027_06589",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_12_BW_20220815",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": "Dense fish swarm over the bait hides the seabed; no lobster seen."
+  },
+  {
+   "id": "21_MACK_12_BW_20220815_GP070027_07188",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_12_BW_20220815",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": "Dense fish swarm over the bait hides the seabed; no lobster seen."
+  },
+  {
+   "id": "21_MACK_12_BW_20220815_GP070027_11980",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_12_BW_20220815",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": "Dense fish swarm over the bait hides the seabed; no lobster seen."
+  },
+  {
+   "id": "21_MACK_12_BW_20220815_GP070027_14376",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_12_BW_20220815",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": "Dense fish swarm over the bait hides the seabed; no lobster seen."
+  },
+  {
+   "id": "21_MACK_12_BW_20220815_GP070027_14975",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_12_BW_20220815",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": "Dense fish swarm over the bait hides the seabed; no lobster seen."
+  },
+  {
+   "id": "21_MACK_12_BW_20220815_GP070027_19168",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_12_BW_20220815",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": "Dense fish swarm over the bait hides the seabed; no lobster seen."
+  },
+  {
+   "id": "21_MACK_12_BW_20220815_GP070027_25158",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_12_BW_20220815",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": "Dense fish swarm over the bait hides the seabed; no lobster seen."
+  },
+  {
+   "id": "21_MACK_12_BW_20220815_GP070027_26356",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_12_BW_20220815",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": "Dense fish swarm over the bait hides the seabed; no lobster seen."
+  },
+  {
+   "id": "21_MACK_12_BW_20220815_GP070027_31148",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_12_BW_20220815",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": "Dense fish swarm over the bait hides the seabed; no lobster seen."
+  },
+  {
+   "id": "21_MACK_12_BW_20220815_GP070027_31747",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_12_BW_20220815",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": "Dense fish swarm over the bait hides the seabed; no lobster seen."
+  },
+  {
+   "id": "06_HERR_08_CW_20200903_GP120003_01351",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_08_CW_20200903",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.53,
+     0.62
+    ]
+   ],
+   "note": "Banded lobster tail beside the mesh bait bag; labelled frames in this deployment box the same spot."
+  },
+  {
+   "id": "06_HERR_08_CW_20200903_GP120003_02251",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_08_CW_20200903",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.52,
+     0.77
+    ]
+   ],
+   "note": "Banded body right of the bait bag."
+  },
+  {
+   "id": "06_HERR_08_CW_20200903_GP120003_02701",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_08_CW_20200903",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.53,
+     0.7
+    ]
+   ],
+   "note": "Banded lobster on the bait bag."
+  },
+  {
+   "id": "06_HERR_08_CW_20200903_GP120003_05851",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_08_CW_20200903",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.58,
+     0.73
+    ]
+   ],
+   "note": "Clear banded tail up-right of the bag."
+  },
+  {
+   "id": "06_HERR_08_CW_20200903_GP120003_07201",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_08_CW_20200903",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.55,
+     0.64
+    ]
+   ],
+   "note": "Banded tail right of the bag."
+  },
+  {
+   "id": "06_HERR_08_CW_20200903_GP120003_07651",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_08_CW_20200903",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.52,
+     0.61
+    ]
+   ],
+   "note": "Banded tail above the bag."
+  },
+  {
+   "id": "06_HERR_08_CW_20200903_GP120003_08101",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_08_CW_20200903",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.51,
+     0.64
+    ]
+   ],
+   "note": "Clear banded tail above the bag."
+  },
+  {
+   "id": "06_HERR_08_CW_20200903_GP130003_04051",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_08_CW_20200903",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.57,
+     0.64
+    ],
+    [
+     0.64,
+     0.67
+    ]
+   ],
+   "note": "Two banded lobsters right of the bag."
+  },
+  {
+   "id": "06_HERR_08_CW_20200903_GP130003_08101",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_08_CW_20200903",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [],
+   "note": "Only the bait bag and fish clearly visible."
+  },
+  {
+   "id": "06_HERR_08_CW_20200903_GP130003_08551",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_08_CW_20200903",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [],
+   "note": "Only the bait bag and fish clearly visible."
+  },
+  {
+   "id": "06_HERR_10_CW_20200905_GP113167_03151",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_10_CW_20200905",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [],
+   "note": "Fish on the bait; mesh bag pattern can look banded."
+  },
+  {
+   "id": "06_HERR_10_CW_20200905_GP113167_04951",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_10_CW_20200905",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.48,
+     0.67
+    ]
+   ],
+   "note": "Orange banded shape at the bait; could be the mesh bag."
+  },
+  {
+   "id": "06_HERR_10_CW_20200905_GP113167_06751",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_10_CW_20200905",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.51,
+     0.67
+    ]
+   ],
+   "note": "Orange banded shape at the bait; could be the mesh bag."
+  },
+  {
+   "id": "06_HERR_10_CW_20200905_GP113167_07651",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_10_CW_20200905",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.5,
+     0.67
+    ]
+   ],
+   "note": "Possible banded body at the bait among fish."
+  },
+  {
+   "id": "06_HERR_10_CW_20200905_GP113167_08101",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_10_CW_20200905",
+   "verdict": "none",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_10_CW_20200905_GP113167_08551",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_10_CW_20200905",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.47,
+     0.66
+    ]
+   ],
+   "note": "Banded crustacean at the bait (model 0.21)."
+  },
+  {
+   "id": "06_HERR_10_CW_20200905_GP113167_09901",
+   "kind": "negative",
+   "split": "val",
+   "group": "06_HERR_10_CW_20200905",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.48,
+     0.67
+    ]
+   ],
+   "note": "Orange banded shape at the bait."
+  },
+  {
+   "id": "21_SUB6_07_BW_20220812_GP041647_00000",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_SUB6_07_BW_20220812",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.56,
+     0.46
+    ]
+   ],
+   "note": "Lobster body below the orange bait among fish."
+  },
+  {
+   "id": "21_SUB6_07_BW_20220812_GP041647_00599",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_SUB6_07_BW_20220812",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.54,
+     0.5
+    ]
+   ],
+   "note": "Banded lobster below the bait."
+  },
+  {
+   "id": "21_SUB6_07_BW_20220812_GP041647_02396",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_SUB6_07_BW_20220812",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.54,
+     0.52
+    ]
+   ],
+   "note": "Clear lobster with claws below-left of the bait."
+  },
+  {
+   "id": "21_SUB6_07_BW_20220812_GP041647_03594",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_SUB6_07_BW_20220812",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.63,
+     0.09
+    ],
+    [
+     0.54,
+     0.5
+    ]
+   ],
+   "note": "Lobster at the top (model 0.60) and another below the bait; the 0.30 box is rocks."
+  },
+  {
+   "id": "21_SUB6_07_BW_20220812_GP041647_06589",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_SUB6_07_BW_20220812",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.64,
+     0.1
+    ],
+    [
+     0.54,
+     0.51
+    ]
+   ],
+   "note": "Lobster at the top (model 0.20) and one below the bait."
+  },
+  {
+   "id": "21_SUB6_07_BW_20220812_GP041647_11980",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_SUB6_07_BW_20220812",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.59,
+     0.36
+    ]
+   ],
+   "note": "Lobster partly under the bait."
+  },
+  {
+   "id": "21_SUB6_07_BW_20220812_GP041647_13777",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_SUB6_07_BW_20220812",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.48,
+     0.23
+    ],
+    [
+     0.77,
+     0.33
+    ]
+   ],
+   "note": "Lobsters left of the bait and on the right."
+  },
+  {
+   "id": "21_MACK_09_BW_20220815_GP051706_00000",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_09_BW_20220815",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Bait and seabed only; small orange object is bait."
+  },
+  {
+   "id": "21_MACK_09_BW_20220815_GP051706_01797",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_09_BW_20220815",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Bait and seabed only; small orange object is bait."
+  },
+  {
+   "id": "21_MACK_09_BW_20220815_GP051706_09584",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_09_BW_20220815",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Bait and seabed only; small orange object is bait."
+  },
+  {
+   "id": "21_MACK_09_BW_20220815_GP051706_14975",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_09_BW_20220815",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Bait and seabed only; small orange object is bait."
+  },
+  {
+   "id": "21_MACK_09_BW_20220815_GP051706_17970",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_09_BW_20220815",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Bait and seabed only; small orange object is bait."
+  },
+  {
+   "id": "21_MACK_09_BW_20220815_GP051706_23361",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_09_BW_20220815",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Bait and seabed only; small orange object is bait."
+  },
+  {
+   "id": "21_MACK_09_BW_20220815_GP051706_27554",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_09_BW_20220815",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Bait and seabed only; small orange object is bait."
+  },
+  {
+   "id": "21_MACK_09_BW_20220815_GP051706_31148",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_MACK_09_BW_20220815",
+   "verdict": "none",
+   "confidence": "medium",
+   "points": [],
+   "note": "Bait and seabed only; small orange object is bait."
+  },
+  {
+   "id": "18_ALHE_01_CW_20220607_GP071807_00000",
+   "kind": "negative",
+   "split": "val",
+   "group": "18_ALHE_01_CW_20220607",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.53,
+     0.6
+    ]
+   ],
+   "note": "Clear banded lobster at the bait (model 0.26); right model box is a rock."
+  },
+  {
+   "id": "18_ALHE_01_CW_20220607_GP071807_00899",
+   "kind": "negative",
+   "split": "val",
+   "group": "18_ALHE_01_CW_20220607",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.48,
+     0.5
+    ],
+    [
+     0.37,
+     0.86
+    ]
+   ],
+   "note": "Two clear lobsters: at the bait and lower-left."
+  },
+  {
+   "id": "18_ALHE_01_CW_20220607_GP071807_01798",
+   "kind": "negative",
+   "split": "val",
+   "group": "18_ALHE_01_CW_20220607",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.55,
+     0.63
+    ]
+   ],
+   "note": "Clear banded lobster at the bait."
+  },
+  {
+   "id": "18_ALHE_01_CW_20220607_GP071807_15283",
+   "kind": "negative",
+   "split": "val",
+   "group": "18_ALHE_01_CW_20220607",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.54,
+     0.57
+    ]
+   ],
+   "note": "Clear lobster at the bait (model 0.27)."
+  },
+  {
+   "id": "18_ALHE_01_CW_20220607_GP071807_25172",
+   "kind": "negative",
+   "split": "val",
+   "group": "18_ALHE_01_CW_20220607",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.56,
+     0.73
+    ]
+   ],
+   "note": "Clear banded lobster at the bait."
+  },
+  {
+   "id": "18_ALHE_01_CW_20220607_GP071807_26071",
+   "kind": "negative",
+   "split": "val",
+   "group": "18_ALHE_01_CW_20220607",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.55,
+     0.62
+    ]
+   ],
+   "note": "Clear lobster above the bait."
+  },
+  {
+   "id": "21_MACK_07_BW_20220812_GP029676_05391",
+   "kind": "negative",
+   "split": "val",
+   "group": "21_MACK_07_BW_20220812",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.34,
+     0.35
+    ],
+    [
+     0.08,
+     0.45
+    ]
+   ],
+   "note": "Banded lobster left of the bait (model 0.16); another at the far left."
+  },
+  {
+   "id": "21_MACK_07_BW_20220812_GP029676_08386",
+   "kind": "negative",
+   "split": "val",
+   "group": "21_MACK_07_BW_20220812",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.4,
+     0.21
+    ],
+    [
+     0.08,
+     0.35
+    ]
+   ],
+   "note": "Banded lobster at the bait at top; another at far left."
+  },
+  {
+   "id": "21_MACK_07_BW_20220812_GP029676_09584",
+   "kind": "negative",
+   "split": "val",
+   "group": "21_MACK_07_BW_20220812",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.36,
+     0.36
+    ],
+    [
+     0.51,
+     0.15
+    ],
+    [
+     0.08,
+     0.37
+    ]
+   ],
+   "note": "Several banded lobsters around the bait."
+  },
+  {
+   "id": "21_MACK_07_BW_20220812_GP029676_10782",
+   "kind": "negative",
+   "split": "val",
+   "group": "21_MACK_07_BW_20220812",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.46,
+     0.12
+    ],
+    [
+     0.18,
+     0.48
+    ],
+    [
+     0.56,
+     0.31
+    ]
+   ],
+   "note": "Lobster at top (model 0.36) plus others."
+  },
+  {
+   "id": "21_MACK_07_BW_20220812_GP029676_11980",
+   "kind": "negative",
+   "split": "val",
+   "group": "21_MACK_07_BW_20220812",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [],
+   "note": "Sediment cloud covers the bait area; large fish visible."
+  },
+  {
+   "id": "18_ALWH_03_CW_20220607_GP060518_09889",
+   "kind": "negative",
+   "split": "test",
+   "group": "18_ALWH_03_CW_20220607",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.55,
+     0.64
+    ]
+   ],
+   "note": "Clear lobster at the bait (model 0.49); left model box is a flatfish."
+  },
+  {
+   "id": "18_ALWH_03_CW_20220607_GP060518_23374",
+   "kind": "negative",
+   "split": "test",
+   "group": "18_ALWH_03_CW_20220607",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.54,
+     0.67
+    ]
+   ],
+   "note": "Clear lobster under the bait (model 0.71); top box is a flatfish."
+  },
+  {
+   "id": "18_ALWH_03_CW_20220607_GP060518_24273",
+   "kind": "negative",
+   "split": "test",
+   "group": "18_ALWH_03_CW_20220607",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.48,
+     0.75
+    ]
+   ],
+   "note": "Clear lobster at the bait (model 0.67)."
+  },
+  {
+   "id": "18_ALWH_03_CW_20220607_GP060518_26071",
+   "kind": "negative",
+   "split": "test",
+   "group": "18_ALWH_03_CW_20220607",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.51,
+     0.75
+    ]
+   ],
+   "note": "Clear lobster at the bait (model 0.56); left box is a flatfish."
+  },
+  {
+   "id": "19_SUB1_02_CW_20220615_GP038236_11687",
+   "kind": "negative",
+   "split": "test",
+   "group": "19_SUB1_02_CW_20220615",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.47,
+     0.42
+    ]
+   ],
+   "note": "Dark lobster with claws at the bait."
+  },
+  {
+   "id": "19_SUB1_02_CW_20220615_GP038236_14384",
+   "kind": "negative",
+   "split": "test",
+   "group": "19_SUB1_02_CW_20220615",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.46,
+     0.43
+    ]
+   ],
+   "note": "Lobster with long antennae at the bait."
+  },
+  {
+   "id": "19_SUB1_02_CW_20220615_GP038236_21576",
+   "kind": "negative",
+   "split": "test",
+   "group": "19_SUB1_02_CW_20220615",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.48,
+     0.4
+    ]
+   ],
+   "note": "Dark lobster with claw at the bait."
+  },
+  {
+   "id": "19_SUB1_02_CW_20220615_GP038236_27869",
+   "kind": "negative",
+   "split": "test",
+   "group": "19_SUB1_02_CW_20220615",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.42,
+     0.43
+    ]
+   ],
+   "note": "Lobster with antennae at the bait."
+  },
+  {
+   "id": "19_SUB1_09_CW_20220627_GP081638_00000",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_09_CW_20220627",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.49,
+     0.28
+    ]
+   ],
+   "note": "Banded lobster at the bait."
+  },
+  {
+   "id": "19_SUB1_09_CW_20220627_GP081638_01798",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_09_CW_20220627",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.47,
+     0.33
+    ]
+   ],
+   "note": "Banded lobster left of the bait."
+  },
+  {
+   "id": "19_SUB1_09_CW_20220627_GP081638_02697",
+   "kind": "negative",
+   "split": "train",
+   "group": "19_SUB1_09_CW_20220627",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.49,
+     0.34
+    ]
+   ],
+   "note": "Banded lobster at the bait."
+  },
+  {
+   "id": "21_SUB6_09_BW_20220815_GP061825_05391",
+   "kind": "negative",
+   "split": "train",
+   "group": "21_SUB6_09_BW_20220815",
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.62,
+     0.88
+    ]
+   ],
+   "note": "Lobster at bottom right near the line; fish at the bait."
+  },
+  {
+   "id": "18_ALRA_08_CW_20220616_GP060048_00000",
+   "kind": "negative",
+   "split": "test",
+   "group": "18_ALRA_08_CW_20220616",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.53,
+     0.53
+    ],
+    [
+     0.45,
+     0.21
+    ],
+    [
+     0.4,
+     0.92
+    ]
+   ],
+   "note": "Three clear lobsters: at the bait, above it, and at the bottom."
+  },
+  {
+   "id": "18_ALRA_08_CW_20220616_GP060048_04495",
+   "kind": "negative",
+   "split": "test",
+   "group": "18_ALRA_08_CW_20220616",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.44,
+     0.3
+    ],
+    [
+     0.55,
+     0.04
+    ]
+   ],
+   "note": "Clear lobster on the bait and one at the top edge."
+  },
+  {
+   "id": "18_ALRA_08_CW_20220616_GP060048_20677",
+   "kind": "negative",
+   "split": "test",
+   "group": "18_ALRA_08_CW_20220616",
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.4,
+     0.33
+    ],
+    [
+     0.51,
+     0.18
+    ]
+   ],
+   "note": "Two clear lobsters on the bait."
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP299683_06301",
+   "kind": "positive",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_02_CW_20200901_GP309683_03601",
+   "kind": "positive",
+   "split": "train",
+   "group": "06_HERR_02_CW_20200901",
+   "verdict": "ok",
+   "confidence": "low",
+   "points": [],
+   "note": "Box on the bait bag edge; lobster faint."
+  },
+  {
+   "id": "06_HERR_04_CW_20200902_GP089565_00901",
+   "kind": "positive",
+   "split": "train",
+   "group": "06_HERR_04_CW_20200902",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": "Second box (upper left) is a dark blurred shape."
+  },
+  {
+   "id": "06_HERR_04_CW_20200902_GP089565_13951",
+   "kind": "positive",
+   "split": "train",
+   "group": "06_HERR_04_CW_20200902",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_05_CW_20200902_GP100255_06751",
+   "kind": "positive",
+   "split": "train",
+   "group": "06_HERR_05_CW_20200902",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.24,
+     0.88
+    ]
+   ],
+   "note": "Lobster at bottom centre (model 0.44) is not labelled."
+  },
+  {
+   "id": "06_HERR_05_CW_20200902_GP100255_07651",
+   "kind": "positive",
+   "split": "train",
+   "group": "06_HERR_05_CW_20200902",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.31,
+     0.32
+    ],
+    [
+     0.65,
+     0.58
+    ]
+   ],
+   "note": "Lobster on the bait (model 0.54) and one centre-right (model 0.83) are not labelled."
+  },
+  {
+   "id": "06_HERR_11_CW_20200905_GP100004_04193",
+   "kind": "positive",
+   "split": "train",
+   "group": "06_HERR_11_CW_20200905",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_11_CW_20200905_GP100004_14975",
+   "kind": "positive",
+   "split": "train",
+   "group": "06_HERR_11_CW_20200905",
+   "verdict": "ok",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_08386",
+   "kind": "positive",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.29,
+     0.85
+    ]
+   ],
+   "note": "Lobster at the orange bait is not labelled."
+  },
+  {
+   "id": "06_HERR_12_BW_20200906_GP128224_10183",
+   "kind": "positive",
+   "split": "train",
+   "group": "06_HERR_12_BW_20200906",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.62,
+     0.78
+    ]
+   ],
+   "note": "Lobster at the orange bait (model 0.19) is not labelled."
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_20677",
+   "kind": "positive",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [],
+   "note": "Red-lit; labelled objects barely visible."
+  },
+  {
+   "id": "13_CHOR_03_AW_20210803_GP199637_30566",
+   "kind": "positive",
+   "split": "train",
+   "group": "13_CHOR_03_AW_20210803",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [],
+   "note": "Red-lit; model hits a second dark shape left."
+  },
+  {
+   "id": "13_SHRI_10_BW_20210809_GP100296_17081",
+   "kind": "positive",
+   "split": "train",
+   "group": "13_SHRI_10_BW_20210809",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [],
+   "note": "Red-lit; small left box and model top box ambiguous."
+  },
+  {
+   "id": "13_SHRI_10_BW_20210809_GP100296_25172",
+   "kind": "positive",
+   "split": "train",
+   "group": "13_SHRI_10_BW_20210809",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [],
+   "note": "Red-lit; top-right box sits on a bright patch."
+  },
+  {
+   "id": "16_HERR_01_CW_20220509_GP141792scene00301",
+   "kind": "positive",
+   "split": "train",
+   "group": "16_HERR_01_CW_20220509",
+   "verdict": "ok",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "16_HERR_01_CW_20220509_GP141792scene18601",
+   "kind": "positive",
+   "split": "train",
+   "group": "16_HERR_01_CW_20220509",
+   "verdict": "ok",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "18_ALRA_02_CW_20220607_GP070086_00000",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_02_CW_20220607",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.13,
+     0.18
+    ]
+   ],
+   "note": "Lobster at upper left (model 0.56) is not labelled; middle box looks too small for the lobster."
+  },
+  {
+   "id": "18_ALRA_02_CW_20220607_GP070086_23374",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_02_CW_20220607",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.17,
+     0.68
+    ],
+    [
+     0.62,
+     0.31
+    ],
+    [
+     0.63,
+     0.96
+    ]
+   ],
+   "note": "Three lobsters found by the model (0.77, 0.45, 0.60) are not labelled."
+  },
+  {
+   "id": "18_ALRA_04_CW_20220608_GP051808_10788",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_04_CW_20220608",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.63,
+     0.11
+    ],
+    [
+     0.97,
+     0.12
+    ]
+   ],
+   "note": "Lobster at upper right edge (model 0.23) and at the right box area appear only partly labelled; top-right lobster has no box."
+  },
+  {
+   "id": "18_ALRA_04_CW_20220608_GP051808_12586",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_04_CW_20220608",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.59,
+     0.1
+    ],
+    [
+     0.69,
+     0.56
+    ]
+   ],
+   "note": "Lobsters at top (model 0.87) and right of bait (model 0.85) are not labelled."
+  },
+  {
+   "id": "18_ALRA_05_CW_20220608_GP050283_02697",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_05_CW_20220608",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "18_ALRA_05_CW_20220608_GP050283_04495",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_05_CW_20220608",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.52,
+     0.52
+    ]
+   ],
+   "note": "Lobster at the bait (model 0.20) is not labelled."
+  },
+  {
+   "id": "18_ALRA_06_CW_20220613_GP061690_23374",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_06_CW_20220613",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.31,
+     0.53
+    ],
+    [
+     0.57,
+     0.73
+    ]
+   ],
+   "note": "Two clear lobsters (model 0.92, 0.80) are not labelled."
+  },
+  {
+   "id": "18_ALRA_06_CW_20220613_GP061690_25172",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_06_CW_20220613",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.23,
+     0.7
+    ]
+   ],
+   "note": "Lobster at lower left (model 0.77) is not labelled; one box is split oddly."
+  },
+  {
+   "id": "18_ALRA_07_CW_20220613_GP050284_09889",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_07_CW_20220613",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.62,
+     0.53
+    ],
+    [
+     0.87,
+     0.35
+    ]
+   ],
+   "note": "Two clear lobsters (model 0.94, 0.75) are not labelled."
+  },
+  {
+   "id": "18_ALRA_07_CW_20220613_GP050284_29667",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_07_CW_20220613",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.73,
+     0.32
+    ],
+    [
+     0.34,
+     0.68
+    ]
+   ],
+   "note": "Two clear lobsters (model 0.79, 0.87) are not labelled."
+  },
+  {
+   "id": "18_ALRA_09_CW_20220623_GP071637_08990",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_09_CW_20220623",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.55,
+     0.62
+    ]
+   ],
+   "note": "Lobster below the bait is not labelled."
+  },
+  {
+   "id": "18_ALRA_09_CW_20220623_GP071637_10788",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_09_CW_20220623",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.55,
+     0.47
+    ]
+   ],
+   "note": "Lobster below the bait is not labelled."
+  },
+  {
+   "id": "18_ALRA_10_CW_20220623_GP050063_14384",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_10_CW_20220623",
+   "verdict": "ok",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "18_ALRA_10_CW_20220623_GP050063_23374",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_10_CW_20220623",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.42,
+     0.12
+    ]
+   ],
+   "note": "Lobster at the bait (top) not boxed; the upper box sits on an empty spot."
+  },
+  {
+   "id": "18_ALRA_12_CW_20220623_GP069667_05394",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_12_CW_20220623",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.73,
+     0.8
+    ],
+    [
+     0.51,
+     0.34
+    ]
+   ],
+   "note": "Lobsters at the bait and lower centre (model 0.35) are not labelled."
+  },
+  {
+   "id": "18_ALRA_12_CW_20220623_GP069667_16182",
+   "kind": "positive",
+   "split": "train",
+   "group": "18_ALRA_12_CW_20220623",
+   "verdict": "ok",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_HERR_05_CW_20220621_GP070520_15283",
+   "kind": "positive",
+   "split": "train",
+   "group": "19_HERR_05_CW_20220621",
+   "verdict": "ok",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_HERR_05_CW_20220621_GP070520_18879",
+   "kind": "positive",
+   "split": "train",
+   "group": "19_HERR_05_CW_20220621",
+   "verdict": "ok",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_HERR_08_CW_20220622_GP030521_02697",
+   "kind": "positive",
+   "split": "train",
+   "group": "19_HERR_08_CW_20220622",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_HERR_08_CW_20220622_GP030521_14384",
+   "kind": "positive",
+   "split": "train",
+   "group": "19_HERR_08_CW_20220622",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.89,
+     0.65
+    ]
+   ],
+   "note": "Red-lit; faint shape right (model 0.41) may be unlabelled."
+  },
+  {
+   "id": "19_HERR_10_CW_20220627_GP080093_19778",
+   "kind": "positive",
+   "split": "train",
+   "group": "19_HERR_10_CW_20220627",
+   "verdict": "ok",
+   "confidence": "high",
+   "points": [],
+   "note": "All visible lobsters boxed; one unclear box at the top-right edge."
+  },
+  {
+   "id": "19_HERR_10_CW_20220627_GP080093_24273",
+   "kind": "positive",
+   "split": "train",
+   "group": "19_HERR_10_CW_20220627",
+   "verdict": "ok",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_SUB1_03_CW_20220621_GP081811_03596",
+   "kind": "positive",
+   "split": "train",
+   "group": "19_SUB1_03_CW_20220621",
+   "verdict": "ok",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_SUB1_03_CW_20220621_GP081811_30566",
+   "kind": "positive",
+   "split": "train",
+   "group": "19_SUB1_03_CW_20220621",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.79,
+     0.81
+    ]
+   ],
+   "note": "Possible third lobster below the right box (model 0.19)."
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_27869",
+   "kind": "positive",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_SUB1_04_CW_20220621_GP060001_30566",
+   "kind": "positive",
+   "split": "train",
+   "group": "19_SUB1_04_CW_20220621",
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [],
+   "note": "Red-lit; box at the bait, little visible."
+  },
+  {
+   "id": "19_SUB1_09_CW_20220627_GP081638_08091",
+   "kind": "positive",
+   "split": "train",
+   "group": "19_SUB1_09_CW_20220627",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": "Model also hits a shape at the top (0.15)."
+  },
+  {
+   "id": "19_SUB1_09_CW_20220627_GP081638_15283",
+   "kind": "positive",
+   "split": "train",
+   "group": "19_SUB1_09_CW_20220627",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.44,
+     0.37
+    ]
+   ],
+   "note": "Lobster left of the bait (model 0.24) is not labelled."
+  },
+  {
+   "id": "21_MACK_09_BW_20220815_GP051706_04792",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_MACK_09_BW_20220815",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "21_MACK_09_BW_20220815_GP051706_16173",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_MACK_09_BW_20220815",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "21_MACK_10_BW_20220815_GP050526_16772",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_MACK_10_BW_20220815",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": "Dense scene; nearly all model hits coincide with boxes."
+  },
+  {
+   "id": "21_MACK_10_BW_20220815_GP050526_21564",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_MACK_10_BW_20220815",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "21_MACK_12_BW_20220815_GP070027_16173",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_MACK_12_BW_20220815",
+   "verdict": "ok",
+   "confidence": "low",
+   "points": [],
+   "note": "Box in the fish swarm; nothing else visible."
+  },
+  {
+   "id": "21_MACK_12_BW_20220815_GP070027_19767",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_MACK_12_BW_20220815",
+   "verdict": "ok",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "21_SUB6_03_BW_20220810_GP111645_07188",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_SUB6_03_BW_20220810",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.39,
+     0.75
+    ],
+    [
+     0.76,
+     0.67
+    ],
+    [
+     0.52,
+     0.93
+    ],
+    [
+     0.8,
+     0.85
+    ]
+   ],
+   "note": "Several dark lobster shapes detected by the model (0.70, 0.66, 0.52, 0.76) have no box."
+  },
+  {
+   "id": "21_SUB6_03_BW_20220810_GP111645_14376",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_SUB6_03_BW_20220810",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.62,
+     0.5
+    ],
+    [
+     0.82,
+     0.45
+    ],
+    [
+     0.13,
+     0.52
+    ],
+    [
+     0.58,
+     0.89
+    ],
+    [
+     0.79,
+     0.63
+    ]
+   ],
+   "note": "Several lobster shapes detected by the model (0.38-0.71) have no box."
+  },
+  {
+   "id": "21_SUB6_04_BW_20220810_GP040299_14975",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_SUB6_04_BW_20220810",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "21_SUB6_04_BW_20220810_GP040299_22163",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_SUB6_04_BW_20220810",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.87,
+     0.72
+    ]
+   ],
+   "note": "Lobster at lower right (model 0.75) has no box."
+  },
+  {
+   "id": "21_SUB6_07_BW_20220812_GP041647_11381",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_SUB6_07_BW_20220812",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": "Model 0.21 box at lower left is rocks."
+  },
+  {
+   "id": "21_SUB6_07_BW_20220812_GP041647_29351",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_SUB6_07_BW_20220812",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.57,
+     0.7
+    ]
+   ],
+   "note": "Lobster lower right (model 0.25) has no box."
+  },
+  {
+   "id": "21_SUB6_08_BW_20220812_GP030301_04792",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_SUB6_08_BW_20220812",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "21_SUB6_08_BW_20220812_GP030301_28153",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_SUB6_08_BW_20220812",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "21_SUB6_09_BW_20220815_GP061825_06589",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_SUB6_09_BW_20220815",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.55,
+     0.92
+    ]
+   ],
+   "note": "Lobster below the bait (model 0.38) has no box."
+  },
+  {
+   "id": "21_SUB6_09_BW_20220815_GP061825_29351",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_SUB6_09_BW_20220815",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "21_SUB6_10_BW_20220815_GP080026_01198",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_SUB6_10_BW_20220815",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "21_SUB6_10_BW_20220815_GP080026_09584",
+   "kind": "positive",
+   "split": "train",
+   "group": "21_SUB6_10_BW_20220815",
+   "verdict": "ok",
+   "confidence": "low",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "13_SHRI_11_BW_20210811_GP150260_20677",
+   "kind": "positive",
+   "split": "test",
+   "group": "13_SHRI_11_BW_20210811",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.68,
+     0.16
+    ]
+   ],
+   "note": "Red-lit; lobster at top right (model 0.50) has no box."
+  },
+  {
+   "id": "13_SHRI_11_BW_20210811_GP150260_26071",
+   "kind": "positive",
+   "split": "test",
+   "group": "13_SHRI_11_BW_20210811",
+   "verdict": "missing",
+   "confidence": "low",
+   "points": [
+    [
+     0.81,
+     0.36
+    ]
+   ],
+   "note": "Red-lit; shape right of the bait (model 0.20) has no box."
+  },
+  {
+   "id": "13_SHRI_12_BW_20210811_GP040066_28768",
+   "kind": "positive",
+   "split": "test",
+   "group": "13_SHRI_12_BW_20210811",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.84,
+     0.89
+    ],
+    [
+     0.33,
+     0.62
+    ],
+    [
+     0.77,
+     0.39
+    ]
+   ],
+   "note": "Several clear lobsters (model 0.93, 0.76, 0.69) have no box."
+  },
+  {
+   "id": "13_SHRI_12_BW_20210811_GP050066_16182",
+   "kind": "positive",
+   "split": "test",
+   "group": "13_SHRI_12_BW_20210811",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.92,
+     0.5
+    ],
+    [
+     0.78,
+     0.72
+    ],
+    [
+     0.33,
+     0.7
+    ]
+   ],
+   "note": "Lobsters at right (0.68 x2) and lower left have no box."
+  },
+  {
+   "id": "18_ALRA_08_CW_20220616_GP060048_05394",
+   "kind": "positive",
+   "split": "test",
+   "group": "18_ALRA_08_CW_20220616",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.84,
+     0.95
+    ]
+   ],
+   "note": "Lobster at bottom right is not labelled."
+  },
+  {
+   "id": "18_ALRA_08_CW_20220616_GP060048_17081",
+   "kind": "positive",
+   "split": "test",
+   "group": "18_ALRA_08_CW_20220616",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.38,
+     0.28
+    ]
+   ],
+   "note": "Clear lobster on the bait is not labelled."
+  },
+  {
+   "id": "18_ALRA_11_CW_20220608_GP059661_24273",
+   "kind": "positive",
+   "split": "test",
+   "group": "18_ALRA_11_CW_20220608",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.29,
+     0.43
+    ],
+    [
+     0.69,
+     0.64
+    ],
+    [
+     0.18,
+     0.9
+    ]
+   ],
+   "note": "Three clear lobsters (model 0.58, 0.89, 0.77) are not labelled."
+  },
+  {
+   "id": "18_ALRA_11_CW_20220608_GP059661_27869",
+   "kind": "positive",
+   "split": "test",
+   "group": "18_ALRA_11_CW_20220608",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.27,
+     0.62
+    ],
+    [
+     0.66,
+     0.6
+    ]
+   ],
+   "note": "Two clear lobsters (model 0.68, 0.74) are not labelled."
+  },
+  {
+   "id": "18_ALWH_03_CW_20220607_GP060518_13485",
+   "kind": "positive",
+   "split": "test",
+   "group": "18_ALWH_03_CW_20220607",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.72,
+     0.28
+    ]
+   ],
+   "note": "Clear lobster at upper right (model 0.63) is not labelled."
+  },
+  {
+   "id": "18_ALWH_03_CW_20220607_GP060518_30566",
+   "kind": "positive",
+   "split": "test",
+   "group": "18_ALWH_03_CW_20220607",
+   "verdict": "box",
+   "confidence": "medium",
+   "points": [],
+   "note": "Some boxes cover only part of the lobster (the one below the bait)."
+  },
+  {
+   "id": "19_SUB1_02_CW_20220615_GP038236_04495",
+   "kind": "positive",
+   "split": "test",
+   "group": "19_SUB1_02_CW_20220615",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_SUB1_02_CW_20220615_GP038236_16182",
+   "kind": "positive",
+   "split": "test",
+   "group": "19_SUB1_02_CW_20220615",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "21_MACK_11_BW_20220815_GP071731_00000",
+   "kind": "positive",
+   "split": "test",
+   "group": "21_MACK_11_BW_20220815",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": "Most model hits match boxes; dense scene."
+  },
+  {
+   "id": "21_MACK_11_BW_20220815_GP071731_05990",
+   "kind": "positive",
+   "split": "test",
+   "group": "21_MACK_11_BW_20220815",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.68,
+     0.68
+    ],
+    [
+     0.79,
+     0.29
+    ]
+   ],
+   "note": "Lobsters right (model 0.71) and top-right (0.42) have no box."
+  },
+  {
+   "id": "06_HERR_08_CW_20200903_GP120003_03151",
+   "kind": "positive",
+   "split": "val",
+   "group": "06_HERR_08_CW_20200903",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.54,
+     0.67
+    ]
+   ],
+   "note": "Box covers part of the area; a second banded lobster left of the bag is not boxed."
+  },
+  {
+   "id": "06_HERR_08_CW_20200903_GP130003_00901",
+   "kind": "positive",
+   "split": "val",
+   "group": "06_HERR_08_CW_20200903",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.62,
+     0.67
+    ]
+   ],
+   "note": "Second banded lobster right of the bag has no box."
+  },
+  {
+   "id": "06_HERR_10_CW_20200905_GP113167_13501",
+   "kind": "positive",
+   "split": "val",
+   "group": "06_HERR_10_CW_20200905",
+   "verdict": "ok",
+   "confidence": "low",
+   "points": [],
+   "note": "Small boxes at far left/right are hard to verify."
+  },
+  {
+   "id": "06_HERR_10_CW_20200905_GP123167_03151",
+   "kind": "positive",
+   "split": "val",
+   "group": "06_HERR_10_CW_20200905",
+   "verdict": "ok",
+   "confidence": "low",
+   "points": [],
+   "note": "Small boxes at top and right edge are hard to verify."
+  },
+  {
+   "id": "18_ALHE_01_CW_20220607_GP071807_19778",
+   "kind": "positive",
+   "split": "val",
+   "group": "18_ALHE_01_CW_20220607",
+   "verdict": "ok",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "18_ALHE_01_CW_20220607_GP071807_27869",
+   "kind": "positive",
+   "split": "val",
+   "group": "18_ALHE_01_CW_20220607",
+   "verdict": "ok",
+   "confidence": "high",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_02697",
+   "kind": "positive",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "box",
+   "confidence": "low",
+   "points": [],
+   "note": "Box sits on empty seabed beside the bait; no lobster visible."
+  },
+  {
+   "id": "19_BESU_01_CW_20220615_GP039664_30566",
+   "kind": "positive",
+   "split": "val",
+   "group": "19_BESU_01_CW_20220615",
+   "verdict": "box",
+   "confidence": "low",
+   "points": [
+    [
+     0.53,
+     0.35
+    ]
+   ],
+   "note": "Only box is a tiny one at the bottom-left corner; no lobster visible there."
+  },
+  {
+   "id": "19_SUB2_07_CW_20220622_GP020288_16182",
+   "kind": "positive",
+   "split": "val",
+   "group": "19_SUB2_07_CW_20220622",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "19_SUB2_07_CW_20220622_GP020288_23374",
+   "kind": "positive",
+   "split": "val",
+   "group": "19_SUB2_07_CW_20220622",
+   "verdict": "box",
+   "confidence": "medium",
+   "points": [
+    [
+     0.55,
+     0.55
+    ]
+   ],
+   "note": "Only box is on the camera rig at top right; a banded lobster below the bait has no box."
+  },
+  {
+   "id": "21_MACK_07_BW_20220812_GP029676_11381",
+   "kind": "positive",
+   "split": "val",
+   "group": "21_MACK_07_BW_20220812",
+   "verdict": "ok",
+   "confidence": "medium",
+   "points": [],
+   "note": ""
+  },
+  {
+   "id": "21_MACK_07_BW_20220812_GP029676_15574",
+   "kind": "positive",
+   "split": "val",
+   "group": "21_MACK_07_BW_20220812",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.17,
+     0.68
+    ]
+   ],
+   "note": "Lobster at lower left (model 0.50) has no box."
+  },
+  {
+   "id": "21_SUB6_11_BW_20220815_GP041826_14975",
+   "kind": "positive",
+   "split": "val",
+   "group": "21_SUB6_11_BW_20220815",
+   "verdict": "missing",
+   "confidence": "high",
+   "points": [
+    [
+     0.56,
+     0.86
+    ]
+   ],
+   "note": "Lobster below the bait (model 0.53) has no box."
+  },
+  {
+   "id": "21_SUB6_11_BW_20220815_GP041826_23361",
+   "kind": "positive",
+   "split": "val",
+   "group": "21_SUB6_11_BW_20220815",
+   "verdict": "missing",
+   "confidence": "medium",
+   "points": [
+    [
+     0.36,
+     0.84
+    ]
+   ],
+   "note": "Lobster at bottom (model 0.28) has no box."
+  }
+ ]
+}
