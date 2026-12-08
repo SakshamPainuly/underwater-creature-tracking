@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeepSight Live</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: the live video fills the left; a control and readout column sits on the right. */
+:root{
+  --bg:#0A1820; --panel:#10232D; --panel-2:#16303C; --line:#21404D; --fg:#E3EEF1; --muted:#8EA8B2;
+  --cerata:#F39A4E; --stripe:#6CC4F2; --ok:#4CC38A; --bad:#FF6B6F; --warn:#E2B93B;
+  --f-display:"Bricolage Grotesque","Avenir Next",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans",system-ui,sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);font:15px/1.45 var(--f-body)}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--stripe);outline-offset:2px}
+.app{display:grid;grid-template-rows:auto minmax(0,1fr);height:100%}
+.view{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:0}
+.tabs{display:flex;gap:4px;margin-left:8px;border:1px solid var(--line);border-radius:9px;padding:3px;background:var(--bg)}
+.tabs button{border:0;background:none;padding:5px 12px;border-radius:6px;cursor:pointer;color:var(--muted);font-weight:500;font-size:14px}
+.tabs button[aria-selected=true]{background:var(--panel-2);color:var(--fg);box-shadow:inset 0 0 0 1px var(--line)}
+.tabs button:hover{color:var(--fg)}
+/* Lobster tab */
+.stage.lob-stage{place-items:stretch;overflow-y:auto;align-content:start;gap:12px}
+.panels{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:start}
+.panels figure{margin:0;display:grid;gap:6px}
+.panels img{width:100%;max-height:calc(100vh - 160px);object-fit:contain;border-radius:8px;background:#000}
+.panels figcaption{font:500 12px var(--f-mono);color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}
+.panels figcaption b{color:var(--fg)}
+.stage.lob-stage .empty{justify-self:center;align-self:center;margin-top:20vh}
+.legend{font-size:12px;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border:2px solid #00E5A0;border-radius:2px;vertical-align:-2px;margin-right:5px}
+.legend i.gt{border-color:#FFB000;border-style:dashed}
+.busy{position:absolute;right:24px;top:24px;font:500 12px var(--f-mono);background:rgba(5,15,21,.85);border:1px solid var(--line);padding:5px 10px;border-radius:6px}
+.callout{font-size:12.5px;line-height:1.45;border:1px solid var(--line);border-left:3px solid var(--stripe);border-radius:8px;padding:8px 10px;background:var(--panel-2)}
+.callout.warn{border-left-color:var(--warn)}
+.callout.bad{border-left-color:var(--bad)}
+.callout p{margin:0}
+.callout strong{color:var(--fg)}
+.pick{display:grid;grid-template-columns:auto 1fr auto;gap:6px}
+.seg.five{grid-template-columns:repeat(5,1fr)}
+.seg.species{grid-template-columns:repeat(auto-fit,minmax(0,1fr))}
+.seg.species button{padding:7px 6px;font-size:13.5px}
+.stats.four{grid-template-columns:repeat(4,1fr)}
+.stats.four .stat{padding:6px 8px}
+.stat.agree b{color:var(--ok)} .stat.extra b{color:var(--bad)} .stat.missed b{color:var(--warn)}
+.ok-line{font-size:12px;color:var(--ok)} .warn-line{font-size:12px;color:var(--warn)}
+table.dets{width:100%;border-collapse:collapse;font:12px var(--f-mono);font-variant-numeric:tabular-nums}
+table.dets th,table.dets td{padding:5px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+table.dets th{color:var(--muted);font-weight:500;position:sticky;top:0;background:#050f15}
+table.dets th:first-child,table.dets td:first-child{text-align:left}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
+details.lim summary{cursor:pointer;font:500 11px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+details.lim ul{margin:8px 0 0;padding-left:18px;display:grid;gap:6px;font-size:12px;color:var(--muted)}
+.pre-toggle{display:flex;gap:10px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.pre-toggle input{appearance:none;flex:none;width:34px;height:20px;border-radius:10px;background:var(--panel-2);border:1px solid var(--line);position:relative;cursor:pointer;margin:0;transition:background .15s}
+.pre-toggle input::after{content:"";position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:var(--muted);transition:transform .15s,background .15s}
+.pre-toggle input:checked{background:var(--stripe);border-color:var(--stripe)}
+.pre-toggle input:checked::after{transform:translateX(14px);background:var(--bg)}
+.pre-toggle input:disabled{opacity:.4;cursor:not-allowed}
+.pre-toggle span{display:grid;font-size:13px}
+.pre-toggle small{color:var(--muted);font-size:12px}
+.pre-toggle.off{cursor:not-allowed;opacity:.7}
+.pill{font:500 11px var(--f-mono);color:var(--bg);background:var(--stripe);border-radius:4px;padding:1px 6px}
+.upload{position:relative;overflow:hidden;text-align:center}
+.upload input{position:absolute;inset:0;opacity:0;cursor:pointer}
+header{grid-column:1/-1;display:flex;align-items:center;gap:14px;padding:10px 18px;border-bottom:1px solid var(--line);background:var(--panel)}
+h1{font:700 18px var(--f-display);margin:0;white-space:nowrap}
+.sub{color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.live{display:inline-flex;align-items:center;gap:6px;font:500 12px var(--f-mono);color:var(--muted);margin-left:auto}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--muted)}
+.live.on i{background:var(--bad);box-shadow:0 0 0 4px rgba(255,107,111,.2)}
+.stage{position:relative;display:grid;place-items:center;padding:14px;min-height:0;background:#050f15}
+.stage img{max-width:100%;max-height:100%;border-radius:8px;display:block;background:#000}
+.overlay{position:absolute;left:24px;top:24px;display:flex;gap:8px;flex-wrap:wrap}
+.tag{font:500 12px var(--f-mono);background:rgba(5,15,21,.78);border:1px solid var(--line);padding:4px 9px;border-radius:6px}
+.big-on{position:absolute;right:24px;top:24px;background:rgba(5,15,21,.8);border:1px solid var(--line);border-radius:10px;padding:8px 14px;text-align:right}
+.big-on b{display:block;font:700 40px/1 var(--f-display);color:var(--cerata);font-variant-numeric:tabular-nums}
+.big-on span{font-size:12px;color:var(--muted)}
+.empty{color:var(--muted);text-align:center;max-width:46ch}
+aside{border-left:1px solid var(--line);background:var(--panel);overflow-y:auto;padding:14px;display:grid;gap:14px;align-content:start}
+.sec{display:grid;gap:8px}
+.sec h2{font:500 11px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+select,.btn{background:var(--panel-2);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+select{width:100%}
+.btn{cursor:pointer;font-weight:500}
+.btn:hover{border-color:var(--muted)}
+.btn.primary{background:var(--cerata);color:#1b0f05;border-color:var(--cerata);font-weight:600}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row .grow{flex:1}
+input[type=range]{width:100%;accent-color:var(--cerata)}
+.lab{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+.lab b{color:var(--fg);font:500 13px var(--f-mono)}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--panel-2);padding:6px 4px;cursor:pointer;font-size:13px;color:var(--muted)}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--fg);color:var(--bg);font-weight:600}
+.toggles{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.toggles label{display:flex;gap:7px;align-items:center;font-size:13px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.toggles input{accent-color:var(--cerata)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.stat{border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.stat b{display:block;font:700 22px var(--f-display);font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;color:var(--muted)}
+.stat.found b{color:var(--ok)}
+svg text{fill:var(--muted);font:10px var(--f-mono)}
+.note{font-size:12px;color:var(--muted)}
+.kbd{font:11px var(--f-mono);border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 4px}
+.err{color:var(--bad);font-size:13px}
+@media (max-width:900px){.app{height:auto}.view{grid-template-columns:1fr}aside{border-left:0}header{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><ellipse cx="13" cy="15" rx="10" ry="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><g stroke="var(--cerata)" stroke-width="2" stroke-linecap="round"><path d="M7 11.5l-1.5-4"/><path d="M10.5 10.8l-.6-4.3"/><path d="M14 10.8l.6-4.3"/><path d="M17.5 11.5l1.5-4"/></g></svg>
+    <h1>DeepSight</h1>
+    <nav class="tabs" role="tablist" aria-label="Detector">
+      <button role="tab" id="tab-slug" data-view="slug" aria-selected="true" aria-controls="view-slug">Sea slug · live tracking</button>
+      <button role="tab" id="tab-lobster" data-view="lobster" aria-selected="false" aria-controls="view-lobster">Image detector</button>
+    </nav>
+    <span class="sub" id="model-line"></span>
+    <span class="live" id="live"><i></i><span id="live-txt">PAUSED</span></span>
+  </header>
+
+  <div class="view" id="view-slug" role="tabpanel" aria-labelledby="tab-slug">
+
+  <section class="stage" id="stage">
+    <img id="video" alt="Live video with the model's tracks drawn on it">
+    <div class="overlay"><span class="tag" id="t-time">–</span><span class="tag" id="t-step">–</span></div>
+    <div class="big-on"><b id="on-screen">0</b><span>slugs tracked now</span></div>
+  </section>
+
+  <aside>
+    <div class="sec">
+      <h2>Clip</h2>
+      <select id="video-sel" aria-label="Clip"></select>
+      <div class="row">
+        <button class="btn primary grow" id="play">▶ Play</button>
+        <button class="btn" id="step" title="One tracked frame (→)">Step ▸</button>
+        <button class="btn" id="restart" title="Back to the start">⟲</button>
+      </div>
+      <input type="range" id="seek" min="0" max="1" value="0" aria-label="Position in clip">
+      <div class="lab"><span>Position</span><b id="pos">–</b></div>
+    </div>
+
+    <div class="sec">
+      <h2>Tracking</h2>
+      <div class="lab"><span>Look at the video every</span></div>
+      <div class="seg" id="fstep" role="group" aria-label="Frame step">
+        <button data-v="1">1 s</button><button data-v="5">5 s (as scored)</button><button data-v="10">10 s</button>
+      </div>
+      <div class="lab"><label for="conf">Confidence threshold</label><b id="conf-v"></b></div>
+      <input type="range" id="conf" min="0.05" max="0.8" step="0.05">
+      <div class="lab"><label for="fps">Playback speed (tracked frames / s)</label><b id="fps-v"></b></div>
+      <input type="range" id="fps" min="1" max="30" step="1">
+    </div>
+
+    <div class="sec">
+      <h2>Show</h2>
+      <div class="toggles">
+        <label><input type="checkbox" id="show_boxes"> Boxes</label>
+        <label><input type="checkbox" id="show_ids"> Track IDs</label>
+        <label><input type="checkbox" id="show_trails"> Trails</label>
+        <label><input type="checkbox" id="show_raw"> All detections</label>
+        <label id="lbl-labels"><input type="checkbox" id="show_labels"> Clicked slugs</label>
+        <label><input type="checkbox" id="plain"> Plain video</label>
+      </div>
+    </div>
+
+    <div class="sec">
+      <h2>Live numbers</h2>
+      <div class="stats">
+        <div class="stat"><b id="s-tracks">0</b><span>track IDs so far</span></div>
+        <div class="stat"><b id="s-raw">0</b><span>raw detections this frame</span></div>
+        <div class="stat found" id="st-found"><b id="s-found">–</b><span>clicked slugs found (this clip)</span></div>
+        <div class="stat"><b id="s-now">–</b><span>found / clicked in this frame</span></div>
+        <div class="stat"><b id="s-ms">–</b><span>ms per frame (model)</span></div>
+        <div class="stat"><b id="s-fps">–</b><span>tracked frames / s</span></div>
+      </div>
+      <div id="spark" aria-label="Slugs tracked over time"></div>
+    </div>
+
+    <div class="sec">
+      <button class="btn" id="snap">Save snapshot</button>
+      <p class="note" id="msg"></p>
+      <p class="err" id="err" hidden></p>
+      <p class="note"><span class="kbd">Space</span> play/pause · <span class="kbd">→</span> step · <span class="kbd">F</span> full-screen video. One video frame is one second of real time; "5 s" is how the model was scored.</p>
+    </div>
+  </aside>
+  </div>
+
+  <div class="view" id="view-lobster" role="tabpanel" aria-labelledby="tab-lobster" hidden>
+    <section class="stage lob-stage" id="lob-stage">
+      <p class="empty" id="lob-empty">Loading the lobster detector…</p>
+      <div class="panels" id="lob-panels"></div>
+      <div class="legend" id="lob-legend" hidden><span><i></i>prediction</span><span><i class="gt"></i>ground truth (dashed)</span></div>
+      <div class="callout" id="lob-image-note" hidden></div>
+      <div class="table-wrap" id="lob-table" hidden></div>
+      <span class="busy" id="lob-busy" hidden>Detecting…</span>
+    </section>
+
+    <aside>
+      <div class="sec" id="lob-species-sec" hidden>
+        <h2>Species</h2>
+        <div class="seg species" id="lob-species" role="group" aria-label="Species"></div>
+      </div>
+
+      <div class="sec">
+        <h2>Model</h2>
+        <select id="lob-model" aria-label="Detector model"></select>
+        <p class="note" id="lob-model-desc"></p>
+        <p class="note" id="lob-model-scores"></p>
+        <label class="lab" for="lob-compare"><span>Compare side by side with</span></label>
+        <select id="lob-compare"></select>
+      </div>
+
+      <div class="sec">
+        <h2>Image</h2>
+        <select id="lob-source" aria-label="Image source"></select>
+        <div class="callout" id="lob-source-note"></div>
+        <div class="pick">
+          <button class="btn" id="lob-prev" title="Previous image (←)">‹</button>
+          <select id="lob-image" aria-label="Image"></select>
+          <button class="btn" id="lob-next" title="Next image (→)">›</button>
+        </div>
+        <label class="pre-toggle" id="lob-pre-wrap"><input type="checkbox" id="lob-pre" role="switch"><span><b>Preprocessed image</b><small id="lob-pre-note"></small></span></label>
+        <label class="btn upload">Upload your own image…<input type="file" id="lob-file" accept=".png,.jpg,.jpeg,.bmp,.tif,.tiff"></label>
+        <div class="callout bad" id="lob-heldout" hidden></div>
+      </div>
+
+      <div class="sec">
+        <h2>Detection settings</h2>
+        <button class="btn" id="lob-reset" title="Put every slider back to its validated value for this model">Reset to sweet spot</button>
+        <div class="lab"><label for="lob-conf">Confidence threshold</label><b id="lob-conf-v"></b></div>
+        <input type="range" id="lob-conf" min="0.01" max="0.99" step="0.01">
+        <div class="lab"><label for="lob-iou">NMS IoU</label><b id="lob-iou-v"></b></div>
+        <input type="range" id="lob-iou" min="0.1" max="0.95" step="0.05">
+        <div class="lab"><span>Inference size (px)</span></div>
+        <div class="seg five" id="lob-imgsz" role="group" aria-label="Inference size"></div>
+        <div id="lob-match-wrap">
+          <div class="lab"><label for="lob-match">Match IoU (vs. labels)</label><b id="lob-match-v"></b></div>
+          <input type="range" id="lob-match" min="0.1" max="0.95" step="0.05">
+        </div>
+        <p class="note" id="lob-match-note" hidden></p>
+        <div class="toggles">
+          <label><input type="checkbox" id="lob-show-conf" checked> Confidence labels</label>
+          <label><input type="checkbox" id="lob-show-truth" checked> Labelled boxes</label>
+        </div>
+        <p id="lob-sweet"></p>
+      </div>
+
+      <div class="sec">
+        <h2>This image only</h2>
+        <div class="stats four">
+          <div class="stat"><b id="lob-n">–</b><span>detected</span></div>
+          <div class="stat agree"><b id="lob-agree">–</b><span>agree</span></div>
+          <div class="stat extra"><b id="lob-extra">–</b><span>extra</span></div>
+          <div class="stat missed"><b id="lob-missed">–</b><span>missed</span></div>
+        </div>
+        <div id="lob-bars" aria-label="Confidence per detection"></div>
+        <p class="note">Counts describe one image. They are not precision or recall: no accuracy score is computed here.</p>
+      </div>
+
+      <div class="sec">
+        <div class="row">
+          <button class="btn grow" id="lob-csv" disabled>Detections CSV</button>
+          <button class="btn grow" id="lob-yolo" disabled>YOLO labels .txt</button>
+        </div>
+        <p class="err" id="lob-err" hidden></p>
+        <details class="lim"><summary>What this cannot tell you</summary><ul id="lob-limits"></ul></details>
+        <p class="note"><span class="kbd">←</span> <span class="kbd">→</span> previous / next image. Models come from the team bundles in tritonia/live/detector.</p>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<script>
+"use strict";
+const $ = (s) => document.querySelector(s);
+let S = null, lastVideo = "", dragging = false, currentView = "slug";
+
+async function api(path, body) {
+  const r = await fetch(path, { method: body === undefined ? "GET" : "POST", headers: { "Content-Type": "application/json" }, body: body === undefined ? undefined : JSON.stringify(body) });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) { showErr(j.error || `Request failed (${r.status})`); throw new Error(j.error); }
+  return j;
+}
+function showErr(t) { const e = $("#err"); e.textContent = t; e.hidden = !t; }
+const set = (o) => api("/api/control", o).then(poll).catch(() => {});
+const clipStart = (name) => { const m = name.match(/_f(\d+)\.mp4$/); return m ? +m[1] : 0; };
+const hms = (s) => `${Math.floor(s / 3600)}:${String(Math.floor(s / 60) % 60).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+const nice = (v) => { const m = v.match(/DEP_(\d{4})(\d{2})(\d{2})_OHT_(\d+)_(\w+?)_f/); return m ? `${+m[3]} ${["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][+m[2]]} ${m[1]} · tank ${m[4]} ${m[5]}` : v; };
+
+function spark(hist) {
+  const W = 300, H = 70, el = $("#spark");
+  if (!hist.length) { el.innerHTML = ""; return; }
+  const mx = Math.max(4, ...hist.map((h) => h[1])), n = hist.length;
+  const X = (i) => 4 + (i / Math.max(1, n - 1)) * (W - 8), Y = (v) => H - 14 - (v / mx) * (H - 22);
+  const d = hist.map((h, i) => `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(h[1]).toFixed(1)}`).join("");
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%"><path d="${d}L${X(n - 1)},${H - 14}L4,${H - 14}Z" fill="var(--cerata)" opacity=".15"/><path d="${d}" fill="none" stroke="var(--cerata)" stroke-width="1.8"/><text x="4" y="${H - 2}">slugs tracked, last ${n} frames</text><text x="${W - 4}" y="10" text-anchor="end">max ${mx}</text></svg>`;
+}
+
+function render(j) {
+  S = j; const s = j.settings, st = j.stats;
+  if (currentView === "slug") $("#model-line").textContent = `${j.weights} · ${j.device.toUpperCase()}`;
+  const sel = $("#video-sel");
+  if (sel.options.length !== j.videos.length) sel.innerHTML = j.videos.map((v) => `<option value="${v}">${nice(v)}</option>`).join("");
+  sel.value = s.video;
+  if (!j.videos.length) showErr("No clips found. Put .mp4 files in tritonia/unlabelled_results/local/live_demo/.");
+  else if (st.error) showErr(st.error); else showErr("");
+  $("#play").textContent = s.playing ? "❚❚ Pause" : "▶ Play";
+  $("#live").classList.toggle("on", s.playing); $("#live-txt").textContent = s.playing ? "LIVE" : "PAUSED";
+  document.querySelectorAll("#fstep button").forEach((b) => b.setAttribute("aria-pressed", +b.dataset.v === s.frame_step));
+  if (document.activeElement !== $("#conf")) $("#conf").value = s.conf;
+  if (document.activeElement !== $("#fps")) $("#fps").value = s.max_fps;
+  $("#conf-v").textContent = s.conf.toFixed(2); $("#fps-v").textContent = s.max_fps;
+  for (const k of ["show_boxes", "show_ids", "show_trails", "show_raw", "show_labels"]) $("#" + k).checked = s[k];
+  $("#plain").checked = !s.show_boxes && !s.show_ids && !s.show_trails && !s.show_raw && !s.show_labels;
+  if (!dragging) { $("#seek").max = Math.max(1, st.n_frames - 1); $("#seek").value = st.frame; }
+  const real = clipStart(s.video) + st.frame;
+  $("#pos").textContent = `${hms(st.frame)} of ${hms(st.n_frames)}`;
+  $("#t-time").textContent = `Footage time ${hms(real)}`;
+  $("#t-step").textContent = `1 frame every ${s.frame_step} s · conf ≥ ${s.conf.toFixed(2)}`;
+  $("#on-screen").textContent = st.on_screen;
+  $("#s-tracks").textContent = st.tracks_total; $("#s-raw").textContent = st.raw_dets;
+  const hasLabels = st.labelled_total > 0 || st.labelled_now > 0;
+  $("#lbl-labels").hidden = !hasLabels && !s.video.includes("20240626");
+  $("#s-found").textContent = st.labelled_total ? `${Math.round(100 * st.found_total / st.labelled_total)}%` : "no clicks";
+  $("#s-now").textContent = st.labelled_now ? `${st.found_now} / ${st.labelled_now}` : "–";
+  $("#s-ms").textContent = st.infer_ms ? Math.round(st.infer_ms) : "–";
+  $("#s-fps").textContent = st.fps ? st.fps.toFixed(1) : "–";
+  spark(st.history);
+  if (s.video !== lastVideo) { lastVideo = s.video; $("#msg").textContent = ""; }
+}
+async function poll() { try { render(await api("/api/state")); } catch { /* shown by api() */ } }
+
+$("#play").onclick = () => set({ playing: !S.settings.playing });
+$("#step").onclick = () => api("/api/step", {}).then(poll);
+$("#restart").onclick = () => api("/api/seek", { frame: 0 }).then(poll);
+$("#video-sel").onchange = (e) => set({ video: e.target.value, playing: false });
+$("#fstep").onclick = (e) => { const b = e.target.closest("button"); if (b) set({ frame_step: +b.dataset.v }); };
+$("#conf").onchange = (e) => set({ conf: +e.target.value });
+$("#conf").oninput = (e) => ($("#conf-v").textContent = (+e.target.value).toFixed(2));
+$("#fps").onchange = (e) => set({ max_fps: +e.target.value });
+$("#fps").oninput = (e) => ($("#fps-v").textContent = e.target.value);
+for (const k of ["show_boxes", "show_ids", "show_trails", "show_raw", "show_labels"]) $("#" + k).onchange = (e) => set({ [k]: e.target.checked });
+$("#plain").onchange = (e) => { const on = !e.target.checked; set({ show_boxes: on, show_ids: on, show_trails: on, show_raw: false, show_labels: on }); };
+$("#seek").oninput = () => (dragging = true);
+$("#seek").onchange = (e) => { dragging = false; api("/api/seek", { frame: +e.target.value }).then(poll); };
+$("#snap").onclick = async () => { try { const j = await api("/api/snapshot", {}); $("#msg").textContent = `Saved ${j.path.split("/").slice(-2).join("/")}`; } catch { /* shown */ } };
+document.addEventListener("keydown", (e) => {
+  if (currentView !== "slug") return;
+  if (e.target.matches("select,input[type=range]") && e.key !== " ") return;
+  if (e.key === " ") { e.preventDefault(); $("#play").click(); }
+  if (e.key === "ArrowRight") $("#step").click();
+  if (e.key.toLowerCase() === "f") { const st = $("#stage"); document.fullscreenElement ? document.exitFullscreen() : st.requestFullscreen?.().catch(() => {}); }
+});
+/* Frames are fetched one at a time; the last good frame stays on screen until the next has loaded. */
+let shownFrame = -1;
+async function frameLoop() {
+  try {
+    const r = await fetch(`/frame.jpg?after=${shownFrame}`, { cache: "no-store" });
+    const n = +(r.headers.get("X-Frame-No") || -1);
+    if (r.status === 200 && n !== shownFrame) {
+      const url = URL.createObjectURL(await r.blob());
+      const img = $("#video"), old = img.src;
+      img.onload = () => { if (old.startsWith("blob:")) URL.revokeObjectURL(old); };
+      img.src = url; shownFrame = n;
+    }
+  } catch { /* server restarting: try again */ }
+  setTimeout(frameLoop, S && S.settings.playing ? 25 : 150);
+}
+frameLoop();
+poll(); setInterval(poll, 300);
+
+/* Tabs: the slug tracker pauses when you leave it, so the lobster detector gets the machine. */
+function showView(name) {
+  currentView = name;
+  for (const b of document.querySelectorAll(".tabs button")) b.setAttribute("aria-selected", b.dataset.view === name);
+  $("#view-slug").hidden = name !== "slug"; $("#view-lobster").hidden = name !== "lobster";
+  $("#live").hidden = name !== "slug";
+  if (name === "slug") { $("#model-line").textContent = S ? `${S.weights} · ${S.device.toUpperCase()}` : ""; }
+  else { if (S && S.settings.playing) set({ playing: false }); window.Detector?.activate(); }
+  try { localStorage.setItem("deepsight-view", name); } catch { /* private window */ }
+  if (location.hash !== "#" + name) history.replaceState(null, "", "#" + name);
+}
+window.addEventListener("hashchange", () => { const v = location.hash.slice(1); if (["slug", "lobster"].includes(v) && v !== currentView) showView(v); });
+document.querySelector(".tabs").onclick = (e) => { const b = e.target.closest("button"); if (b) showView(b.dataset.view); };
+let startView = location.hash.slice(1);
+if (!["slug", "lobster"].includes(startView)) { try { startView = localStorage.getItem("deepsight-view") || "slug"; } catch { startView = "slug"; } }
+</script>
+<script src="/static/detector.js"></script>
+<script>showView(["slug", "lobster"].includes(startView) ? startView : "slug");</script>
+</body>
+</html>
