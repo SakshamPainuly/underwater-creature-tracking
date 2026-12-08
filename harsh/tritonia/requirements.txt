@@ -1,0 +1,10 @@
+# Tritonia sea-slug pipeline. Install torch for your GPU first (https://pytorch.org), then:
+#   pip install -r tritonia/requirements.txt
+ultralytics==8.4.155
+lap>=0.5.12
+tifffile>=2025.1.10
+opencv-python
+numpy
+scipy
+pyyaml
+matplotlib
