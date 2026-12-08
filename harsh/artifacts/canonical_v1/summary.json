@@ -1,0 +1,69 @@
+{
+  "version": "canonical-v1",
+  "seed": 42,
+  "k_folds": 5,
+  "group_rule": "filename prefix through the 8-digit date: ^(.+?_\\d{8})(?:_|$)",
+  "split_rule": "sorted groups, random.Random(42).shuffle, first round(0.15n) test, next round(0.15n) val",
+  "fold_rule": "train+val groups only; seeded (42) search minimising squared deviation of each fold's image/box/negative share from 1/k; test excluded",
+  "splits": {
+    "train": {
+      "images": 1442,
+      "groups": 31,
+      "boxes": 4233,
+      "negatives": 165,
+      "assumed_negatives": 165
+    },
+    "val": {
+      "images": 321,
+      "groups": 7,
+      "boxes": 550,
+      "negatives": 65,
+      "assumed_negatives": 65
+    },
+    "test": {
+      "images": 342,
+      "groups": 7,
+      "boxes": 1739,
+      "negatives": 11,
+      "assumed_negatives": 11
+    }
+  },
+  "folds": {
+    "0": {
+      "images": 360,
+      "groups": 8,
+      "boxes": 960,
+      "negatives": 46,
+      "assumed_negatives": 46
+    },
+    "1": {
+      "images": 346,
+      "groups": 7,
+      "boxes": 943,
+      "negatives": 46,
+      "assumed_negatives": 46
+    },
+    "2": {
+      "images": 356,
+      "groups": 8,
+      "boxes": 964,
+      "negatives": 46,
+      "assumed_negatives": 46
+    },
+    "3": {
+      "images": 357,
+      "groups": 7,
+      "boxes": 959,
+      "negatives": 46,
+      "assumed_negatives": 46
+    },
+    "4": {
+      "images": 344,
+      "groups": 8,
+      "boxes": 957,
+      "negatives": 46,
+      "assumed_negatives": 46
+    }
+  },
+  "content_fingerprint": "f79a519f5a043cafb7d3d55cbae63a7bde03f7b9fa6e76fa1209dab7a8b3e1ab"
+}
