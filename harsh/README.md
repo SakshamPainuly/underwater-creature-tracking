@@ -1,4 +1,4 @@
-# Harsh's work (lobster enhancement experiments, Tritonia tracking, live Mac app)
+# Harsh's work (lobster enhancement experiments, Tritonia tracking, live app for Mac and Windows)
 
 This folder is Harsh's own pipeline, kept apart from the main repo layout. It has its own
 evaluation (5 grouped CV folds on `artifacts/canonical_v1`, see `docs/EVALUATION.md`), so its
@@ -13,12 +13,23 @@ Run everything from inside this folder (`cd harsh`). Raw data, weights and video
 | `artifacts/` | Small split and label metadata the results depend on |
 | `previously_reviewed_images.json` | The review list asked for in D-018 / D-022 |
 | `tritonia/` | Sea-slug detection, tracking, self-training, label review; `RESULTS.md` has the numbers |
-| `tritonia/live/` | Local Mac web app: live tracking plus the image detector tab |
+| `tritonia/live/` | Local web app for Mac and Windows: live tracking plus the image detector tab |
 
 Not included: `artifacts/external_v1` (Zenodo KSO copy; download it from its Zenodo record) and
 `tritonia/live/detector/`, which is the GUI bundle from `scripts/export_gui_bundle.py` (unchanged
 `src/detect`). To run the live app, export the bundle into `harsh/tritonia/live/detector/` and add
 the Tritonia entry as `docs/gui_bundle` describes.
+
+### Run the live app
+- **Mac:** double-click `tritonia/live/Start Live Tracker.command` (expects Anaconda at `/opt/anaconda3`).
+- **Windows:** install Python 3.10+ from python.org (tick "Add python.exe to PATH"), then double-click
+  `tritonia\live\Start Live Tracker.bat`. The first start creates `.venv-live` and installs
+  `ultralytics` and `flask` (a few minutes); later starts open the browser at http://127.0.0.1:8600.
+- The model and clips default to `tritonia/unlabelled_results/local/live_demo/` (not in git: get them
+  from Harsh), or pass `--weights` and `--videos` from a command prompt.
+- GPU: the app uses an NVIDIA GPU (CUDA) or the Mac GPU when PyTorch can see one, else the CPU. On
+  Windows, pip installs the CPU build of PyTorch; for an NVIDIA GPU install the CUDA build into
+  `.venv-live` with the command from pytorch.org.
 
 ---
 

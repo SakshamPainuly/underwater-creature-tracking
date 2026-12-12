@@ -1,6 +1,7 @@
-"""DeepSight on the Mac: live sea-slug tracking plus the image detector (lobster, Tritonia), in one local web app.
+"""DeepSight on the Mac or Windows: live sea-slug tracking plus the image detector (lobster, Tritonia), in one local web app.
 
     .venv-live/bin/python tritonia/live/app.py            # then open http://127.0.0.1:8600
+    .venv-live/Scripts/python.exe tritonia/live/app.py    # the same on Windows
 
 Defaults: model and clips in tritonia/unlabelled_results/local/live_demo/ (git-ignored; the footage is the
 lab's). Only listens on 127.0.0.1, so nobody else on the network can see the stream.
@@ -124,7 +125,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--weights", type=Path, default=DEMO / "slug_student_yolo11s.pt")
     ap.add_argument("--videos", type=Path, default=DEMO, help="folder of .mp4 clips")
-    ap.add_argument("--device", default=None, help="mps, cpu (default: mps when available)")
+    ap.add_argument("--device", default=None, help="cuda, mps or cpu (default: the GPU when available)")
     ap.add_argument("--port", type=int, default=8600)
     args = ap.parse_args()
     if not args.weights.exists():
