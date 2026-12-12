@@ -1,8 +1,9 @@
 """Image detection inside the live app: the team's DeepSight detector as a Flask blueprint, one species per model set.
 
-All detection logic is the friend's package, unchanged, in tritonia/live/detector/src/detect (models,
-validated "sweet spot" settings, ground-truth matching, drawing). Species, models and sample folders come
-from detector/configs/gui_species.json: lobster (E027, E001) and Tritonia sea slug (E010). This file only
+All detection logic is the friend's package, unchanged, in src/detect (models, validated "sweet spot"
+settings, ground-truth matching, drawing). Species, models and sample folders come from
+configs/gui_species.json. Both are read from the exported GUI bundle in tritonia/live/detector when it is
+there (lobster E027, E001 and Tritonia sea slug E010), else from this repository (lobster). This file only
 turns them into JSON endpoints for the Image detector tab of static/index.html. Nothing is written to disk:
 exports are built in the browser.
 
@@ -24,11 +25,18 @@ from pathlib import Path
 
 from flask import Blueprint, jsonify, request
 
-DETECTOR_ROOT = Path(__file__).resolve().parent / "detector"
+
+def detector_root(bundle: Path) -> Path:
+    """The exported GUI bundle if present, else this repository: the bundle is not in git, src/detect is."""
+    return bundle if (bundle / "src" / "detect").is_dir() else Path(__file__).resolve().parents[3]
+
+
+DETECTOR_ROOT = detector_root(Path(__file__).resolve().parent / "detector")
 # Preprocessed copies of sample images, matched by filename: Harsh's DM_underwater diffusion enhancement
 # (same pixel grid as the originals, so the original label files still apply). Lobster frames only.
 PREPROCESSED_DIR = DETECTOR_ROOT / "samples" / "lobster" / "preprocessed" / "diffusion"
 PREPROCESSED_NAME = "DM_underwater diffusion enhancement"
+NO_SAMPLES = "not available here: upload an image, or export the GUI bundle for samples"
 sys.path.insert(0, str(DETECTOR_ROOT / "src"))
 
 from detect import (  # noqa: E402  (path setup must precede the import)
@@ -127,7 +135,7 @@ def _sources(species) -> list[dict]:
     for i, src in enumerate(species.sources):
         try:
             names = [p.name for p in list_folder_images(src.name)] if src.kind == "folder" else []
-            error = "" if src.kind == "folder" else f"{src.kind} sources need the full repository's data"
+            error = "" if src.kind == "folder" else NO_SAMPLES
         except DetectError as exc:
             names, error = [], str(exc)
         out.append({"index": i, "label": src.label, "note": src.note, "held_out": src.held_out,
@@ -239,7 +247,8 @@ def config():
                        models=[_model_entry(m) for m in species.models], sources=_sources(species),
                        limitations=list(species.limitations), imgsz_choices=list(IMGSZ_CHOICES),
                        iou_source=IOU_SOURCE, match_iou_source=MATCH_IOU_SOURCE,
-                       match=_extras()[species.key]["match"], preprocessed_name=PREPROCESSED_NAME)
+                       match=_extras()[species.key]["match"], preprocessed_name=PREPROCESSED_NAME,
+                       weights_dir=str(DETECTOR_ROOT / "weights"))
     except ValueError as exc:
         return jsonify(error=str(exc)), 400
     except DetectError as exc:

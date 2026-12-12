@@ -112,6 +112,23 @@ def test_pick_device_prefers_cuda_then_mps():
             assert Engine._pick_device() == want, (cuda, mps)
 
 
+def test_detector_tab_opens_with_and_without_the_bundle():
+    from detector_api import DETECTOR_ROOT, detector_root
+
+    fresh_clone = detector_root(HERE / "no-such-bundle")  # the exported bundle is not in git
+    assert (fresh_clone / "src" / "detect" / "__init__.py").is_file(), fresh_clone
+    assert (fresh_clone / "configs" / "gui_species.json").is_file(), fresh_clone
+    with tempfile.TemporaryDirectory() as d:
+        bundle = Path(d)
+        (bundle / "src" / "detect").mkdir(parents=True)
+        assert detector_root(bundle) == bundle
+        eng = Engine(bundle / "none.pt", bundle, device="cpu", detector=bright_blob_detector)
+        reply = create_app(eng).test_client().get("/api/detector/config")
+    assert reply.status_code == 200, reply.get_json()
+    assert reply.get_json()["key"] == "lobster"
+    assert Path(reply.get_json()["weights_dir"]) == DETECTOR_ROOT / "weights"
+
+
 if __name__ == "__main__":
     for fn in [v for k, v in dict(globals()).items() if k.startswith("test_")]:
         fn()

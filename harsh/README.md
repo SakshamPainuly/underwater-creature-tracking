@@ -17,8 +17,10 @@ Run everything from inside this folder (`cd harsh`). Raw data, weights and video
 
 Not included: `artifacts/external_v1` (Zenodo KSO copy; download it from its Zenodo record) and
 `tritonia/live/detector/`, which is the GUI bundle from `scripts/export_gui_bundle.py` (unchanged
-`src/detect`). To run the live app, export the bundle into `harsh/tritonia/live/detector/` and add
-the Tritonia entry as `docs/gui_bundle` describes.
+`src/detect`). The live app starts without the bundle: the Image detector tab then uses this repository's
+`src/detect` and `configs/gui_species.json` (lobster only; put the checkpoints in `weights/` at the
+repository root, or the tab lists them as missing). For the sample images and the Tritonia model, export
+the bundle into `harsh/tritonia/live/detector/` and add the Tritonia entry.
 
 ### Run the live app
 - **Mac:** double-click `tritonia/live/Start Live Tracker.command` (expects Anaconda at `/opt/anaconda3`).
