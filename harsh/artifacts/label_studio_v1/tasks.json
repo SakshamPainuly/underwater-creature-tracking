@@ -1,0 +1,6504 @@
+[
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_01801.png",
+   "id": "06_HERR_02_CW_20200901_GP299683_01801",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Dark elongated segmented shape under the bait bag could be a partly hidden lobster; also a fish left of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_04051.png",
+   "id": "06_HERR_02_CW_20200901_GP299683_04051",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Banded dark shape at top-left edge of bait bag; possibly a lobster partly under the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_04951.png",
+   "id": "06_HERR_02_CW_20200901_GP299683_04951",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded, segmented body right of the bait bag, like the labelled lobsters in this deployment."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_05851.png",
+   "id": "06_HERR_02_CW_20200901_GP299683_05851",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Dark banded shape at upper-left of bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_06751.png",
+   "id": "06_HERR_02_CW_20200901_GP299683_06751",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Dark banded body at lower-left of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_07201.png",
+   "id": "06_HERR_02_CW_20200901_GP299683_07201",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Dark banded lobster-shaped body lying at lower-left of the bait bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_08101.png",
+   "id": "06_HERR_02_CW_20200901_GP299683_08101",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Same banded body at lower-left of bag as in 07201."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_08551.png",
+   "id": "06_HERR_02_CW_20200901_GP299683_08551",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Dark banded shapes at lower-left of bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_09451.png",
+   "id": "06_HERR_02_CW_20200901_GP299683_09451",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded body with legs directly below the bait bag; a crab sits on top of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_09901.png",
+   "id": "06_HERR_02_CW_20200901_GP299683_09901",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded body below the bag, same position as 09451."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_12151.png",
+   "id": "06_HERR_02_CW_20200901_GP299683_12151",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster-like body at lower-left of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_12601.png",
+   "id": "06_HERR_02_CW_20200901_GP299683_12601",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Striped legs/antennae and body just below the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_13051.png",
+   "id": "06_HERR_02_CW_20200901_GP299683_13051",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Dark elongated banded shape below-right of bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_00001.png",
+   "id": "06_HERR_02_CW_20200901_GP309683_00001",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Dark banded mass below the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_03151.png",
+   "id": "06_HERR_02_CW_20200901_GP309683_03151",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Elongated banded body with antennae up-right of the bag, heading toward it; possible second animal under the bag on the left."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_04051.png",
+   "id": "06_HERR_02_CW_20200901_GP309683_04051",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Dark banded shape above the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_04951.png",
+   "id": "06_HERR_02_CW_20200901_GP309683_04951",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Dark banded shape at left of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_06301.png",
+   "id": "06_HERR_02_CW_20200901_GP309683_06301",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster-shaped body with tail below the bag, matching the labelled lobster in GP299683_06301."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_06751.png",
+   "id": "06_HERR_02_CW_20200901_GP309683_06751",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Banded shape near the bottom, below the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_07201.png",
+   "id": "06_HERR_02_CW_20200901_GP309683_07201",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Striped body near the bottom centre, below the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_08551.png",
+   "id": "06_HERR_02_CW_20200901_GP309683_08551",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Banded dark shape right of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_09451.png",
+   "id": "06_HERR_02_CW_20200901_GP309683_09451",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Banded shapes either side of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP120003_01351.png",
+   "id": "06_HERR_08_CW_20200903_GP120003_01351",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster tail beside the mesh bait bag; labelled frames in this deployment box the same spot."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP120003_02251.png",
+   "id": "06_HERR_08_CW_20200903_GP120003_02251",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Banded body right of the bait bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP120003_02701.png",
+   "id": "06_HERR_08_CW_20200903_GP120003_02701",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster on the bait bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP120003_05851.png",
+   "id": "06_HERR_08_CW_20200903_GP120003_05851",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Clear banded tail up-right of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP120003_07201.png",
+   "id": "06_HERR_08_CW_20200903_GP120003_07201",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Banded tail right of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP120003_07651.png",
+   "id": "06_HERR_08_CW_20200903_GP120003_07651",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Banded tail above the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP120003_08101.png",
+   "id": "06_HERR_08_CW_20200903_GP120003_08101",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Clear banded tail above the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP130003_04051.png",
+   "id": "06_HERR_08_CW_20200903_GP130003_04051",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Two banded lobsters right of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP130003_08101.png",
+   "id": "06_HERR_08_CW_20200903_GP130003_08101",
+   "split": "val",
+   "audit_verdict": "unsure",
+   "audit_note": "Only the bait bag and fish clearly visible."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP130003_08551.png",
+   "id": "06_HERR_08_CW_20200903_GP130003_08551",
+   "split": "val",
+   "audit_verdict": "unsure",
+   "audit_note": "Only the bait bag and fish clearly visible."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_10_CW_20200905_GP113167_03151.png",
+   "id": "06_HERR_10_CW_20200905_GP113167_03151",
+   "split": "val",
+   "audit_verdict": "unsure",
+   "audit_note": "Fish on the bait; mesh bag pattern can look banded."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_10_CW_20200905_GP113167_04951.png",
+   "id": "06_HERR_10_CW_20200905_GP113167_04951",
+   "split": "val",
+   "audit_verdict": "unsure",
+   "audit_note": "Orange banded shape at the bait; could be the mesh bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_10_CW_20200905_GP113167_06751.png",
+   "id": "06_HERR_10_CW_20200905_GP113167_06751",
+   "split": "val",
+   "audit_verdict": "unsure",
+   "audit_note": "Orange banded shape at the bait; could be the mesh bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_10_CW_20200905_GP113167_07651.png",
+   "id": "06_HERR_10_CW_20200905_GP113167_07651",
+   "split": "val",
+   "audit_verdict": "unsure",
+   "audit_note": "Possible banded body at the bait among fish."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_10_CW_20200905_GP113167_08551.png",
+   "id": "06_HERR_10_CW_20200905_GP113167_08551",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Banded crustacean at the bait (model 0.21)."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1088,
+      "value": {
+       "x": 47.90104230244955,
+       "y": 60.404412886675665,
+       "width": 9.859374364217123,
+       "height": 16.360294117647058,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.213
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_10_CW_20200905_GP113167_09901.png",
+   "id": "06_HERR_10_CW_20200905_GP113167_09901",
+   "split": "val",
+   "audit_verdict": "unsure",
+   "audit_note": "Orange banded shape at the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1088,
+      "value": {
+       "x": 23.99999936421712,
+       "y": 0.0,
+       "width": 5.729166666666667,
+       "height": 8.382352660684024,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.159
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_11_CW_20200905_GP100004_11980.png",
+   "id": "06_HERR_11_CW_20200905_GP100004_11980",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Banded object near the top right; model hit (0.27) is the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 40.921875635782875,
+       "y": 60.96296522352431,
+       "width": 12.005208333333334,
+       "height": 23.527775517216437,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.268
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_11_CW_20200905_GP100004_28752.png",
+   "id": "06_HERR_11_CW_20200905_GP100004_28752",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Faint shape in the model box (0.26) right of the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 50.38541793823242,
+       "y": 80.1203692400897,
+       "width": 9.869791666666666,
+       "height": 13.685184054904514,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.262
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_00000.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_00000",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Lobster with claws above the orange bait bag; other crustacean shapes around the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_01797.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_01797",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster left of the bag (model 0.17) and another up-right."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 40.08854230244955,
+       "y": 60.703701443142364,
+       "width": 6.807292302449544,
+       "height": 16.574074074074073,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.171
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_02396.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_02396",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Several lobsters: one clear at left edge with claws, others around the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 47.23437627156576,
+       "y": 65.62037150065105,
+       "width": 8.385416666666666,
+       "height": 16.296296296296298,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.274
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_03594.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_03594",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Lobster above the bag (model 0.17) and another at the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 43.619791666666664,
+       "y": 31.064814814814813,
+       "width": 12.583332061767578,
+       "height": 17.481480351200812,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.174
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_05990.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_05990",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Clear lobster near top centre; more at the bait bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_09584.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_09584",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Clear lobster with claws at upper left-centre; another left of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_13777.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_13777",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Lobster right of the bag (model 0.16) and one at the far left."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 61.484375,
+       "y": 54.11111337167245,
+       "width": 7.218748728434245,
+       "height": 18.98148148148148,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.161
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_14376.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_14376",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster up-right of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_14975.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_14975",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster right of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_17371.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_17371",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded body right of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_17970.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_17970",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Fish swarm at bag; faint banded shape to the right."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_18569.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_18569",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster lower right (model 0.19)."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 65.81770579020183,
+       "y": 78.90740853768808,
+       "width": 6.994794209798177,
+       "height": 15.08332994249132,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.186
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_19767.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_19767",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Lobster right of the bag (model 0.21)."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 60.9375,
+       "y": 56.71296296296296,
+       "width": 7.239583333333333,
+       "height": 19.62962962962963,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.21
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_20366.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_20366",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster right of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_20965.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_20965",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster up-right of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_22163.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_22163",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster on the right side of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_22762.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_22762",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded shapes below the bag and to the right."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_23960.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_23960",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster up-left of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_24559.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_24559",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded body left of the bag among fish."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_25158.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_25158",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded body left of the bag among fish."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_25757.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_25757",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Fish around the bag; possible banded body at lower left of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_26955.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_26955",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster against the bag (model 0.20)."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 47.239583333333336,
+       "y": 71.67592366536458,
+       "width": 12.911459604899088,
+       "height": 14.083336724175346,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.201
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_27554.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_27554",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Lobster at the bag (model 0.17) and crustacean below it."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 50.24479230244955,
+       "y": 73.04629855685764,
+       "width": 9.79166348775228,
+       "height": 13.601848461009839,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.174
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_28153.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_28153",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobsters left and right of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_29351.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_29351",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster left of the bag and another lower right (model 0.19)."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 59.296875,
+       "y": 78.20370144314236,
+       "width": 12.182292938232422,
+       "height": 13.833335593894676,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.186
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_29950.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_29950",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Fish around the bag; banded shape at the bottom edge."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_30549.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_30549",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster left of the bag."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_31747.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_31747",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Fish around the bag; no clear lobster."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/13_CHOR_03_AW_20210803_GP199637_01798.png",
+   "id": "13_CHOR_03_AW_20210803_GP199637_01798",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Elongated dark shape upper-left of the bait, similar to labelled lobsters here."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/13_CHOR_03_AW_20210803_GP199637_11687.png",
+   "id": "13_CHOR_03_AW_20210803_GP199637_11687",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Dark smudge in the model box (0.21) left of the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 29.010416666666668,
+       "y": 29.583333333333332,
+       "width": 16.744791666666668,
+       "height": 18.231483742042823,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.214
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/13_CHOR_03_AW_20210803_GP199637_22475.png",
+   "id": "13_CHOR_03_AW_20210803_GP199637_22475",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Dark curved shape below the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/13_CHOR_03_AW_20210803_GP199637_29667.png",
+   "id": "13_CHOR_03_AW_20210803_GP199637_29667",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Dark elongated body below-left of the bait, similar in look to labelled lobsters in this deployment."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/13_CHOR_03_AW_20210803_GP199637_31465.png",
+   "id": "13_CHOR_03_AW_20210803_GP199637_31465",
+   "split": "train",
+   "audit_verdict": "unsure",
+   "audit_note": "Dark elongated shape left of and below the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALHE_01_CW_20220607_GP071807_00000.png",
+   "id": "18_ALHE_01_CW_20220607_GP071807_00000",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Clear banded lobster at the bait (model 0.26); right model box is a rock."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 75.65624872843425,
+       "y": 66.39814588758681,
+       "width": 9.729169209798178,
+       "height": 11.879634150752315,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.251
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 49.390624364217125,
+       "y": 49.759261519820605,
+       "width": 9.020833969116211,
+       "height": 21.75925925925926,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.204
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALHE_01_CW_20220607_GP071807_00899.png",
+   "id": "18_ALHE_01_CW_20220607_GP071807_00899",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Two clear lobsters: at the bait and lower-left."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 43.59895706176758,
+       "y": 42.48148035120081,
+       "width": 14.213542938232422,
+       "height": 25.064815945095486,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.189
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALHE_01_CW_20220607_GP071807_01798.png",
+   "id": "18_ALHE_01_CW_20220607_GP071807_01798",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Clear banded lobster at the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALHE_01_CW_20220607_GP071807_15283.png",
+   "id": "18_ALHE_01_CW_20220607_GP071807_15283",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Clear lobster at the bait (model 0.27)."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 49.52083269755045,
+       "y": 43.76851964879919,
+       "width": 9.359375635782877,
+       "height": 24.268516257957177,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.226
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALHE_01_CW_20220607_GP071807_25172.png",
+   "id": "18_ALHE_01_CW_20220607_GP071807_25172",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Clear banded lobster at the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALHE_01_CW_20220607_GP071807_26071.png",
+   "id": "18_ALHE_01_CW_20220607_GP071807_26071",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Clear lobster above the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 55.10937372843424,
+       "y": 72.4259270562066,
+       "width": 9.354165395100912,
+       "height": 12.879627369068286,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.168
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_08_CW_20220616_GP060048_00000.png",
+   "id": "18_ALRA_08_CW_20220616_GP060048_00000",
+   "split": "test",
+   "audit_verdict": "present",
+   "audit_note": "Three clear lobsters: at the bait, above it, and at the bottom."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_08_CW_20220616_GP060048_04495.png",
+   "id": "18_ALRA_08_CW_20220616_GP060048_04495",
+   "split": "test",
+   "audit_verdict": "present",
+   "audit_note": "Clear lobster on the bait and one at the top edge."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_08_CW_20220616_GP060048_20677.png",
+   "id": "18_ALRA_08_CW_20220616_GP060048_20677",
+   "split": "test",
+   "audit_verdict": "present",
+   "audit_note": "Two clear lobsters on the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 50.35416603088379,
+       "y": 14.4166663840965,
+       "width": 4.479169845581055,
+       "height": 6.888889736599392,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.179
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_10_CW_20220623_GP050063_01798.png",
+   "id": "18_ALRA_10_CW_20220623_GP050063_01798",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Segmented crustacean with walking legs beside the bait (model 0.50)."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 46.41145706176758,
+       "y": 19.462962680392796,
+       "width": 7.526041666666667,
+       "height": 18.638889171459056,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.497
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_12_CW_20220623_GP069667_14384.png",
+   "id": "18_ALRA_12_CW_20220623_GP069667_14384",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Clear lobster at the bait with banded tail; second banded lobster on the left (model 0.17)."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 20.859375,
+       "y": 34.851851286711515,
+       "width": 8.812500635782877,
+       "height": 16.888888323748553,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.166
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALWH_03_CW_20220607_GP060518_09889.png",
+   "id": "18_ALWH_03_CW_20220607_GP060518_09889",
+   "split": "test",
+   "audit_verdict": "present",
+   "audit_note": "Clear lobster at the bait (model 0.49); left model box is a flatfish."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 47.95833269755045,
+       "y": 56.2037037037037,
+       "width": 14.515625635782877,
+       "height": 16.944444444444443,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.488
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 27.062498728434246,
+       "y": 46.60185072157118,
+       "width": 7.223958969116211,
+       "height": 21.11111111111111,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.455
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALWH_03_CW_20220607_GP060518_23374.png",
+   "id": "18_ALWH_03_CW_20220607_GP060518_23374",
+   "split": "test",
+   "audit_verdict": "present",
+   "audit_note": "Clear lobster under the bait (model 0.71); top box is a flatfish."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 48.91145706176758,
+       "y": 56.25,
+       "width": 13.203125,
+       "height": 22.249998869719327,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.706
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 37.57291793823242,
+       "y": 28.24074074074074,
+       "width": 11.437498728434244,
+       "height": 12.51851964879919,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.217
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALWH_03_CW_20220607_GP060518_24273.png",
+   "id": "18_ALWH_03_CW_20220607_GP060518_24273",
+   "split": "test",
+   "audit_verdict": "present",
+   "audit_note": "Clear lobster at the bait (model 0.67)."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 44.125000635782875,
+       "y": 59.175923665364586,
+       "width": 9.114583333333334,
+       "height": 25.574075204354745,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.666
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALWH_03_CW_20220607_GP060518_26071.png",
+   "id": "18_ALWH_03_CW_20220607_GP060518_26071",
+   "split": "test",
+   "audit_verdict": "present",
+   "audit_note": "Clear lobster at the bait (model 0.56); left box is a flatfish."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 45.30208269755045,
+       "y": 48.92592818648727,
+       "width": 10.661458969116211,
+       "height": 27.675922535083913,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.56
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 34.17708396911621,
+       "y": 29.740741871021413,
+       "width": 6.166664759318034,
+       "height": 20.907406277126736,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.549
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALWH_03_CW_20220607_GP060518_30566.png",
+   "id": "18_ALWH_03_CW_20220607_GP060518_30566",
+   "split": "test",
+   "audit_verdict": "box",
+   "audit_note": "Some boxes cover only part of the lobster (the one below the bait)."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 53.958315,
+       "y": 43.70368,
+       "width": 5.104170000000015,
+       "height": 7.0370399999999975,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 78.33335000000001,
+       "y": 93.24077,
+       "width": 7.8125,
+       "height": 6.759259999999988,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 46.562515,
+       "y": 18.8889,
+       "width": 7.604169999999997,
+       "height": 15.0,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 50.98961,
+       "y": 72.77775,
+       "width": 4.739580000000014,
+       "height": 11.388899999999992,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 29.16665,
+       "y": 53.888850000000005,
+       "width": 10.416699999999999,
+       "height": 11.29629999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 71.458315,
+       "y": 15.740700000000002,
+       "width": 9.479170000000003,
+       "height": 15.1852,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 47.791665395100914,
+       "y": 58.24074074074074,
+       "width": 8.802083333333334,
+       "height": 26.370369240089698,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.336
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_BESU_01_CW_20220615_GP039664_02697.png",
+   "id": "19_BESU_01_CW_20220615_GP039664_02697",
+   "split": "val",
+   "audit_verdict": "box",
+   "audit_note": "Box sits on empty seabed beside the bait; no lobster visible."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 51.25005,
+       "y": 53.70375000000001,
+       "width": 9.06249999999999,
+       "height": 13.518499999999984,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_BESU_01_CW_20220615_GP039664_03596.png",
+   "id": "19_BESU_01_CW_20220615_GP039664_03596",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Clear banded lobster at bottom centre (model 0.30)."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 50.54166793823242,
+       "y": 72.80555442527488,
+       "width": 9.744790395100912,
+       "height": 27.194445574725115,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.301
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 54.21354293823242,
+       "y": 48.45370257342303,
+       "width": 9.5729128519694,
+       "height": 17.111109980830438,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.214
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 73.0260403951009,
+       "y": 72.10185298213253,
+       "width": 10.421873728434244,
+       "height": 16.268519648799188,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.168
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_BESU_01_CW_20220615_GP039664_30566.png",
+   "id": "19_BESU_01_CW_20220615_GP039664_30566",
+   "split": "val",
+   "audit_verdict": "box",
+   "audit_note": "Only box is a tiny one at the bottom-left corner; no lobster visible there."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 0.0,
+       "y": 88.14815,
+       "width": 2.8125,
+       "height": 11.851899999999995,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB1_02_CW_20220615_GP038236_11687.png",
+   "id": "19_SUB1_02_CW_20220615_GP038236_11687",
+   "split": "test",
+   "audit_verdict": "present",
+   "audit_note": "Dark lobster with claws at the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB1_02_CW_20220615_GP038236_14384.png",
+   "id": "19_SUB1_02_CW_20220615_GP038236_14384",
+   "split": "test",
+   "audit_verdict": "present",
+   "audit_note": "Lobster with long antennae at the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB1_02_CW_20220615_GP038236_21576.png",
+   "id": "19_SUB1_02_CW_20220615_GP038236_21576",
+   "split": "test",
+   "audit_verdict": "present",
+   "audit_note": "Dark lobster with claw at the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB1_02_CW_20220615_GP038236_27869.png",
+   "id": "19_SUB1_02_CW_20220615_GP038236_27869",
+   "split": "test",
+   "audit_verdict": "present",
+   "audit_note": "Lobster with antennae at the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB1_03_CW_20220621_GP081811_11687.png",
+   "id": "19_SUB1_03_CW_20220621_GP081811_11687",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded tail/body at the bait (model 0.25)."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 51.13020896911621,
+       "y": 55.833333333333336,
+       "width": 10.989580154418945,
+       "height": 23.305556685836226,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.254
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB1_09_CW_20220627_GP081638_00000.png",
+   "id": "19_SUB1_09_CW_20220627_GP081638_00000",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster at the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB1_09_CW_20220627_GP081638_01798.png",
+   "id": "19_SUB1_09_CW_20220627_GP081638_01798",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster left of the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB1_09_CW_20220627_GP081638_02697.png",
+   "id": "19_SUB1_09_CW_20220627_GP081638_02697",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster at the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_03596.png",
+   "id": "19_SUB2_07_CW_20220622_GP020288_03596",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster against the right side of the bait (zoomed)."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 18.718749682108562,
+       "y": 0.1481481503557276,
+       "width": 7.8593746821085615,
+       "height": 24.13888775640064,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.152
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_17081.png",
+   "id": "19_SUB2_07_CW_20220622_GP020288_17081",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Banded tail below-right of the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 18.75,
+       "y": 0.4351851675245497,
+       "width": 7.572916348775228,
+       "height": 23.537036489557337,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.191
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_18879.png",
+   "id": "19_SUB2_07_CW_20220622_GP020288_18879",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Banded body below the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_22475.png",
+   "id": "19_SUB2_07_CW_20220622_GP020288_22475",
+   "split": "val",
+   "audit_verdict": "unsure",
+   "audit_note": "Faint banding below the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_23374.png",
+   "id": "19_SUB2_07_CW_20220622_GP020288_23374",
+   "split": "val",
+   "audit_verdict": "box",
+   "audit_note": "Only box is on the camera rig at top right; a banded lobster below the bait has no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 77.9166,
+       "y": 0.18519000000000035,
+       "width": 10.729199999999999,
+       "height": 16.203699999999998,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_24273.png",
+   "id": "19_SUB2_07_CW_20220622_GP020288_24273",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Banded body right of the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_25172.png",
+   "id": "19_SUB2_07_CW_20220622_GP020288_25172",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Clear banded tail below the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 18.76562436421712,
+       "y": 0.3888888712282534,
+       "width": 8.177083333333334,
+       "height": 23.70370485164501,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.155
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_26970.png",
+   "id": "19_SUB2_07_CW_20220622_GP020288_26970",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Banded body below-left of the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 18.848958015441895,
+       "y": 0.6759259435865614,
+       "width": 7.125000953674316,
+       "height": 21.870370352709735,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.214
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_28768.png",
+   "id": "19_SUB2_07_CW_20220622_GP020288_28768",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Banded tail right-below of the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_30566.png",
+   "id": "19_SUB2_07_CW_20220622_GP020288_30566",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Clear lobster with legs right of the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 18.60937436421712,
+       "y": 0.4166666666666667,
+       "width": 7.703126271565755,
+       "height": 22.69444500958478,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.153
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_MACK_07_BW_20220812_GP029676_05391.png",
+   "id": "21_MACK_07_BW_20220812_GP029676_05391",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster left of the bait (model 0.16); another at the far left."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 28.34375063578288,
+       "y": 29.111110545970774,
+       "width": 14.619792302449545,
+       "height": 20.805553860134548,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.161
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_MACK_07_BW_20220812_GP029676_08386.png",
+   "id": "21_MACK_07_BW_20220812_GP029676_08386",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster at the bait at top; another at far left."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_MACK_07_BW_20220812_GP029676_09584.png",
+   "id": "21_MACK_07_BW_20220812_GP029676_09584",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Several banded lobsters around the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 46.05208396911621,
+       "y": 3.4722222222222223,
+       "width": 10.468746821085611,
+       "height": 17.453703703703702,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.169
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_MACK_07_BW_20220812_GP029676_10782.png",
+   "id": "21_MACK_07_BW_20220812_GP029676_10782",
+   "split": "val",
+   "audit_verdict": "present",
+   "audit_note": "Lobster at top (model 0.36) plus others."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 39.93229230244955,
+       "y": 5.731481622766565,
+       "width": 12.453123728434244,
+       "height": 14.351851145426432,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.348
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_MACK_07_BW_20220812_GP029676_11980.png",
+   "id": "21_MACK_07_BW_20220812_GP029676_11980",
+   "split": "val",
+   "audit_verdict": "unsure",
+   "audit_note": "Sediment cloud covers the bait area; large fish visible."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_SUB6_07_BW_20220812_GP041647_00000.png",
+   "id": "21_SUB6_07_BW_20220812_GP041647_00000",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Lobster body below the orange bait among fish."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_SUB6_07_BW_20220812_GP041647_00599.png",
+   "id": "21_SUB6_07_BW_20220812_GP041647_00599",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Banded lobster below the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_SUB6_07_BW_20220812_GP041647_02396.png",
+   "id": "21_SUB6_07_BW_20220812_GP041647_02396",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Clear lobster with claws below-left of the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_SUB6_07_BW_20220812_GP041647_03594.png",
+   "id": "21_SUB6_07_BW_20220812_GP041647_03594",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Lobster at the top (model 0.60) and another below the bait; the 0.30 box is rocks."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 56.31249745686849,
+       "y": 3.425925925925926,
+       "width": 12.427088419596354,
+       "height": 12.749999717429832,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.604
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 17.01562563578288,
+       "y": 72.00926038953993,
+       "width": 9.192708333333334,
+       "height": 17.83333107277199,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.298
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_SUB6_07_BW_20220812_GP041647_06589.png",
+   "id": "21_SUB6_07_BW_20220812_GP041647_06589",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Lobster at the top (model 0.20) and one below the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 59.822915395100914,
+       "y": 2.14814821879069,
+       "width": 8.29687754313151,
+       "height": 20.35185178120931,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.204
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 15.427083969116211,
+       "y": 72.03703703703704,
+       "width": 10.822916030883789,
+       "height": 17.685185185185187,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.186
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_SUB6_07_BW_20220812_GP041647_11980.png",
+   "id": "21_SUB6_07_BW_20220812_GP041647_11980",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Lobster partly under the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_SUB6_07_BW_20220812_GP041647_13777.png",
+   "id": "21_SUB6_07_BW_20220812_GP041647_13777",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Lobsters left of the bait and on the right."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 16.552082697550457,
+       "y": 72.166668927228,
+       "width": 9.630209604899088,
+       "height": 17.712961832682293,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.168
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_SUB6_09_BW_20220815_GP061825_05391.png",
+   "id": "21_SUB6_09_BW_20220815_GP061825_05391",
+   "split": "train",
+   "audit_verdict": "present",
+   "audit_note": "Lobster at bottom right near the line; fish at the bait."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_05_CW_20200902_GP100255_06751.png",
+   "id": "06_HERR_05_CW_20200902_GP100255_06751",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster at bottom centre (model 0.44) is not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1088,
+      "value": {
+       "x": 58.802125000000004,
+       "y": -5.000000000143778e-06,
+       "width": 9.84375,
+       "height": 8.18015,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1088,
+      "value": {
+       "x": 46.35417499999999,
+       "y": 87.22425000000001,
+       "width": 8.281249999999995,
+       "height": 12.775699999999995,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1088,
+      "value": {
+       "x": 63.90628999999999,
+       "y": 79.96325,
+       "width": 9.010420000000014,
+       "height": 10.110299999999995,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1088,
+      "value": {
+       "x": 42.8646,
+       "y": 48.4375,
+       "width": 10.989600000000005,
+       "height": 22.3346,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_05_CW_20200902_GP100255_07651.png",
+   "id": "06_HERR_05_CW_20200902_GP100255_07651",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster on the bait (model 0.54) and one centre-right (model 0.83) are not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1088,
+      "value": {
+       "x": 80.4688,
+       "y": 30.790399999999998,
+       "width": 12.5,
+       "height": 17.2794,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1088,
+      "value": {
+       "x": 57.500015,
+       "y": 50.735299999999995,
+       "width": 9.479170000000003,
+       "height": 12.867600000000003,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1088,
+      "value": {
+       "x": 42.85937627156576,
+       "y": 48.400733050178076,
+       "width": 10.541667938232422,
+       "height": 29.136029411764707,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.635
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP120003_03151.png",
+   "id": "06_HERR_08_CW_20200903_GP120003_03151",
+   "split": "val",
+   "audit_verdict": "missing",
+   "audit_note": "Box covers part of the area; a second banded lobster left of the bag is not boxed."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1088,
+      "value": {
+       "x": 46.51039,
+       "y": 57.260999999999996,
+       "width": 9.635419999999998,
+       "height": 28.76840000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP130003_00901.png",
+   "id": "06_HERR_08_CW_20200903_GP130003_00901",
+   "split": "val",
+   "audit_verdict": "missing",
+   "audit_note": "Second banded lobster right of the bag has no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1088,
+      "value": {
+       "x": 46.510450000000006,
+       "y": 60.4779,
+       "width": 13.6979,
+       "height": 24.816199999999995,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_08386.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_08386",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster at the orange bait is not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 35.52085,
+       "y": 28.8889,
+       "width": 9.062499999999995,
+       "height": 12.963000000000006,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_10183.png",
+   "id": "06_HERR_12_BW_20200906_GP128224_10183",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster at the orange bait (model 0.19) is not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 31.458315000000006,
+       "y": 34.6296,
+       "width": 8.229169999999998,
+       "height": 22.96299999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 55.87500254313151,
+       "y": 65.0277766474971,
+       "width": 11.15624745686849,
+       "height": 27.388887758608217,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.299
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/13_SHRI_11_BW_20210811_GP150260_20677.png",
+   "id": "13_SHRI_11_BW_20210811_GP150260_20677",
+   "split": "test",
+   "audit_verdict": "missing",
+   "audit_note": "Red-lit; lobster at top right (model 0.50) has no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 65.05205,
+       "y": 58.055499999999995,
+       "width": 7.8125,
+       "height": 20.555600000000002,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 53.125049999999995,
+       "y": 11.018500000000001,
+       "width": 10.833299999999996,
+       "height": 14.814800000000005,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 46.09375,
+       "y": 50.27784999999999,
+       "width": 10.572899999999995,
+       "height": 15.648100000000017,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 66.14585,
+       "y": 9.4445,
+       "width": 8.43750000000001,
+       "height": 14.629599999999998,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 46.927125,
+       "y": 0.0,
+       "width": 7.968749999999995,
+       "height": 13.7037,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/13_SHRI_11_BW_20210811_GP150260_26071.png",
+   "id": "13_SHRI_11_BW_20210811_GP150260_26071",
+   "split": "test",
+   "audit_verdict": "missing",
+   "audit_note": "Red-lit; shape right of the bait (model 0.20) has no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 50.937515,
+       "y": 1.0185,
+       "width": 6.3541700000000025,
+       "height": 12.963000000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 61.77085,
+       "y": 83.0555,
+       "width": 11.302099999999994,
+       "height": 15.463000000000012,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 58.958285000000004,
+       "y": 25.925949999999997,
+       "width": 8.645830000000009,
+       "height": 10.925900000000002,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 35.468799999999995,
+       "y": 30.462950000000003,
+       "width": 8.750000000000005,
+       "height": 10.740700000000004,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 54.47915999999999,
+       "y": 56.018555,
+       "width": 7.552080000000008,
+       "height": 8.888889999999996,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 49.16665,
+       "y": 21.7593,
+       "width": 10.3125,
+       "height": 15.092600000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 43.64584,
+       "y": 50.00002,
+       "width": 8.072919999999998,
+       "height": 7.962960000000008,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/13_SHRI_12_BW_20210811_GP040066_28768.png",
+   "id": "13_SHRI_12_BW_20210811_GP040066_28768",
+   "split": "test",
+   "audit_verdict": "missing",
+   "audit_note": "Several clear lobsters (model 0.93, 0.76, 0.69) have no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 44.2708,
+       "y": 56.666650000000004,
+       "width": 6.874999999999995,
+       "height": 20.83330000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 78.38544999999999,
+       "y": 70.09255,
+       "width": 12.708300000000012,
+       "height": 21.111099999999997,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 73.281275,
+       "y": 37.222199999999994,
+       "width": 7.6562500000000115,
+       "height": 7.499999999999995,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 73.22916000000001,
+       "y": 6.11115,
+       "width": 6.9270799999999975,
+       "height": 10.833299999999998,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 62.60417499999999,
+       "y": 4.351849999999999,
+       "width": 7.6562500000000115,
+       "height": 15.925899999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 67.916625,
+       "y": 52.037049999999994,
+       "width": 6.0937500000000115,
+       "height": 13.611100000000008,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 30.312475,
+       "y": 60.740715,
+       "width": 6.406250000000005,
+       "height": 7.8703699999999905,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 56.6146,
+       "y": 38.333349999999996,
+       "width": 13.281199999999995,
+       "height": 16.111099999999997,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/13_SHRI_12_BW_20210811_GP050066_16182.png",
+   "id": "13_SHRI_12_BW_20210811_GP050066_16182",
+   "split": "test",
+   "audit_verdict": "missing",
+   "audit_note": "Lobsters at right (0.68 x2) and lower left have no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 66.4583,
+       "y": 6.3889,
+       "width": 7.5,
+       "height": 27.222200000000008,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 39.791650000000004,
+       "y": 62.77782499999999,
+       "width": 7.8125,
+       "height": 8.148149999999996,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 11.614625,
+       "y": 66.851865,
+       "width": 6.71875,
+       "height": 6.666670000000012,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 87.96875,
+       "y": 39.537049999999994,
+       "width": 10.9375,
+       "height": 21.01850000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 37.708349999999996,
+       "y": 43.88885,
+       "width": 11.458300000000001,
+       "height": 16.57409999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 74.42704,
+       "y": 71.57405500000002,
+       "width": 8.697920000000003,
+       "height": 8.888889999999988,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 35.677074999999995,
+       "y": 12.3148,
+       "width": 6.40625,
+       "height": 13.055600000000004,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 23.020850000000003,
+       "y": 24.166650000000008,
+       "width": 10.052099999999994,
+       "height": 11.2963,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_02_CW_20220607_GP070086_00000.png",
+   "id": "18_ALRA_02_CW_20220607_GP070086_00000",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster at upper left (model 0.56) is not labelled; middle box looks too small for the lobster."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 54.791685,
+       "y": 41.4815,
+       "width": 9.270829999999997,
+       "height": 19.537,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 42.3958,
+       "y": 54.351850000000006,
+       "width": 5.000000000000005,
+       "height": 10.740699999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 42.473958333333336,
+       "y": 43.69444387930411,
+       "width": 9.104166030883789,
+       "height": 21.296299121997976,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.599
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 23.197916348775227,
+       "y": 10.777777919062862,
+       "width": 7.343751589457194,
+       "height": 18.657406700981987,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.363
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_02_CW_20220607_GP070086_23374.png",
+   "id": "18_ALRA_02_CW_20220607_GP070086_23374",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Three lobsters found by the model (0.77, 0.45, 0.60) are not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 35.729165,
+       "y": 0.0,
+       "width": 6.666669999999992,
+       "height": 4.72222,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 60.67710999999999,
+       "y": 90.74077,
+       "width": 7.864580000000008,
+       "height": 9.259259999999989,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 12.3958,
+       "y": 56.851850000000006,
+       "width": 10.1042,
+       "height": 16.018500000000003,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 46.145835,
+       "y": 45.92595,
+       "width": 8.958329999999997,
+       "height": 18.796300000000006,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 56.822874999999996,
+       "y": 26.203699999999998,
+       "width": 8.90625,
+       "height": 10.185200000000005,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 22.343785,
+       "y": 31.851799999999997,
+       "width": 9.270829999999997,
+       "height": 20.277800000000003,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_04_CW_20220608_GP051808_10788.png",
+   "id": "18_ALRA_04_CW_20220608_GP051808_10788",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster at upper right edge (model 0.23) and at the right box area appear only partly labelled; top-right lobster has no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 94.583365,
+       "y": 16.66665,
+       "width": 5.4166700000000025,
+       "height": 13.1481,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 89.53125000000001,
+       "y": 75.37035,
+       "width": 10.468699999999995,
+       "height": 23.33329999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 57.395849999999996,
+       "y": 42.222249999999995,
+       "width": 11.302100000000005,
+       "height": 16.666700000000006,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 43.90625,
+       "y": 51.66664999999999,
+       "width": 12.81250000000001,
+       "height": 15.648100000000017,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 61.614625000000004,
+       "y": 84.25925,
+       "width": 7.34375,
+       "height": 15.74070000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_04_CW_20220608_GP051808_12586.png",
+   "id": "18_ALRA_04_CW_20220608_GP051808_12586",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobsters at top (model 0.87) and right of bait (model 0.85) are not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 50.05205,
+       "y": 43.14815,
+       "width": 11.302100000000005,
+       "height": 23.8889,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 63.4375,
+       "y": 49.0741,
+       "width": 12.604199999999999,
+       "height": 17.5,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 61.19795,
+       "y": 77.03705,
+       "width": 11.56250000000001,
+       "height": 11.759300000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 63.333385,
+       "y": 4.2593,
+       "width": 9.270829999999997,
+       "height": 12.4074,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 0.0,
+       "y": 69.68518292462385,
+       "width": 10.677083333333334,
+       "height": 9.17592931676794,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.165
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_05_CW_20220608_GP050283_04495.png",
+   "id": "18_ALRA_05_CW_20220608_GP050283_04495",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster at the bait (model 0.20) is not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 46.6667,
+       "y": 43.9815,
+       "width": 10.0,
+       "height": 14.536999999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_06_CW_20220613_GP061690_23374.png",
+   "id": "18_ALRA_06_CW_20220613_GP061690_23374",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Two clear lobsters (model 0.92, 0.80) are not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 80.72911500000001,
+       "y": -1.0000000000287557e-05,
+       "width": 5.1041700000000025,
+       "height": 12.6852,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 28.020809999999994,
+       "y": 36.296299999999995,
+       "width": 9.739580000000002,
+       "height": 17.222200000000008,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 44.84371000000001,
+       "y": 27.68525,
+       "width": 9.114579999999997,
+       "height": 20.6481,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 93.906225,
+       "y": 6.1110999999999995,
+       "width": 6.09375,
+       "height": 14.6296,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 40.364599999999996,
+       "y": 2.0000000000575113e-05,
+       "width": 12.239600000000005,
+       "height": 14.537,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 52.083349999999996,
+       "y": 51.6667,
+       "width": 10.833300000000001,
+       "height": 21.944399999999998,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 35.34895896911621,
+       "y": 74.53703703703704,
+       "width": 5.296875635782878,
+       "height": 7.212965223524305,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.15
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_06_CW_20220613_GP061690_25172.png",
+   "id": "18_ALRA_06_CW_20220613_GP061690_25172",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster at lower left (model 0.77) is not labelled; one box is split oddly."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 21.666684999999998,
+       "y": 40.370354999999996,
+       "width": 8.020830000000002,
+       "height": 8.888890000000007,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 46.35416,
+       "y": 25.55555,
+       "width": 8.802080000000002,
+       "height": 18.796300000000002,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 27.08329,
+       "y": 38.518499999999996,
+       "width": 9.635419999999998,
+       "height": 17.037000000000003,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 80.781225,
+       "y": 1.9999999999187335e-05,
+       "width": 4.8437499999999885,
+       "height": 13.3333,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 20.781249999999996,
+       "y": 65.55560000000001,
+       "width": 10.572899999999999,
+       "height": 22.222199999999994,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_07_CW_20220613_GP050284_09889.png",
+   "id": "18_ALRA_07_CW_20220613_GP050284_09889",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Two clear lobsters (model 0.94, 0.75) are not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 6.510414999999999,
+       "y": 65.18520000000001,
+       "width": 4.166670000000001,
+       "height": 15.185199999999993,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 42.864599999999996,
+       "y": 34.07404999999999,
+       "width": 11.770799999999996,
+       "height": 16.57410000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 56.354150000000004,
+       "y": 41.11110000000001,
+       "width": 11.822899999999983,
+       "height": 25.277799999999992,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 83.020835,
+       "y": 92.314805,
+       "width": 8.958329999999986,
+       "height": 7.68519000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 72.29168499999999,
+       "y": 23.703699999999998,
+       "width": 9.895830000000009,
+       "height": 12.407400000000004,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 81.66669999999999,
+       "y": 28.240750000000002,
+       "width": 10.729199999999999,
+       "height": 11.0185,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_07_CW_20220613_GP050284_29667.png",
+   "id": "18_ALRA_07_CW_20220613_GP050284_29667",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Two clear lobsters (model 0.79, 0.87) are not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 12.187515,
+       "y": 1.1111049999999998,
+       "width": 1.9791700000000005,
+       "height": 5.92593,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 96.56255000000002,
+       "y": 24.81480000000001,
+       "width": 3.4375,
+       "height": 14.722199999999992,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 24.166649999999997,
+       "y": 93.88884499999999,
+       "width": 10.677099999999996,
+       "height": 6.111109999999993,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 68.43744999999998,
+       "y": 22.59255,
+       "width": 10.416699999999999,
+       "height": 21.388900000000003,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 31.66665,
+       "y": 57.962950000000006,
+       "width": 12.4479,
+       "height": 21.111100000000008,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 49.84377500000001,
+       "y": 15.925900000000002,
+       "width": 8.906250000000005,
+       "height": 17.1296,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_08_CW_20220616_GP060048_05394.png",
+   "id": "18_ALRA_08_CW_20220616_GP060048_05394",
+   "split": "test",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster at bottom right is not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 64.47918499999999,
+       "y": 1.3888800000000008,
+       "width": 4.895830000000008,
+       "height": 15.185199999999996,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 39.791650000000004,
+       "y": 21.759249999999998,
+       "width": 7.1875,
+       "height": 21.759300000000003,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_08_CW_20220616_GP060048_17081.png",
+   "id": "18_ALRA_08_CW_20220616_GP060048_17081",
+   "split": "test",
+   "audit_verdict": "missing",
+   "audit_note": "Clear lobster on the bait is not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 58.85415,
+       "y": 24.0741,
+       "width": 10.833300000000001,
+       "height": 14.8148,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_09_CW_20220623_GP071637_08990.png",
+   "id": "18_ALRA_09_CW_20220623_GP071637_08990",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster below the bait is not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 69.270875,
+       "y": 13.703650000000001,
+       "width": 7.03125,
+       "height": 13.981499999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 56.041700000000006,
+       "y": 16.944449999999996,
+       "width": 6.25,
+       "height": 13.518500000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_09_CW_20220623_GP071637_10788.png",
+   "id": "18_ALRA_09_CW_20220623_GP071637_10788",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster below the bait is not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 68.229135,
+       "y": 87.4074,
+       "width": 7.7083299999999975,
+       "height": 12.592600000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 90.10421500000001,
+       "y": 41.29634999999999,
+       "width": 6.979169999999992,
+       "height": 21.018500000000003,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_10_CW_20220623_GP050063_23374.png",
+   "id": "18_ALRA_10_CW_20220623_GP050063_23374",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster at the bait (top) not boxed; the upper box sits on an empty spot."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 47.083315000000006,
+       "y": 44.07404999999999,
+       "width": 7.604169999999997,
+       "height": 19.07410000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 45.520885,
+       "y": 11.666649999999999,
+       "width": 7.395830000000003,
+       "height": 13.3333,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_11_CW_20220608_GP059661_24273.png",
+   "id": "18_ALRA_11_CW_20220608_GP059661_24273",
+   "split": "test",
+   "audit_verdict": "missing",
+   "audit_note": "Three clear lobsters (model 0.58, 0.89, 0.77) are not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 48.33335999999999,
+       "y": 71.29625,
+       "width": 7.552080000000008,
+       "height": 26.851899999999993,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 52.395849999999996,
+       "y": 35.18515,
+       "width": 13.072900000000011,
+       "height": 13.425899999999997,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 64.37505,
+       "y": 60.1852,
+       "width": 10.9375,
+       "height": 22.40739999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 31.145850000000003,
+       "y": 81.20365000000001,
+       "width": 11.562499999999995,
+       "height": 18.79629999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 31.19795,
+       "y": 29.1667,
+       "width": 11.1979,
+       "height": 27.314799999999998,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_11_CW_20220608_GP059661_27869.png",
+   "id": "18_ALRA_11_CW_20220608_GP059661_27869",
+   "split": "test",
+   "audit_verdict": "missing",
+   "audit_note": "Two clear lobsters (model 0.68, 0.74) are not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 16.770815,
+       "y": 95.185185,
+       "width": 3.229169999999997,
+       "height": 4.629629999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 56.354099999999995,
+       "y": 38.9815,
+       "width": 10.104200000000011,
+       "height": 22.4074,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 46.562475,
+       "y": 66.2037,
+       "width": 8.90625,
+       "height": 24.7222,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 68.85416500000001,
+       "y": 80.37039999999999,
+       "width": 7.9166700000000025,
+       "height": 19.6296,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 29.53125,
+       "y": 38.333349999999996,
+       "width": 10.3125,
+       "height": 25.83329999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 75.88540000000002,
+       "y": 72.87039999999999,
+       "width": 13.906199999999995,
+       "height": 10.277800000000008,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALRA_12_CW_20220623_GP069667_05394.png",
+   "id": "18_ALRA_12_CW_20220623_GP069667_05394",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobsters at the bait and lower centre (model 0.35) are not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 0.0,
+       "y": 62.03699999999999,
+       "width": 3.3854200000000008,
+       "height": 12.5,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 66.88020706176758,
+       "y": 71.18518405490451,
+       "width": 11.281248728434244,
+       "height": 20.148151538990163,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.352
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/18_ALWH_03_CW_20220607_GP060518_13485.png",
+   "id": "18_ALWH_03_CW_20220607_GP060518_13485",
+   "split": "test",
+   "audit_verdict": "missing",
+   "audit_note": "Clear lobster at upper right (model 0.63) is not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 53.802035,
+       "y": 46.6666,
+       "width": 8.333330000000009,
+       "height": 25.3704,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 52.291664999999995,
+       "y": 22.499950000000002,
+       "width": 7.291669999999997,
+       "height": 16.7593,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 67.36979166666667,
+       "y": 15.787037037037036,
+       "width": 10.281251271565756,
+       "height": 12.981482611762154,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.612
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB1_03_CW_20220621_GP081811_30566.png",
+   "id": "19_SUB1_03_CW_20220621_GP081811_30566",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Possible third lobster below the right box (model 0.19)."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 53.593725,
+       "y": 36.11115,
+       "width": 7.34375,
+       "height": 23.6111,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 35.0,
+       "y": 50.3704,
+       "width": 11.354199999999999,
+       "height": 14.814799999999995,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 53.223959604899086,
+       "y": 60.12963189019097,
+       "width": 9.640623728434244,
+       "height": 25.185185185185187,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.188
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/19_SUB1_09_CW_20220627_GP081638_15283.png",
+   "id": "19_SUB1_09_CW_20220627_GP081638_15283",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster left of the bait (model 0.24) is not labelled."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 52.34375,
+       "y": 28.33335,
+       "width": 11.927099999999994,
+       "height": 11.759299999999996,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 41.151040395100914,
+       "y": 28.953704833984375,
+       "width": 12.817707061767578,
+       "height": 17.28703534161603,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.239
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_MACK_07_BW_20220812_GP029676_15574.png",
+   "id": "21_MACK_07_BW_20220812_GP029676_15574",
+   "split": "val",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster at lower left (model 0.50) has no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 63.385400000000004,
+       "y": 14.81485,
+       "width": 8.125,
+       "height": 11.0185,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 39.010400000000004,
+       "y": 49.444449999999996,
+       "width": 10.0,
+       "height": 16.203699999999998,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 12.37500031789144,
+       "y": 58.212964093243635,
+       "width": 9.281249046325684,
+       "height": 17.333334463614005,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.504
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 63.526039123535156,
+       "y": 7.861111252396195,
+       "width": 15.140628814697266,
+       "height": 19.407407266122323,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.199
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_MACK_11_BW_20220815_GP071731_05990.png",
+   "id": "21_MACK_11_BW_20220815_GP071731_05990",
+   "split": "test",
+   "audit_verdict": "missing",
+   "audit_note": "Lobsters right (model 0.71) and top-right (0.42) have no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 41.7708,
+       "y": 6.94445,
+       "width": 9.374999999999995,
+       "height": 25.648099999999996,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 53.33334,
+       "y": 12.7778,
+       "width": 9.947920000000003,
+       "height": 19.907400000000003,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 35.1042,
+       "y": 37.68525,
+       "width": 8.125,
+       "height": 25.740699999999997,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 71.04169999999999,
+       "y": 48.981449999999995,
+       "width": 8.125,
+       "height": 21.759300000000003,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 31.51044999999999,
+       "y": 70.6481,
+       "width": 9.687500000000005,
+       "height": 25.09259999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 16.30205,
+       "y": 42.870400000000004,
+       "width": 12.8125,
+       "height": 15.092600000000008,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 67.13544,
+       "y": 29.8148,
+       "width": 6.197919999999992,
+       "height": 10.0,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 57.84374872843424,
+       "y": 12.203703986273872,
+       "width": 5.875002543131511,
+       "height": 8.638889171459057,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.16
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_SUB6_03_BW_20220810_GP111645_07188.png",
+   "id": "21_SUB6_03_BW_20220810_GP111645_07188",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Several dark lobster shapes detected by the model (0.70, 0.66, 0.52, 0.76) have no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 57.3958,
+       "y": 29.2593,
+       "width": 12.135399999999995,
+       "height": 19.444400000000012,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 17.656225000000003,
+       "y": 9.814799999999998,
+       "width": 5.46875,
+       "height": 14.814800000000004,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 46.770849999999996,
+       "y": 80.27775,
+       "width": 12.708300000000007,
+       "height": 18.796300000000002,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 5.6770499999999995,
+       "y": 69.25925,
+       "width": 11.6667,
+       "height": 18.148100000000007,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 51.35414,
+       "y": 27.3148,
+       "width": 6.197919999999986,
+       "height": 14.629599999999996,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 60.416665,
+       "y": 2.0000000000575113e-05,
+       "width": 7.9166700000000025,
+       "height": 13.1481,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 47.500035,
+       "y": 0.0,
+       "width": 5.208330000000008,
+       "height": 6.481480000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 70.88535,
+       "y": 27.12965,
+       "width": 11.406300000000005,
+       "height": 16.203699999999998,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 46.770849999999996,
+       "y": 15.370400000000002,
+       "width": 9.062499999999995,
+       "height": 10.185199999999996,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 37.343765,
+       "y": 61.296350000000004,
+       "width": 7.9166700000000025,
+       "height": 13.33329999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 70.36465,
+       "y": 58.7037,
+       "width": 11.093700000000009,
+       "height": 19.81480000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 72.18744999999998,
+       "y": 77.96295,
+       "width": 5.9375,
+       "height": 11.574100000000008,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 85.390625,
+       "y": 24.537037037037038,
+       "width": 14.609375,
+       "height": 14.962963528103298,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.572
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_SUB6_03_BW_20220810_GP111645_14376.png",
+   "id": "21_SUB6_03_BW_20220810_GP111645_14376",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Several lobster shapes detected by the model (0.38-0.71) have no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 61.458324999999995,
+       "y": 5.8333499999999985,
+       "width": 7.96875,
+       "height": 21.018500000000003,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 80.72919999999999,
+       "y": 0.0,
+       "width": 7.5,
+       "height": 10.0,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 12.447935000000001,
+       "y": 8.518500000000001,
+       "width": 3.9583299999999992,
+       "height": 7.499999999999998,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 51.197900000000004,
+       "y": 25.55555,
+       "width": 8.74999999999999,
+       "height": 16.6667,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 4.6875,
+       "y": 69.72225,
+       "width": 11.875,
+       "height": 16.66669999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 15.572875000000002,
+       "y": 11.3889,
+       "width": 6.406249999999997,
+       "height": 13.055600000000004,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 75.78119999999998,
+       "y": 37.777750000000005,
+       "width": 11.718800000000005,
+       "height": 13.7037,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 24.479200000000002,
+       "y": 16.1111,
+       "width": 6.249999999999997,
+       "height": 12.685199999999995,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 39.84371,
+       "y": 76.7593,
+       "width": 6.614580000000003,
+       "height": 14.444400000000007,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 49.68753500000001,
+       "y": 42.59259,
+       "width": 6.4583299999999975,
+       "height": 9.722220000000005,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 12.968760000000001,
+       "y": 44.074079999999995,
+       "width": 6.9270799999999975,
+       "height": 9.444440000000005,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 85.98958333333333,
+       "y": 25.148148713288485,
+       "width": 14.010416666666666,
+       "height": 10.648148148148149,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.458
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_SUB6_04_BW_20220810_GP040299_22163.png",
+   "id": "21_SUB6_04_BW_20220810_GP040299_22163",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster at lower right (model 0.75) has no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 52.916650000000004,
+       "y": 86.57405,
+       "width": 9.687500000000005,
+       "height": 13.425900000000002,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 71.354135,
+       "y": 14.907399999999999,
+       "width": 4.5833299999999975,
+       "height": 12.685200000000005,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 33.80211,
+       "y": 53.611085,
+       "width": 9.739580000000002,
+       "height": 9.629629999999988,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 69.06253500000001,
+       "y": 66.94444999999999,
+       "width": 8.958329999999986,
+       "height": 11.481500000000016,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 48.125015,
+       "y": 38.14815,
+       "width": 7.604169999999997,
+       "height": 21.3889,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_SUB6_07_BW_20220812_GP041647_29351.png",
+   "id": "21_SUB6_07_BW_20220812_GP041647_29351",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster lower right (model 0.25) has no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 55.520799999999994,
+       "y": -5.000000000143778e-06,
+       "width": 6.8750000000000115,
+       "height": 8.148150000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 41.875,
+       "y": 11.01855,
+       "width": 10.104200000000004,
+       "height": 11.4815,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 65.10414999999999,
+       "y": 16.4815,
+       "width": 11.666700000000011,
+       "height": 15.462999999999997,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 61.68229420979818,
+       "y": 59.675925925925924,
+       "width": 6.729164123535156,
+       "height": 16.222223352502894,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.256
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_SUB6_09_BW_20220815_GP061825_06589.png",
+   "id": "21_SUB6_09_BW_20220815_GP061825_06589",
+   "split": "train",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster below the bait (model 0.38) has no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 42.76044,
+       "y": 62.96300000000001,
+       "width": 7.447919999999997,
+       "height": 17.50000000000001,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 52.916675000000005,
+       "y": 81.11110000000001,
+       "width": 8.28125,
+       "height": 12.96299999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 76.77083499999999,
+       "y": 30.00005,
+       "width": 8.333330000000009,
+       "height": 15.740699999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_SUB6_11_BW_20220815_GP041826_14975.png",
+   "id": "21_SUB6_11_BW_20220815_GP041826_14975",
+   "split": "val",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster below the bait (model 0.53) has no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 48.593790000000006,
+       "y": 12.03705,
+       "width": 9.635419999999991,
+       "height": 16.5741,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 11.354165,
+       "y": 57.036999999999985,
+       "width": 6.66667,
+       "height": 12.222200000000013,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 50.729150000000004,
+       "y": 47.87035000000001,
+       "width": 11.041700000000004,
+       "height": 14.351899999999995,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 36.4583,
+       "y": 52.8704,
+       "width": 10.729200000000004,
+       "height": 12.5,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 52.291666666666664,
+       "y": 68.36110998083043,
+       "width": 8.078123728434244,
+       "height": 18.027778908058448,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      },
+      "score": 0.512
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=Set 2000/batch_2 (2k - imgOnly)/21_SUB6_11_BW_20220815_GP041826_23361.png",
+   "id": "21_SUB6_11_BW_20220815_GP041826_23361",
+   "split": "val",
+   "audit_verdict": "missing",
+   "audit_note": "Lobster at bottom (model 0.28) has no box."
+  },
+  "predictions": [
+   {
+    "model_version": "yolo11n-5ep-local+existing-labels",
+    "result": [
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 37.083315,
+       "y": 46.481449999999995,
+       "width": 7.604169999999997,
+       "height": 11.6667,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 47.76039,
+       "y": 10.83335,
+       "width": 8.385420000000003,
+       "height": 18.703699999999998,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 51.4063,
+       "y": 47.5926,
+       "width": 10.156199999999995,
+       "height": 15.463000000000012,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 50.52084,
+       "y": 67.3148,
+       "width": 6.197919999999986,
+       "height": 20.09259999999999,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 16.9271,
+       "y": 46.66669999999999,
+       "width": 11.5104,
+       "height": 22.777800000000003,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     },
+     {
+      "type": "rectanglelabels",
+      "from_name": "label",
+      "to_name": "image",
+      "original_width": 1920,
+      "original_height": 1080,
+      "value": {
+       "x": 32.447915,
+       "y": 81.2963,
+       "width": 8.854169999999998,
+       "height": 12.777799999999996,
+       "rotation": 0,
+       "rectanglelabels": [
+        "lobster"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

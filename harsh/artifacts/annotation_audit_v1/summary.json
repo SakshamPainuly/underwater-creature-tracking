@@ -1,0 +1,10 @@
+{
+  "version": "annotation-audit-v1",
+  "items": 331,
+  "negatives": 241,
+  "positives": 90,
+  "bundles": 14,
+  "jpeg_width": 1440,
+  "jpeg_quality": 80,
+  "note": "Review copies only; never used for training. Raw files unchanged."
+}

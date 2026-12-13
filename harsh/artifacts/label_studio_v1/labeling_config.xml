@@ -1,0 +1,8 @@
+<View>
+  <Header value="$id  ($split) - audit: $audit_verdict"/>
+  <Text name="note" value="$audit_note"/>
+  <Image name="image" value="$image" zoom="true" brightnessControl="true" contrastControl="true"/>
+  <RectangleLabels name="label" toName="image">
+    <Label value="lobster" background="#ff8a3d"/>
+  </RectangleLabels>
+</View>

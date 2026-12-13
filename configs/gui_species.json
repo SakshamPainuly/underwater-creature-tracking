@@ -6,7 +6,7 @@
       "label": "Lobster",
       "animal": "lobster",
       "icon": "🦞",
-      "models": [{"id": "E027"}, {"id": "E001"}, {"id": "E004"}],
+      "models": [{"id": "E027"}],
       "sources": [
         {
           "label": "zExtra — never seen (unlabelled)", "kind": "raw", "name": "zExtra",

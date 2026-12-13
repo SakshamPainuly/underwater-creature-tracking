@@ -1,0 +1,15 @@
+# Pinned to the local .venv (Python 3.13.5) that the tests pass on, 16 Oct 2026.
+# Dataset inspection, canonical.py and evaluation.py need only numpy (+ opencv for conditions.py).
+# The Kaggle notebook installs ultralytics==8.4.177 on its own (smoke-tested there).
+numpy==2.5.3
+opencv-python==5.0.0.93
+torch==2.14.0
+torchvision==0.29.0
+ultralytics==8.4.155
+supervision==0.30.4
+fastapi==0.141.1
+uvicorn[standard]==0.53.0
+python-multipart==0.0.32
+pyarrow==25.0.1
+# Optional: exact-match check in tests/test_evaluation.py (skipped if missing)
+# pycocotools

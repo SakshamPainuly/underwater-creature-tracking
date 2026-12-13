@@ -1,0 +1,193 @@
+{
+  "decisions_sha": "7dfd0d54ba27343a",
+  "tally": {
+    "test": {
+      "slug": 238,
+      "unsure": 159,
+      "not": 78
+    },
+    "val": {
+      "slug": 168,
+      "unsure": 98,
+      "not": 82
+    },
+    "train": {
+      "unsure": 121,
+      "slug": 181,
+      "not": 58
+    }
+  },
+  "unknown_ids": [],
+  "added": {
+    "DEP_20240704_OHT_04_C2": {
+      "slugs": 46,
+      "points": 16318
+    },
+    "DEP_20240626_OHT_04_C5": {
+      "slugs": 64,
+      "points": 20932
+    },
+    "DEP_20240704_OHT_03_B1": {
+      "slugs": 95,
+      "points": 21051
+    },
+    "DEP_20240704_OHT_06_B4": {
+      "slugs": 42,
+      "points": 8542
+    },
+    "DEP_20240626_OHT_06_B1": {
+      "slugs": 36,
+      "points": 11363
+    },
+    "DEP_20240626_OHT_01_C2": {
+      "slugs": 35,
+      "points": 8041
+    },
+    "DEP_20240626_OHT_03_B3": {
+      "slugs": 16,
+      "points": 4015
+    },
+    "DEP_20240710_OHT_02_C5": {
+      "slugs": 42,
+      "points": 5634
+    },
+    "DEP_20240626_OHT_02_B4": {
+      "slugs": 13,
+      "points": 3280
+    },
+    "DEP_20240620_OHT_01_B4": {
+      "slugs": 1,
+      "points": 511
+    },
+    "DEP_20240704_OHT_01_C5": {
+      "slugs": 9,
+      "points": 1887
+    },
+    "DEP_20240710_OHT_04_B4": {
+      "slugs": 4,
+      "points": 695
+    },
+    "DEP_20240620_OHT_06_B1": {
+      "slugs": 3,
+      "points": 81
+    }
+  },
+  "pseudo": {
+    "kept_reviewed": 181,
+    "dropped": 179,
+    "unreviewed": 0,
+    "keep_unreviewed": true
+  },
+  "scores": [
+    {
+      "tracks": "v2_selftrain_reviewed_val",
+      "labels": "original",
+      "IDF1": 0.1916,
+      "IDR": 0.3281,
+      "MOTA": -0.9114,
+      "precision": 0.3142,
+      "recall": 0.7619,
+      "click_recall": 0.7688,
+      "id_switches": 399
+    },
+    {
+      "tracks": "v2_selftrain_reviewed_val",
+      "labels": "corrected",
+      "IDF1": 0.461,
+      "IDR": 0.4759,
+      "MOTA": 0.5221,
+      "precision": 0.7498,
+      "recall": 0.7983,
+      "click_recall": 0.7688,
+      "id_switches": 839
+    },
+    {
+      "tracks": "v2_selftrain_test",
+      "labels": "original",
+      "IDF1": 0.2558,
+      "IDR": 0.4305,
+      "MOTA": -0.9565,
+      "precision": 0.2998,
+      "recall": 0.7093,
+      "click_recall": 0.7188,
+      "id_switches": 362
+    },
+    {
+      "tracks": "v2_selftrain_test",
+      "labels": "corrected",
+      "IDF1": 0.6694,
+      "IDR": 0.6695,
+      "MOTA": 0.6217,
+      "precision": 0.814,
+      "recall": 0.8142,
+      "click_recall": 0.7188,
+      "id_switches": 609
+    },
+    {
+      "tracks": "v2_selftrain_val",
+      "labels": "original",
+      "IDF1": 0.2217,
+      "IDR": 0.3656,
+      "MOTA": -0.7494,
+      "precision": 0.3391,
+      "recall": 0.7792,
+      "click_recall": 0.7884,
+      "id_switches": 359
+    },
+    {
+      "tracks": "v2_selftrain_val",
+      "labels": "corrected",
+      "IDF1": 0.6218,
+      "IDR": 0.6249,
+      "MOTA": 0.6568,
+      "precision": 0.8281,
+      "recall": 0.8363,
+      "click_recall": 0.7884,
+      "id_switches": 499
+    },
+    {
+      "tracks": "v2_test",
+      "labels": "original",
+      "IDF1": 0.1928,
+      "IDR": 0.2406,
+      "MOTA": -0.5031,
+      "precision": 0.3343,
+      "recall": 0.4999,
+      "click_recall": 0.5065,
+      "id_switches": 293
+    },
+    {
+      "tracks": "v2_test",
+      "labels": "corrected",
+      "IDF1": 0.4366,
+      "IDR": 0.3563,
+      "MOTA": 0.384,
+      "precision": 0.8086,
+      "recall": 0.511,
+      "click_recall": 0.5066,
+      "id_switches": 560
+    },
+    {
+      "tracks": "v2_val",
+      "labels": "original",
+      "IDF1": 0.2112,
+      "IDR": 0.273,
+      "MOTA": -0.4127,
+      "precision": 0.3723,
+      "recall": 0.59,
+      "click_recall": 0.6015,
+      "id_switches": 305
+    },
+    {
+      "tracks": "v2_val",
+      "labels": "corrected",
+      "IDF1": 0.4604,
+      "IDR": 0.3908,
+      "MOTA": 0.4982,
+      "precision": 0.8623,
+      "recall": 0.6017,
+      "click_recall": 0.6015,
+      "id_switches": 637
+    }
+  ]
+}

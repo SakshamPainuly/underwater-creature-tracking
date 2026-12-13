@@ -1,22 +1,58 @@
 # Underwater Creature Video Tracking Software (CSCI 555)
 
-Detection-first pipeline for underwater creature video analysis. Initial use case:
-lobster detection (`0: lobster`) on a biology-department-provided dataset. Dataset-specific
+DeepSight: detection-first pipeline for underwater creature footage. The first target class is
+lobster (`0: lobster`), on a dataset provided by the biology department. Dataset-specific
 paths, naming and label policies live in `src/dataset_audit/config.py`.
+
+## Code listing
+
+| Folder | What it contains |
+|---|---|
+| [`src/`](src) | Pipeline code: data audit and split, dataset building, training and evaluation, detection, reporting |
+| [`scripts/`](scripts) | Commands that run each step, and the lobster interface (`gui_app.py`) |
+| [`tests/`](tests) | Automated tests |
+| [`configs/experiments/`](configs/experiments) | One settings file per training run |
+| [`notebooks/`](notebooks) | Colab and Kaggle notebooks used for training and testing |
+| [`experiments/`](experiments) | Recorded results of each registered run |
+| [`harsh/`](harsh) | Harsh's lobster and Tritonia sea-slug work, including the live tracker |
+| [`docs/`](docs) | Data card, decision log, experiment log, reports |
+
+The raw data is not in this repository.
+
+## Run the GUI
+
+The lobster detector runs on an ordinary computer, without a GPU.
+
+1. Download the repository (green **Code** button, then **Download ZIP**, and unzip it) or clone it.
+2. Install Python 3.10 or newer from python.org (on Windows, tick "Add python.exe to PATH").
+3. Open the `scripts` folder and double-click `start_gui.bat` (Windows) or `start_gui.command` (Mac).
+   The first start installs the packages and downloads the final model, E027, which takes several minutes.
+4. The app opens in the browser. Choose the **Upload an image** tab and add an underwater image.
+
+The **Browse a source** tab needs the project's images, which are not in this repository. The model is also
+on the [Releases page](https://github.com/SakshamPainuly/underwater-creature-tracking/releases).
 
 Project rules for contributors and Claude Code: `CLAUDE.md`. Data card: `docs/DATASET.md`.
 Decisions: `docs/DECISIONS.md`. Experiments: `docs/EXPERIMENTS.md`.
 
 ## Status
 
-Phases 1–2 (dataset audit, session-level split, negative-image audit, YOLO dataset view)
-and P3 (versioning, provenance, tests) are implemented. P4 (Colab training, experiment configs,
-run records; docs/COLAB.md) is complete on `p4/colab-baseline`: **E001, the first baseline lobster
-detector, was trained on Colab (100 epochs, val mAP50 0.8527) and evaluated once on the held-out
-test split (mAP50 0.8974)**. Every result must be reported with the v1 limitations in
-docs/DATASET.md — the test split measures generalization to new *sessions*, not new *sites*.
-E002 (imgsz 1280) is configured but not run. No tracking or video work has started: the delivery
-contains no video (docs/DATASET.md).
+The lobster detector is trained, tuned and tested. Its test score on the six held-out sessions (v1 test split):
+
+| Model | Data | mAP50 | mAP50-95 |
+|---|---|---|---|
+| **E027: YOLO26l, final lobster model** | v4 | **0.9096** | **0.6966** |
+
+Earlier models and all comparisons are in docs/EXPERIMENTS.md.
+
+On a Swedish site kept out of training (Zenodo "sk"), E027 scored mAP50 0.5663 and mAP50-95 0.3892.
+The v1 test shares its sites, and mostly its dates, with the training data: it measures generalization
+to new *sessions*, not new *sites*. Substrate and visibility metadata is mostly missing, and zExtra is
+excluded (docs/DATASET.md).
+
+RT-DETR (E003, E005) and the Tritonia sea-slug models are in docs/EXPERIMENTS.md. The lobster delivery
+contains no video, so there are no lobster tracking results.
+
 `data/raw/biology/` and `data/raw/enhanced_2026-09/` (D-017) are read-only and never written to by any script.
 
 ## Project layout
@@ -31,11 +67,13 @@ data/
 src/dataset_audit/     scan, xlsx metadata, split, image manifest, versioning (stdlib only)
 src/yolo_prep/         YOLO dataset view builder (stdlib only); verify.py (Ultralytics, GPU only)
 src/training/          experiment configs + run records (stdlib); train.py (GPU only)
+src/detect/            model loading, prediction and settings for the interface; portable bundle
+src/reporting/         result summaries and comparison reports
 configs/experiments/   E###_<slug>.yaml experiment configs
 experiments/           registry.csv (registered full runs), final_candidates.csv (declared test candidates)
   records/<E###>/      committed run metadata: run_record.json, results.csv, final_test_record.json (D-013)
-notebooks/             Colab notebooks (call scripts only): colab_train_baseline (E001/E002),
-                       colab_train_rtdetr (E003)
+notebooks/             Colab and Kaggle notebooks (call scripts only)
+harsh/                 Harsh's own pipelines and experiments
 scripts/               CLI entry points
 tests/                 CPU unit tests (stdlib unittest)
 docs/                  data card, decision log, experiment log
@@ -46,6 +84,9 @@ docs/                  data card, decision log, experiment log
 - Local development PC: Python ≥ 3.10, standard library only (`requirements.txt` is empty on purpose).
 - Colab / Kaggle GPU: `pip install -r requirements-gpu.txt` (pins `ultralytics==8.4.155`).
   Never install it on the local PC.
+
+- Graphical interface (CPU, in a virtual environment): install as described in `requirements-gui.txt`,
+  then `streamlit run scripts/gui_app.py`. The launchers in Run the GUI do both.
 
 ## Dataset versions
 

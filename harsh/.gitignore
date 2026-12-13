@@ -1,0 +1,56 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.venv-live/
+
+# Raw data: never tracked or edited (lives on iCloud Desktop / Kaggle datasets)
+/AI Lobster Training Dataset/
+/zExtra Photos/
+
+# Model weights and Kaggle results
+*.pt
+lobster_results*.zip
+
+# Artifacts: track only small, reproducibility-critical metadata
+/artifacts/*
+!/artifacts/canonical_v1/
+!/artifacts/canonical_v2/
+/artifacts/canonical_v2/labels/
+!/artifacts/canonical_v2_labels.zip
+!/artifacts/label_studio_v1/
+!/artifacts/annotation_audit_v1/
+/artifacts/annotation_audit_v1/bundles/
+
+# Large research PDFs and generated preview images
+/research/**/*.pdf
+/bounding_box_previews_20/
+/set_2000_bounding_box_previews_5/
+/*.png
+/*.jpg
+!/artifacts/external_v1/
+/artifacts/external_v1/kso_homarus/images/
+/artifacts/external_v1/kso_homarus/labels/
+
+# Assembled view of original + augmented images (clones/moves; rebuild with tools/augmentation/build_data_folder.py)
+/Original + Augmented Data/
+
+# Tritonia pipeline work folders (data, crops, weights) live outside the repo; guard against strays
+/tritonia_work/
+/tritonia_raw/
+
+# Presentation decks, drafts and build scratch (generated binaries; not source)
+/.presentation-build/
+/output/
+/*.pptx
+/Week 2 slide images/
+
+# Label review pages and decisions (contain the professor's footage)
+/tritonia/label_review/
+tritonia/unlabelled_results/local/
+
+# Image detector bundles (tritonia/live/detector): sample frames are the labs' data; weights are covered by *.pt
+/tritonia/live/detector/samples/
+
+# GUI bundle for the live app (export with scripts/export_gui_bundle.py)
+/tritonia/live/detector/

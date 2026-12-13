@@ -1,0 +1,79 @@
+[
+  {
+    "image_id": "06_HERR_02_CW_20200901_GP299683_00001",
+    "width": 1920,
+    "height": 1088,
+    "non_dark_mean_RGB": [
+      9.38,
+      175.55,
+      65.74
+    ],
+    "fraction_all_channels_le_8": 0.0
+  },
+  {
+    "image_id": "06_HERR_08_CW_20200903_GP120003_00001",
+    "width": 1920,
+    "height": 1088,
+    "non_dark_mean_RGB": [
+      4.18,
+      118.93,
+      35.91
+    ],
+    "fraction_all_channels_le_8": 0.0
+  },
+  {
+    "image_id": "06_HERR_10_CW_20200905_GP123167_04951",
+    "width": 1920,
+    "height": 1088,
+    "non_dark_mean_RGB": [
+      3.78,
+      195.94,
+      0.09
+    ],
+    "fraction_all_channels_le_8": 0.0
+  },
+  {
+    "image_id": "16_HERR_01_CW_20220509_GP141792scene00001",
+    "width": 1920,
+    "height": 1088,
+    "non_dark_mean_RGB": [
+      16.49,
+      189.18,
+      36.03
+    ],
+    "fraction_all_channels_le_8": 0.034
+  },
+  {
+    "image_id": "18_ALRA_04_CW_20220608_GP051808_08091",
+    "width": 1920,
+    "height": 1080,
+    "non_dark_mean_RGB": [
+      16.36,
+      162.65,
+      33.22
+    ],
+    "fraction_all_channels_le_8": 0.0004
+  },
+  {
+    "image_id": "18_ALRA_07_CW_20220613_GP050284_29667",
+    "width": 1920,
+    "height": 1080,
+    "non_dark_mean_RGB": [
+      21.96,
+      156.51,
+      50.9
+    ],
+    "fraction_all_channels_le_8": 0.0
+  },
+  {
+    "image_id": "21_SUB6_10_BW_20220815_GP080026_13777",
+    "width": 1920,
+    "height": 1080,
+    "non_dark_mean_RGB": [
+      21.57,
+      190.37,
+      10.19
+    ],
+    "fraction_all_channels_le_8": 0.0
+  }
+]

@@ -1,0 +1,3466 @@
+[
+ {
+  "id": "06_HERR_02_CW_20200901_GP299683_01801",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_01801.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.42,
+     0.59
+    ]
+   ],
+   "note": "Dark elongated segmented shape under the bait bag could be a partly hidden lobster; also a fish left of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP299683_04051",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_04051.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.4,
+     0.393
+    ]
+   ],
+   "note": "Banded dark shape at top-left edge of bait bag; possibly a lobster partly under the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP299683_04951",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_04951.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.524,
+     0.478
+    ]
+   ],
+   "note": "Banded, segmented body right of the bait bag, like the labelled lobsters in this deployment."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP299683_05851",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_05851.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.4,
+     0.345
+    ]
+   ],
+   "note": "Dark banded shape at upper-left of bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP299683_06751",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_06751.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.369,
+     0.564
+    ]
+   ],
+   "note": "Dark banded body at lower-left of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP299683_07201",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_07201.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.385,
+     0.564
+    ]
+   ],
+   "note": "Dark banded lobster-shaped body lying at lower-left of the bait bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP299683_08101",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_08101.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.38,
+     0.573
+    ]
+   ],
+   "note": "Same banded body at lower-left of bag as in 07201."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP299683_08551",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_08551.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.383,
+     0.583
+    ]
+   ],
+   "note": "Dark banded shapes at lower-left of bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP299683_09451",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_09451.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.449,
+     0.708
+    ]
+   ],
+   "note": "Banded body with legs directly below the bait bag; a crab sits on top of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP299683_09901",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_09901.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.469,
+     0.694
+    ]
+   ],
+   "note": "Banded body below the bag, same position as 09451."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP299683_12151",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_12151.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.39,
+     0.667
+    ]
+   ],
+   "note": "Banded lobster-like body at lower-left of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP299683_12601",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_12601.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.41,
+     0.625
+    ]
+   ],
+   "note": "Striped legs/antennae and body just below the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP299683_13051",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP299683_13051.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.515,
+     0.799
+    ]
+   ],
+   "note": "Dark elongated banded shape below-right of bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP309683_00001",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_00001.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.49,
+     0.83
+    ]
+   ],
+   "note": "Dark banded mass below the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP309683_03151",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_03151.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.638,
+     0.411
+    ]
+   ],
+   "note": "Elongated banded body with antennae up-right of the bag, heading toward it; possible second animal under the bag on the left."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP309683_04051",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_04051.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.395,
+     0.2
+    ]
+   ],
+   "note": "Dark banded shape above the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP309683_04951",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_04951.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.39,
+     0.57
+    ]
+   ],
+   "note": "Dark banded shape at left of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP309683_06301",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_06301.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.422,
+     0.806
+    ]
+   ],
+   "note": "Banded lobster-shaped body with tail below the bag, matching the labelled lobster in GP299683_06301."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP309683_06751",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_06751.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.41,
+     0.875
+    ]
+   ],
+   "note": "Banded shape near the bottom, below the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP309683_07201",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_07201.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.39,
+     0.875
+    ]
+   ],
+   "note": "Striped body near the bottom centre, below the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP309683_08551",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_08551.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.594,
+     0.569
+    ]
+   ],
+   "note": "Banded dark shape right of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_02_CW_20200901_GP309683_09451",
+  "source": "set2000",
+  "group": "06_HERR_02_CW_20200901",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_02_CW_20200901_GP309683_09451.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.352,
+     0.569
+    ],
+    [
+     0.656,
+     0.542
+    ]
+   ],
+   "note": "Banded shapes either side of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_08_CW_20200903_GP120003_01351",
+  "source": "set2000",
+  "group": "06_HERR_08_CW_20200903",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP120003_01351.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 1,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.53,
+     0.62
+    ]
+   ],
+   "note": "Banded lobster tail beside the mesh bait bag; labelled frames in this deployment box the same spot."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_08_CW_20200903_GP120003_02251",
+  "source": "set2000",
+  "group": "06_HERR_08_CW_20200903",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP120003_02251.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 1,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.52,
+     0.77
+    ]
+   ],
+   "note": "Banded body right of the bait bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_08_CW_20200903_GP120003_02701",
+  "source": "set2000",
+  "group": "06_HERR_08_CW_20200903",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP120003_02701.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 1,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.53,
+     0.7
+    ]
+   ],
+   "note": "Banded lobster on the bait bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_08_CW_20200903_GP120003_05851",
+  "source": "set2000",
+  "group": "06_HERR_08_CW_20200903",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP120003_05851.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 1,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.58,
+     0.73
+    ]
+   ],
+   "note": "Clear banded tail up-right of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_08_CW_20200903_GP120003_07201",
+  "source": "set2000",
+  "group": "06_HERR_08_CW_20200903",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP120003_07201.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 1,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.55,
+     0.64
+    ]
+   ],
+   "note": "Banded tail right of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_08_CW_20200903_GP120003_07651",
+  "source": "set2000",
+  "group": "06_HERR_08_CW_20200903",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP120003_07651.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 1,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.52,
+     0.61
+    ]
+   ],
+   "note": "Banded tail above the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_08_CW_20200903_GP120003_08101",
+  "source": "set2000",
+  "group": "06_HERR_08_CW_20200903",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP120003_08101.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 1,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.51,
+     0.64
+    ]
+   ],
+   "note": "Clear banded tail above the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_08_CW_20200903_GP130003_04051",
+  "source": "set2000",
+  "group": "06_HERR_08_CW_20200903",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP130003_04051.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 1,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.57,
+     0.64
+    ],
+    [
+     0.64,
+     0.67
+    ]
+   ],
+   "note": "Two banded lobsters right of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_08_CW_20200903_GP130003_08101",
+  "source": "set2000",
+  "group": "06_HERR_08_CW_20200903",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP130003_08101.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 1,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [],
+   "note": "Only the bait bag and fish clearly visible."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_08_CW_20200903_GP130003_08551",
+  "source": "set2000",
+  "group": "06_HERR_08_CW_20200903",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_08_CW_20200903_GP130003_08551.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 1,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [],
+   "note": "Only the bait bag and fish clearly visible."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_10_CW_20200905_GP113167_03151",
+  "source": "set2000",
+  "group": "06_HERR_10_CW_20200905",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_10_CW_20200905_GP113167_03151.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 2,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [],
+   "note": "Fish on the bait; mesh bag pattern can look banded."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_10_CW_20200905_GP113167_04951",
+  "source": "set2000",
+  "group": "06_HERR_10_CW_20200905",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_10_CW_20200905_GP113167_04951.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 2,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.48,
+     0.67
+    ]
+   ],
+   "note": "Orange banded shape at the bait; could be the mesh bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_10_CW_20200905_GP113167_06751",
+  "source": "set2000",
+  "group": "06_HERR_10_CW_20200905",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_10_CW_20200905_GP113167_06751.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 2,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.51,
+     0.67
+    ]
+   ],
+   "note": "Orange banded shape at the bait; could be the mesh bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_10_CW_20200905_GP113167_07651",
+  "source": "set2000",
+  "group": "06_HERR_10_CW_20200905",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_10_CW_20200905_GP113167_07651.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 2,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.5,
+     0.67
+    ]
+   ],
+   "note": "Possible banded body at the bait among fish."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_10_CW_20200905_GP113167_08551",
+  "source": "set2000",
+  "group": "06_HERR_10_CW_20200905",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_10_CW_20200905_GP113167_08551.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.47,
+     0.66
+    ]
+   ],
+   "note": "Banded crustacean at the bait (model 0.21)."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_10_CW_20200905_GP113167_09901",
+  "source": "set2000",
+  "group": "06_HERR_10_CW_20200905",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_10_CW_20200905_GP113167_09901.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1088,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 2,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.48,
+     0.67
+    ]
+   ],
+   "note": "Orange banded shape at the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_11_CW_20200905_GP100004_11980",
+  "source": "set2000",
+  "group": "06_HERR_11_CW_20200905",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_11_CW_20200905_GP100004_11980.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 1,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.648,
+     0.25
+    ]
+   ],
+   "note": "Banded object near the top right; model hit (0.27) is the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_11_CW_20200905_GP100004_28752",
+  "source": "set2000",
+  "group": "06_HERR_11_CW_20200905",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_11_CW_20200905_GP100004_28752.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 1,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.55,
+     0.87
+    ]
+   ],
+   "note": "Faint shape in the model box (0.26) right of the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_00000",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_00000.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.625,
+     0.611
+    ]
+   ],
+   "note": "Lobster with claws above the orange bait bag; other crustacean shapes around the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_01797",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_01797.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.434,
+     0.68
+    ],
+    [
+     0.656,
+     0.54
+    ]
+   ],
+   "note": "Banded lobster left of the bag (model 0.17) and another up-right."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_02396",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_02396.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.125,
+     0.68
+    ],
+    [
+     0.68,
+     0.5
+    ],
+    [
+     0.69,
+     0.79
+    ]
+   ],
+   "note": "Several lobsters: one clear at left edge with claws, others around the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_03594",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_03594.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.5,
+     0.375
+    ],
+    [
+     0.56,
+     0.68
+    ]
+   ],
+   "note": "Lobster above the bag (model 0.17) and another at the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_05990",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_05990.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.57,
+     0.32
+    ],
+    [
+     0.45,
+     0.72
+    ],
+    [
+     0.53,
+     0.9
+    ]
+   ],
+   "note": "Clear lobster near top centre; more at the bait bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_09584",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_09584.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.453,
+     0.222
+    ],
+    [
+     0.45,
+     0.64
+    ]
+   ],
+   "note": "Clear lobster with claws at upper left-centre; another left of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_13777",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_13777.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.648,
+     0.625
+    ],
+    [
+     0.1,
+     0.29
+    ]
+   ],
+   "note": "Lobster right of the bag (model 0.16) and one at the far left."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_14376",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_14376.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.648,
+     0.625
+    ]
+   ],
+   "note": "Banded lobster up-right of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_14975",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_14975.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.625,
+     0.68
+    ]
+   ],
+   "note": "Banded lobster right of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_17371",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_17371.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.6,
+     0.76
+    ]
+   ],
+   "note": "Banded body right of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_17970",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_17970.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.64,
+     0.757
+    ]
+   ],
+   "note": "Fish swarm at bag; faint banded shape to the right."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_18569",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_18569.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.69,
+     0.85
+    ],
+    [
+     0.61,
+     0.75
+    ]
+   ],
+   "note": "Banded lobster lower right (model 0.19)."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_19767",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_19767.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.645,
+     0.66
+    ]
+   ],
+   "note": "Lobster right of the bag (model 0.21)."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_20366",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_20366.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.625,
+     0.736
+    ]
+   ],
+   "note": "Banded lobster right of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_20965",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_20965.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.6,
+     0.667
+    ]
+   ],
+   "note": "Banded lobster up-right of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_22163",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_22163.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.586,
+     0.667
+    ]
+   ],
+   "note": "Banded lobster on the right side of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_22762",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_22762.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.55,
+     0.86
+    ],
+    [
+     0.77,
+     0.83
+    ]
+   ],
+   "note": "Banded shapes below the bag and to the right."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_23960",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_23960.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.426,
+     0.597
+    ]
+   ],
+   "note": "Banded lobster up-left of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_24559",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_24559.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.46,
+     0.68
+    ]
+   ],
+   "note": "Banded body left of the bag among fish."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_25158",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_25158.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.44,
+     0.68
+    ]
+   ],
+   "note": "Banded body left of the bag among fish."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_25757",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_25757.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.53,
+     0.78
+    ]
+   ],
+   "note": "Fish around the bag; possible banded body at lower left of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_26955",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_26955.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.52,
+     0.71
+    ]
+   ],
+   "note": "Banded lobster against the bag (model 0.20)."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_27554",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_27554.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.52,
+     0.81
+    ],
+    [
+     0.61,
+     0.94
+    ]
+   ],
+   "note": "Lobster at the bag (model 0.17) and crustacean below it."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_28153",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_28153.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.5,
+     0.82
+    ],
+    [
+     0.66,
+     0.88
+    ]
+   ],
+   "note": "Banded lobsters left and right of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_29351",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_29351.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.48,
+     0.78
+    ],
+    [
+     0.65,
+     0.86
+    ]
+   ],
+   "note": "Banded lobster left of the bag and another lower right (model 0.19)."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_29950",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_29950.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.65,
+     0.96
+    ]
+   ],
+   "note": "Fish around the bag; banded shape at the bottom edge."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_30549",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_30549.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.49,
+     0.76
+    ]
+   ],
+   "note": "Banded lobster left of the bag."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "06_HERR_12_BW_20200906_GP128224_31747",
+  "source": "set2000",
+  "group": "06_HERR_12_BW_20200906",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/06_HERR_12_BW_20200906_GP128224_31747.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [],
+   "note": "Fish around the bag; no clear lobster."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "13_CHOR_03_AW_20210803_GP199637_01798",
+  "source": "set2000",
+  "group": "13_CHOR_03_AW_20210803",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/13_CHOR_03_AW_20210803_GP199637_01798.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 3,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.43,
+     0.3
+    ]
+   ],
+   "note": "Elongated dark shape upper-left of the bait, similar to labelled lobsters here."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "13_CHOR_03_AW_20210803_GP199637_11687",
+  "source": "set2000",
+  "group": "13_CHOR_03_AW_20210803",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/13_CHOR_03_AW_20210803_GP199637_11687.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 3,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.37,
+     0.4
+    ]
+   ],
+   "note": "Dark smudge in the model box (0.21) left of the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "13_CHOR_03_AW_20210803_GP199637_22475",
+  "source": "set2000",
+  "group": "13_CHOR_03_AW_20210803",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/13_CHOR_03_AW_20210803_GP199637_22475.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 3,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.53,
+     0.43
+    ]
+   ],
+   "note": "Dark curved shape below the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "13_CHOR_03_AW_20210803_GP199637_29667",
+  "source": "set2000",
+  "group": "13_CHOR_03_AW_20210803",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/13_CHOR_03_AW_20210803_GP199637_29667.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 3,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.475,
+     0.4
+    ]
+   ],
+   "note": "Dark elongated body below-left of the bait, similar in look to labelled lobsters in this deployment."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "13_CHOR_03_AW_20210803_GP199637_31465",
+  "source": "set2000",
+  "group": "13_CHOR_03_AW_20210803",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/13_CHOR_03_AW_20210803_GP199637_31465.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 3,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.45,
+     0.45
+    ]
+   ],
+   "note": "Dark elongated shape left of and below the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "18_ALHE_01_CW_20220607_GP071807_00000",
+  "source": "set2000",
+  "group": "18_ALHE_01_CW_20220607",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALHE_01_CW_20220607_GP071807_00000.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.53,
+     0.6
+    ]
+   ],
+   "note": "Clear banded lobster at the bait (model 0.26); right model box is a rock."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "18_ALHE_01_CW_20220607_GP071807_00899",
+  "source": "set2000",
+  "group": "18_ALHE_01_CW_20220607",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALHE_01_CW_20220607_GP071807_00899.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.48,
+     0.5
+    ],
+    [
+     0.37,
+     0.86
+    ]
+   ],
+   "note": "Two clear lobsters: at the bait and lower-left."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "18_ALHE_01_CW_20220607_GP071807_01798",
+  "source": "set2000",
+  "group": "18_ALHE_01_CW_20220607",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALHE_01_CW_20220607_GP071807_01798.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.55,
+     0.63
+    ]
+   ],
+   "note": "Clear banded lobster at the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "18_ALHE_01_CW_20220607_GP071807_15283",
+  "source": "set2000",
+  "group": "18_ALHE_01_CW_20220607",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALHE_01_CW_20220607_GP071807_15283.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.54,
+     0.57
+    ]
+   ],
+   "note": "Clear lobster at the bait (model 0.27)."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "18_ALHE_01_CW_20220607_GP071807_25172",
+  "source": "set2000",
+  "group": "18_ALHE_01_CW_20220607",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALHE_01_CW_20220607_GP071807_25172.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.56,
+     0.73
+    ]
+   ],
+   "note": "Clear banded lobster at the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "18_ALHE_01_CW_20220607_GP071807_26071",
+  "source": "set2000",
+  "group": "18_ALHE_01_CW_20220607",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALHE_01_CW_20220607_GP071807_26071.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.55,
+     0.62
+    ]
+   ],
+   "note": "Clear lobster above the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "18_ALRA_08_CW_20220616_GP060048_00000",
+  "source": "set2000",
+  "group": "18_ALRA_08_CW_20220616",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALRA_08_CW_20220616_GP060048_00000.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "test",
+  "fold": null,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.53,
+     0.53
+    ],
+    [
+     0.45,
+     0.21
+    ],
+    [
+     0.4,
+     0.92
+    ]
+   ],
+   "note": "Three clear lobsters: at the bait, above it, and at the bottom."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "18_ALRA_08_CW_20220616_GP060048_04495",
+  "source": "set2000",
+  "group": "18_ALRA_08_CW_20220616",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALRA_08_CW_20220616_GP060048_04495.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "test",
+  "fold": null,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.44,
+     0.3
+    ],
+    [
+     0.55,
+     0.04
+    ]
+   ],
+   "note": "Clear lobster on the bait and one at the top edge."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "18_ALRA_08_CW_20220616_GP060048_20677",
+  "source": "set2000",
+  "group": "18_ALRA_08_CW_20220616",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALRA_08_CW_20220616_GP060048_20677.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "test",
+  "fold": null,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.4,
+     0.33
+    ],
+    [
+     0.51,
+     0.18
+    ]
+   ],
+   "note": "Two clear lobsters on the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "18_ALRA_10_CW_20220623_GP050063_01798",
+  "source": "set2000",
+  "group": "18_ALRA_10_CW_20220623",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALRA_10_CW_20220623_GP050063_01798.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 0,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.49,
+     0.25
+    ]
+   ],
+   "note": "Segmented crustacean with walking legs beside the bait (model 0.50)."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "18_ALRA_12_CW_20220623_GP069667_14384",
+  "source": "set2000",
+  "group": "18_ALRA_12_CW_20220623",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALRA_12_CW_20220623_GP069667_14384.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.47,
+     0.24
+    ],
+    [
+     0.25,
+     0.45
+    ]
+   ],
+   "note": "Clear lobster at the bait with banded tail; second banded lobster on the left (model 0.17)."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "18_ALWH_03_CW_20220607_GP060518_09889",
+  "source": "set2000",
+  "group": "18_ALWH_03_CW_20220607",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALWH_03_CW_20220607_GP060518_09889.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "test",
+  "fold": null,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.55,
+     0.64
+    ]
+   ],
+   "note": "Clear lobster at the bait (model 0.49); left model box is a flatfish."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "18_ALWH_03_CW_20220607_GP060518_23374",
+  "source": "set2000",
+  "group": "18_ALWH_03_CW_20220607",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALWH_03_CW_20220607_GP060518_23374.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "test",
+  "fold": null,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.54,
+     0.67
+    ]
+   ],
+   "note": "Clear lobster under the bait (model 0.71); top box is a flatfish."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "18_ALWH_03_CW_20220607_GP060518_24273",
+  "source": "set2000",
+  "group": "18_ALWH_03_CW_20220607",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALWH_03_CW_20220607_GP060518_24273.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "test",
+  "fold": null,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.48,
+     0.75
+    ]
+   ],
+   "note": "Clear lobster at the bait (model 0.67)."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "18_ALWH_03_CW_20220607_GP060518_26071",
+  "source": "set2000",
+  "group": "18_ALWH_03_CW_20220607",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALWH_03_CW_20220607_GP060518_26071.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "test",
+  "fold": null,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.51,
+     0.75
+    ]
+   ],
+   "note": "Clear lobster at the bait (model 0.56); left box is a flatfish."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "18_ALWH_03_CW_20220607_GP060518_30566",
+  "source": "set2000",
+  "group": "18_ALWH_03_CW_20220607",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/18_ALWH_03_CW_20220607_GP060518_30566.png",
+  "label": "Set 2000/batch_2_2k_labels/18_ALWH_03_CW_20220607_GP060518_30566.txt",
+  "label_sha256": "326e258c1d086bdebec66eb8115572d852aba83a86c61f0778c57e4542784ac9",
+  "label_read": "raw",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "positive",
+  "boxes": [
+   [
+    0.565104,
+    0.472222,
+    0.0510417,
+    0.0703704
+   ],
+   [
+    0.822396,
+    0.966204,
+    0.078125,
+    0.0675926
+   ],
+   [
+    0.503646,
+    0.263889,
+    0.0760417,
+    0.15
+   ],
+   [
+    0.533594,
+    0.784722,
+    0.0473958,
+    0.113889
+   ],
+   [
+    0.34375,
+    0.59537,
+    0.104167,
+    0.112963
+   ],
+   [
+    0.761979,
+    0.233333,
+    0.0947917,
+    0.151852
+   ]
+  ],
+  "split": "test",
+  "fold": null,
+  "audit": {
+   "verdict": "box",
+   "confidence": "medium",
+   "points": [],
+   "note": "Some boxes cover only part of the lobster (the one below the bait)."
+  },
+  "exclusion": "audit found a wrong box - needs relabel"
+ },
+ {
+  "id": "19_BESU_01_CW_20220615_GP039664_02697",
+  "source": "set2000",
+  "group": "19_BESU_01_CW_20220615",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_BESU_01_CW_20220615_GP039664_02697.png",
+  "label": "Set 2000/batch_2_2k_labels/19_BESU_01_CW_20220615_GP039664_02697.txt",
+  "label_sha256": null,
+  "label_read": "audit_reference",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "positive",
+  "boxes": [
+   [
+    0.557813,
+    0.60463,
+    0.090625,
+    0.135185
+   ]
+  ],
+  "split": "val",
+  "fold": 1,
+  "audit": {
+   "verdict": "box",
+   "confidence": "low",
+   "points": [],
+   "note": "Box sits on empty seabed beside the bait; no lobster visible."
+  },
+  "exclusion": "audit found a wrong box - needs relabel"
+ },
+ {
+  "id": "19_BESU_01_CW_20220615_GP039664_03596",
+  "source": "set2000",
+  "group": "19_BESU_01_CW_20220615",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_BESU_01_CW_20220615_GP039664_03596.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 1,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.55,
+     0.86
+    ]
+   ],
+   "note": "Clear banded lobster at bottom centre (model 0.30)."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_BESU_01_CW_20220615_GP039664_30566",
+  "source": "set2000",
+  "group": "19_BESU_01_CW_20220615",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_BESU_01_CW_20220615_GP039664_30566.png",
+  "label": "Set 2000/batch_2_2k_labels/19_BESU_01_CW_20220615_GP039664_30566.txt",
+  "label_sha256": null,
+  "label_read": "audit_reference",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "positive",
+  "boxes": [
+   [
+    0.0140625,
+    0.940741,
+    0.028125,
+    0.118519
+   ]
+  ],
+  "split": "val",
+  "fold": 1,
+  "audit": {
+   "verdict": "box",
+   "confidence": "low",
+   "points": [
+    [
+     0.53,
+     0.35
+    ]
+   ],
+   "note": "Only box is a tiny one at the bottom-left corner; no lobster visible there."
+  },
+  "exclusion": "audit found a wrong box - needs relabel"
+ },
+ {
+  "id": "19_SUB1_02_CW_20220615_GP038236_11687",
+  "source": "set2000",
+  "group": "19_SUB1_02_CW_20220615",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB1_02_CW_20220615_GP038236_11687.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "test",
+  "fold": null,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.47,
+     0.42
+    ]
+   ],
+   "note": "Dark lobster with claws at the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_SUB1_02_CW_20220615_GP038236_14384",
+  "source": "set2000",
+  "group": "19_SUB1_02_CW_20220615",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB1_02_CW_20220615_GP038236_14384.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "test",
+  "fold": null,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.46,
+     0.43
+    ]
+   ],
+   "note": "Lobster with long antennae at the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_SUB1_02_CW_20220615_GP038236_21576",
+  "source": "set2000",
+  "group": "19_SUB1_02_CW_20220615",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB1_02_CW_20220615_GP038236_21576.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "test",
+  "fold": null,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.48,
+     0.4
+    ]
+   ],
+   "note": "Dark lobster with claw at the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_SUB1_02_CW_20220615_GP038236_27869",
+  "source": "set2000",
+  "group": "19_SUB1_02_CW_20220615",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB1_02_CW_20220615_GP038236_27869.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "test",
+  "fold": null,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.42,
+     0.43
+    ]
+   ],
+   "note": "Lobster with antennae at the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_SUB1_03_CW_20220621_GP081811_11687",
+  "source": "set2000",
+  "group": "19_SUB1_03_CW_20220621",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB1_03_CW_20220621_GP081811_11687.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 3,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.58,
+     0.6
+    ]
+   ],
+   "note": "Banded tail/body at the bait (model 0.25)."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_SUB1_09_CW_20220627_GP081638_00000",
+  "source": "set2000",
+  "group": "19_SUB1_09_CW_20220627",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB1_09_CW_20220627_GP081638_00000.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.49,
+     0.28
+    ]
+   ],
+   "note": "Banded lobster at the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_SUB1_09_CW_20220627_GP081638_01798",
+  "source": "set2000",
+  "group": "19_SUB1_09_CW_20220627",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB1_09_CW_20220627_GP081638_01798.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.47,
+     0.33
+    ]
+   ],
+   "note": "Banded lobster left of the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_SUB1_09_CW_20220627_GP081638_02697",
+  "source": "set2000",
+  "group": "19_SUB1_09_CW_20220627",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB1_09_CW_20220627_GP081638_02697.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.49,
+     0.34
+    ]
+   ],
+   "note": "Banded lobster at the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_SUB2_07_CW_20220622_GP020288_03596",
+  "source": "set2000",
+  "group": "19_SUB2_07_CW_20220622",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_03596.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.585,
+     0.52
+    ]
+   ],
+   "note": "Banded lobster against the right side of the bait (zoomed)."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_SUB2_07_CW_20220622_GP020288_17081",
+  "source": "set2000",
+  "group": "19_SUB2_07_CW_20220622",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_17081.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.568,
+     0.65
+    ]
+   ],
+   "note": "Banded tail below-right of the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_SUB2_07_CW_20220622_GP020288_18879",
+  "source": "set2000",
+  "group": "19_SUB2_07_CW_20220622",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_18879.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.518,
+     0.67
+    ]
+   ],
+   "note": "Banded body below the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_SUB2_07_CW_20220622_GP020288_22475",
+  "source": "set2000",
+  "group": "19_SUB2_07_CW_20220622",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_22475.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [
+    [
+     0.512,
+     0.65
+    ]
+   ],
+   "note": "Faint banding below the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "19_SUB2_07_CW_20220622_GP020288_23374",
+  "source": "set2000",
+  "group": "19_SUB2_07_CW_20220622",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_23374.png",
+  "label": "Set 2000/batch_2_2k_labels/19_SUB2_07_CW_20220622_GP020288_23374.txt",
+  "label_sha256": null,
+  "label_read": "audit_reference",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "positive",
+  "boxes": [
+   [
+    0.832812,
+    0.0828704,
+    0.107292,
+    0.162037
+   ]
+  ],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "box",
+   "confidence": "medium",
+   "points": [
+    [
+     0.55,
+     0.55
+    ]
+   ],
+   "note": "Only box is on the camera rig at top right; a banded lobster below the bait has no box."
+  },
+  "exclusion": "audit found a wrong box - needs relabel"
+ },
+ {
+  "id": "19_SUB2_07_CW_20220622_GP020288_24273",
+  "source": "set2000",
+  "group": "19_SUB2_07_CW_20220622",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_24273.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.562,
+     0.49
+    ]
+   ],
+   "note": "Banded body right of the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_SUB2_07_CW_20220622_GP020288_25172",
+  "source": "set2000",
+  "group": "19_SUB2_07_CW_20220622",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_25172.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.523,
+     0.67
+    ]
+   ],
+   "note": "Clear banded tail below the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_SUB2_07_CW_20220622_GP020288_26970",
+  "source": "set2000",
+  "group": "19_SUB2_07_CW_20220622",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_26970.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.5,
+     0.61
+    ]
+   ],
+   "note": "Banded body below-left of the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_SUB2_07_CW_20220622_GP020288_28768",
+  "source": "set2000",
+  "group": "19_SUB2_07_CW_20220622",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_28768.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.557,
+     0.56
+    ]
+   ],
+   "note": "Banded tail right-below of the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "19_SUB2_07_CW_20220622_GP020288_30566",
+  "source": "set2000",
+  "group": "19_SUB2_07_CW_20220622",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/19_SUB2_07_CW_20220622_GP020288_30566.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 3,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.613,
+     0.49
+    ]
+   ],
+   "note": "Clear lobster with legs right of the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "21_MACK_07_BW_20220812_GP029676_05391",
+  "source": "set2000",
+  "group": "21_MACK_07_BW_20220812",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/21_MACK_07_BW_20220812_GP029676_05391.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 4,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.34,
+     0.35
+    ],
+    [
+     0.08,
+     0.45
+    ]
+   ],
+   "note": "Banded lobster left of the bait (model 0.16); another at the far left."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "21_MACK_07_BW_20220812_GP029676_08386",
+  "source": "set2000",
+  "group": "21_MACK_07_BW_20220812",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/21_MACK_07_BW_20220812_GP029676_08386.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 4,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.4,
+     0.21
+    ],
+    [
+     0.08,
+     0.35
+    ]
+   ],
+   "note": "Banded lobster at the bait at top; another at far left."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "21_MACK_07_BW_20220812_GP029676_09584",
+  "source": "set2000",
+  "group": "21_MACK_07_BW_20220812",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/21_MACK_07_BW_20220812_GP029676_09584.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 4,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.36,
+     0.36
+    ],
+    [
+     0.51,
+     0.15
+    ],
+    [
+     0.08,
+     0.37
+    ]
+   ],
+   "note": "Several banded lobsters around the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "21_MACK_07_BW_20220812_GP029676_10782",
+  "source": "set2000",
+  "group": "21_MACK_07_BW_20220812",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/21_MACK_07_BW_20220812_GP029676_10782.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 4,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.46,
+     0.12
+    ],
+    [
+     0.18,
+     0.48
+    ],
+    [
+     0.56,
+     0.31
+    ]
+   ],
+   "note": "Lobster at top (model 0.36) plus others."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "21_MACK_07_BW_20220812_GP029676_11980",
+  "source": "set2000",
+  "group": "21_MACK_07_BW_20220812",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/21_MACK_07_BW_20220812_GP029676_11980.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "val",
+  "fold": 4,
+  "audit": {
+   "verdict": "unsure",
+   "confidence": "low",
+   "points": [],
+   "note": "Sediment cloud covers the bait area; large fish visible."
+  },
+  "exclusion": "assumed negative; audit verdict 'unsure' - needs boxes"
+ },
+ {
+  "id": "21_SUB6_07_BW_20220812_GP041647_00000",
+  "source": "set2000",
+  "group": "21_SUB6_07_BW_20220812",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/21_SUB6_07_BW_20220812_GP041647_00000.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.56,
+     0.46
+    ]
+   ],
+   "note": "Lobster body below the orange bait among fish."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "21_SUB6_07_BW_20220812_GP041647_00599",
+  "source": "set2000",
+  "group": "21_SUB6_07_BW_20220812",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/21_SUB6_07_BW_20220812_GP041647_00599.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.54,
+     0.5
+    ]
+   ],
+   "note": "Banded lobster below the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "21_SUB6_07_BW_20220812_GP041647_02396",
+  "source": "set2000",
+  "group": "21_SUB6_07_BW_20220812",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/21_SUB6_07_BW_20220812_GP041647_02396.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.54,
+     0.52
+    ]
+   ],
+   "note": "Clear lobster with claws below-left of the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "21_SUB6_07_BW_20220812_GP041647_03594",
+  "source": "set2000",
+  "group": "21_SUB6_07_BW_20220812",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/21_SUB6_07_BW_20220812_GP041647_03594.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.63,
+     0.09
+    ],
+    [
+     0.54,
+     0.5
+    ]
+   ],
+   "note": "Lobster at the top (model 0.60) and another below the bait; the 0.30 box is rocks."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "21_SUB6_07_BW_20220812_GP041647_06589",
+  "source": "set2000",
+  "group": "21_SUB6_07_BW_20220812",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/21_SUB6_07_BW_20220812_GP041647_06589.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.64,
+     0.1
+    ],
+    [
+     0.54,
+     0.51
+    ]
+   ],
+   "note": "Lobster at the top (model 0.20) and one below the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "21_SUB6_07_BW_20220812_GP041647_11980",
+  "source": "set2000",
+  "group": "21_SUB6_07_BW_20220812",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/21_SUB6_07_BW_20220812_GP041647_11980.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.59,
+     0.36
+    ]
+   ],
+   "note": "Lobster partly under the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "21_SUB6_07_BW_20220812_GP041647_13777",
+  "source": "set2000",
+  "group": "21_SUB6_07_BW_20220812",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/21_SUB6_07_BW_20220812_GP041647_13777.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 2,
+  "audit": {
+   "verdict": "present",
+   "confidence": "high",
+   "points": [
+    [
+     0.48,
+     0.23
+    ],
+    [
+     0.77,
+     0.33
+    ]
+   ],
+   "note": "Lobsters left of the bait and on the right."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ },
+ {
+  "id": "21_SUB6_09_BW_20220815_GP061825_05391",
+  "source": "set2000",
+  "group": "21_SUB6_09_BW_20220815",
+  "image": "Set 2000/batch_2 (2k - imgOnly)/21_SUB6_09_BW_20220815_GP061825_05391.png",
+  "label": null,
+  "label_sha256": null,
+  "label_read": "no_label_file",
+  "width": 1920,
+  "height": 1080,
+  "label_status": "assumed_negative",
+  "boxes": [],
+  "split": "train",
+  "fold": 1,
+  "audit": {
+   "verdict": "present",
+   "confidence": "medium",
+   "points": [
+    [
+     0.62,
+     0.88
+    ]
+   ],
+   "note": "Lobster at bottom right near the line; fish at the bait."
+  },
+  "exclusion": "assumed negative; audit verdict 'present' - needs boxes"
+ }
+]

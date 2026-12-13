@@ -162,13 +162,12 @@ st.caption(
 )
 
 with st.sidebar:
-    # The model decides the image type: E027 and E001 see raw images, E004 sees Harsh's enhanced
-    # copies of the same images (D-017). Each is shown only the image type it was evaluated on.
+    # The model decides the image type: each model is shown only the image type it was evaluated on
+    # (E027 and E001 raw images, E004 Harsh's enhanced copies, D-017).
     st.header("Model")
     chosen_model = MODELS[MODEL_LABELS.index(st.radio(
         "Detector", MODEL_LABELS, key=f"model_choice_{species.key}",
-        help="The first model is the species' current best. For lobster: E027 is the final model, "
-             "E001 the first baseline, and E004 is shown Harsh's enhanced images.",
+        help="The first model is the species' current best. E027 is the final lobster model.",
     ))]
     st.caption(chosen_model.description)
     st.caption(chosen_model.scores_note or recorded_scores(chosen_model.experiment_id).caption())

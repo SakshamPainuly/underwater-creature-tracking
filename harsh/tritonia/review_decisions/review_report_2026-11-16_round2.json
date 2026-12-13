@@ -1,0 +1,197 @@
+{
+  "decisions_sha": "e93f20ef5d481a2b",
+  "tally": {
+    "test": {
+      "slug": 238,
+      "unsure": 159,
+      "not": 78
+    },
+    "val": {
+      "slug": 228,
+      "unsure": 125,
+      "not": 99
+    },
+    "train": {
+      "unsure": 121,
+      "slug": 181,
+      "not": 58
+    }
+  },
+  "unknown_ids": [],
+  "added": {
+    "DEP_20240704_OHT_04_C2": {
+      "slugs": 46,
+      "points": 16318
+    },
+    "DEP_20240626_OHT_04_C5": {
+      "slugs": 80,
+      "points": 22866
+    },
+    "DEP_20240704_OHT_03_B1": {
+      "slugs": 95,
+      "points": 21051
+    },
+    "DEP_20240704_OHT_06_B4": {
+      "slugs": 42,
+      "points": 8542
+    },
+    "DEP_20240626_OHT_06_B1": {
+      "slugs": 46,
+      "points": 13354
+    },
+    "DEP_20240626_OHT_01_C2": {
+      "slugs": 47,
+      "points": 8852
+    },
+    "DEP_20240626_OHT_03_B3": {
+      "slugs": 22,
+      "points": 4928
+    },
+    "DEP_20240710_OHT_02_C5": {
+      "slugs": 42,
+      "points": 5634
+    },
+    "DEP_20240626_OHT_02_B4": {
+      "slugs": 18,
+      "points": 3846
+    },
+    "DEP_20240620_OHT_01_B4": {
+      "slugs": 2,
+      "points": 584
+    },
+    "DEP_20240704_OHT_01_C5": {
+      "slugs": 9,
+      "points": 1887
+    },
+    "DEP_20240710_OHT_04_B4": {
+      "slugs": 4,
+      "points": 695
+    },
+    "DEP_20240620_OHT_06_B1": {
+      "slugs": 11,
+      "points": 391
+    },
+    "DEP_20240620_OHT_03_C5": {
+      "slugs": 2,
+      "points": 66
+    }
+  },
+  "pseudo": {
+    "kept_reviewed": 181,
+    "dropped": 179,
+    "unreviewed": 0,
+    "keep_unreviewed": true
+  },
+  "scores": [
+    {
+      "tracks": "v2_selftrain_reviewed_val",
+      "labels": "original",
+      "IDF1": 0.1916,
+      "IDR": 0.3281,
+      "MOTA": -0.9114,
+      "precision": 0.3142,
+      "recall": 0.7619,
+      "click_recall": 0.7688,
+      "id_switches": 399
+    },
+    {
+      "tracks": "v2_selftrain_reviewed_val",
+      "labels": "corrected",
+      "IDF1": 0.5004,
+      "IDR": 0.4975,
+      "MOTA": 0.5496,
+      "precision": 0.7823,
+      "recall": 0.7731,
+      "click_recall": 0.7688,
+      "id_switches": 771
+    },
+    {
+      "tracks": "v2_selftrain_test",
+      "labels": "original",
+      "IDF1": 0.2558,
+      "IDR": 0.4305,
+      "MOTA": -0.9565,
+      "precision": 0.2998,
+      "recall": 0.7093,
+      "click_recall": 0.7188,
+      "id_switches": 362
+    },
+    {
+      "tracks": "v2_selftrain_test",
+      "labels": "corrected",
+      "IDF1": 0.6694,
+      "IDR": 0.6695,
+      "MOTA": 0.6217,
+      "precision": 0.814,
+      "recall": 0.8142,
+      "click_recall": 0.7188,
+      "id_switches": 609
+    },
+    {
+      "tracks": "v2_selftrain_val",
+      "labels": "original",
+      "IDF1": 0.2217,
+      "IDR": 0.3656,
+      "MOTA": -0.7494,
+      "precision": 0.3391,
+      "recall": 0.7792,
+      "click_recall": 0.7884,
+      "id_switches": 359
+    },
+    {
+      "tracks": "v2_selftrain_val",
+      "labels": "corrected",
+      "IDF1": 0.6042,
+      "IDR": 0.5852,
+      "MOTA": 0.6201,
+      "precision": 0.834,
+      "recall": 0.7815,
+      "click_recall": 0.7884,
+      "id_switches": 537
+    },
+    {
+      "tracks": "v2_test",
+      "labels": "original",
+      "IDF1": 0.1928,
+      "IDR": 0.2406,
+      "MOTA": -0.5031,
+      "precision": 0.3343,
+      "recall": 0.4999,
+      "click_recall": 0.5065,
+      "id_switches": 293
+    },
+    {
+      "tracks": "v2_test",
+      "labels": "corrected",
+      "IDF1": 0.4366,
+      "IDR": 0.3563,
+      "MOTA": 0.384,
+      "precision": 0.8086,
+      "recall": 0.511,
+      "click_recall": 0.5066,
+      "id_switches": 560
+    },
+    {
+      "tracks": "v2_val",
+      "labels": "original",
+      "IDF1": 0.2112,
+      "IDR": 0.273,
+      "MOTA": -0.4127,
+      "precision": 0.3723,
+      "recall": 0.59,
+      "click_recall": 0.6015,
+      "id_switches": 305
+    },
+    {
+      "tracks": "v2_val",
+      "labels": "corrected",
+      "IDF1": 0.4431,
+      "IDR": 0.365,
+      "MOTA": 0.4644,
+      "precision": 0.8641,
+      "recall": 0.5596,
+      "click_recall": 0.6015,
+      "id_switches": 661
+    }
+  ]
+}
