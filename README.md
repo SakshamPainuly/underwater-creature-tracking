@@ -9,7 +9,7 @@ paths, naming and label policies live in `src/dataset_audit/config.py`.
 | Folder | What it contains |
 |---|---|
 | [`src/`](src) | Pipeline code: data audit and split, dataset building, training and evaluation, detection, reporting |
-| [`scripts/`](scripts) | Commands that run each step, and the graphical interface (`gui_app.py`) |
+| [`scripts/`](scripts) | Commands that run each step, and the lobster interface (`gui_app.py`) |
 | [`tests/`](tests) | Automated tests |
 | [`configs/experiments/`](configs/experiments) | One settings file per training run |
 | [`notebooks/`](notebooks) | Colab and Kaggle notebooks used for training and testing |
@@ -17,36 +17,33 @@ paths, naming and label policies live in `src/dataset_audit/config.py`.
 | [`harsh/`](harsh) | Harsh's lobster and Tritonia sea-slug work, including the live tracker |
 | [`docs/`](docs) | Data card, decision log, experiment log, reports |
 
-The raw data is not in this repository. The lobster models are on the
-[Releases page](https://github.com/SakshamPainuly/underwater-creature-tracking/releases).
+The raw data is not in this repository.
 
 ## Run the GUI
 
-1. Download the repository (green **Code** button, then **Download ZIP**, and unzip it) or clone it.
-2. Download the lobster models [E027_best.pt](https://github.com/SakshamPainuly/underwater-creature-tracking/releases/download/lobster-models-v1/E027_best.pt) (53 MB, final model) and
-   [E001_best.pt](https://github.com/SakshamPainuly/underwater-creature-tracking/releases/download/lobster-models-v1/E001_best.pt) (20 MB, first baseline). Put both in a folder named `weights` at the top
-   of the repository.
-3. Install Python 3.10 or newer from python.org (on Windows, tick "Add python.exe to PATH").
-4. Open `harsh/tritonia/live/` and double-click `Start Live Tracker.bat` (Windows) or
-   `Start Live Tracker.command` (Mac). The first start installs what it needs and takes a few minutes.
-5. The browser opens http://127.0.0.1:8600. If the page is not ready yet, wait a moment and reload it.
-   Open the **Image detector** tab and upload an image.
+The lobster detector runs on an ordinary computer, without a GPU.
 
-The other tab, live sea-slug tracking, also needs Harsh's slug model and video clips (`harsh/README.md`).
-There is also a lobster-only Streamlit interface, `scripts/gui_app.py` (see Dependencies).
+1. Download the repository (green **Code** button, then **Download ZIP**, and unzip it) or clone it.
+2. Install Python 3.10 or newer from python.org (on Windows, tick "Add python.exe to PATH").
+3. Open the `scripts` folder and double-click `start_gui.bat` (Windows) or `start_gui.command` (Mac).
+   The first start installs the packages and downloads the final model, E027, which takes several minutes.
+4. The app opens in the browser. Choose the **Upload an image** tab and add an underwater image.
+
+The **Browse a source** tab needs the project's images, which are not in this repository. The model is also
+on the [Releases page](https://github.com/SakshamPainuly/underwater-creature-tracking/releases).
 
 Project rules for contributors and Claude Code: `CLAUDE.md`. Data card: `docs/DATASET.md`.
 Decisions: `docs/DECISIONS.md`. Experiments: `docs/EXPERIMENTS.md`.
 
 ## Status
 
-The lobster detector is trained, tuned and tested. Test scores on the six held-out sessions (v1 test split):
+The lobster detector is trained, tuned and tested. Its test score on the six held-out sessions (v1 test split):
 
 | Model | Data | mAP50 | mAP50-95 |
 |---|---|---|---|
-| E001: YOLO26s, first baseline | v1 | 0.8974 | 0.6832 |
-| E004: YOLO26s, enhanced images | v2 | 0.8734 | 0.6555 |
 | **E027: YOLO26l, final lobster model** | v4 | **0.9096** | **0.6966** |
+
+Earlier models and all comparisons are in docs/EXPERIMENTS.md.
 
 On a Swedish site kept out of training (Zenodo "sk"), E027 scored mAP50 0.5663 and mAP50-95 0.3892.
 The v1 test shares its sites, and mostly its dates, with the training data: it measures generalization
@@ -89,7 +86,7 @@ docs/                  data card, decision log, experiment log
   Never install it on the local PC.
 
 - Graphical interface (CPU, in a virtual environment): install as described in `requirements-gui.txt`,
-  then `streamlit run scripts/gui_app.py`. It needs the lobster models in `weights/` (see Run the GUI).
+  then `streamlit run scripts/gui_app.py`. The launchers in Run the GUI do both.
 
 ## Dataset versions
 
