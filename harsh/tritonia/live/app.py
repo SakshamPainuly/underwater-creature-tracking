@@ -22,6 +22,7 @@ from detector_api import MAX_UPLOAD_BYTES, bp as detector_bp
 
 HERE = Path(__file__).resolve().parent
 DEMO = HERE.parent / "unlabelled_results" / "local" / "live_demo"
+DEFAULT_WEIGHTS = DEMO / "slug_student_yolo11s.pt"  # not in git
 STREAM_PERIOD = 1 / 30
 BOOLS = {k for k, f in Settings.__dataclass_fields__.items() if f.type in ("bool", bool)}
 LIMITS = {"frame_step": (1, 30), "conf": (0.01, 0.95), "imgsz": (320, 1920), "max_fps": (0.5, 60.0)}
@@ -46,6 +47,16 @@ def clean(payload: dict, videos: list[str]) -> dict:
         else:
             raise ValueError(f"unknown setting {key}")
     return out
+
+
+def start_engine(engine: Engine) -> bool:
+    """Start live tracking if its model is there. Without it the page still opens and says what is missing."""
+    if not engine.weights.exists():
+        engine.stats.error = (f"Live tracking is off: no slug model at {engine.weights}. "
+                              "The Image detector tab works without it.")
+        return False
+    threading.Thread(target=engine.run, daemon=True).start()
+    return True
 
 
 def port_in_use(port: int) -> bool:
@@ -123,19 +134,20 @@ def create_app(engine: Engine) -> Flask:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--weights", type=Path, default=DEMO / "slug_student_yolo11s.pt")
+    ap.add_argument("--weights", type=Path, default=DEFAULT_WEIGHTS)
     ap.add_argument("--videos", type=Path, default=DEMO, help="folder of .mp4 clips")
     ap.add_argument("--device", default=None, help="cuda, mps or cpu (default: the GPU when available)")
     ap.add_argument("--port", type=int, default=8600)
     args = ap.parse_args()
-    if not args.weights.exists():
+    if args.weights != DEFAULT_WEIGHTS and not args.weights.exists():
         raise SystemExit(f"Model not found: {args.weights}")
     if port_in_use(args.port):
         raise SystemExit(f"Port {args.port} is busy: the tracker is probably already running. Open "
                          f"http://127.0.0.1:{args.port}, or stop the other copy (Ctrl+C in its window), "
                          f"or start this one with --port {args.port + 1}.")
     engine = Engine(args.weights, args.videos, args.device)
-    threading.Thread(target=engine.run, daemon=True).start()
+    if not start_engine(engine):
+        print(engine.stats.error)
     logging.getLogger("werkzeug").setLevel(logging.WARNING)  # no line per frame request
     print(f"Live tracker on http://127.0.0.1:{args.port}  (model {args.weights.name}, device {engine.device})")
     create_app(engine).run(host="127.0.0.1", port=args.port, threaded=True)

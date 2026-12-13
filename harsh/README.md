@@ -23,12 +23,13 @@ repository root, or the tab lists them as missing). For the sample images and th
 the bundle into `harsh/tritonia/live/detector/` and add the Tritonia entry.
 
 ### Run the live app
-- **Mac:** double-click `tritonia/live/Start Live Tracker.command` (expects Anaconda at `/opt/anaconda3`).
+- **Mac:** double-click `tritonia/live/Start Live Tracker.command` (uses Anaconda at `/opt/anaconda3` if it is there, else `python3`, which must be 3.10+).
 - **Windows:** install Python 3.10+ from python.org (tick "Add python.exe to PATH"), then double-click
   `tritonia\live\Start Live Tracker.bat`. The first start creates `.venv-live` and installs
-  `ultralytics` and `flask` (a few minutes); later starts open the browser at http://127.0.0.1:8600.
+  `ultralytics`, `flask` and `scipy` (a few minutes); later starts open the browser at http://127.0.0.1:8600.
 - The model and clips default to `tritonia/unlabelled_results/local/live_demo/` (not in git: get them
-  from Harsh), or pass `--weights` and `--videos` from a command prompt.
+  from Harsh). Without the model the app still opens: the Image detector tab works and live tracking is off.
+  You can also pass `--weights` and `--videos` from a command prompt.
 - GPU: the app uses an NVIDIA GPU (CUDA) or the Mac GPU when PyTorch can see one, else the CPU. On
   Windows, pip installs the CPU build of PyTorch; for an NVIDIA GPU install the CUDA build into
   `.venv-live` with the command from pytorch.org.

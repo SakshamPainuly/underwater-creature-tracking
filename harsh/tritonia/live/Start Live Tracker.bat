@@ -16,7 +16,7 @@ if not defined BASE (
   exit /b 1
 )
 %BASE% -m venv --system-site-packages .venv-live || goto setup_failed
-"%PY%" -m pip install -q ultralytics flask || goto setup_failed
+"%PY%" -m pip install -q ultralytics==8.4.155 flask scipy || goto setup_failed
 
 :run
 start "" /b "%PY%" -c "import time, webbrowser; time.sleep(4); webbrowser.open('http://127.0.0.1:8600')"
