@@ -6,3 +6,5 @@ data/processed/** -text
 # experiments/registry.csv: store and check them out byte-for-byte, or the recorded hashes stop
 # matching on machines with core.autocrlf=true.
 experiments/records/** -text
+scripts/start_gui.bat text eol=crlf
+scripts/start_gui.command text eol=lf
