@@ -229,7 +229,7 @@
     try { localStorage.setItem("deepsight-species", C.key); } catch { /* private window */ }
     $("#lob-csv").disabled = $("#lob-yolo").disabled = true;
     const first = C.models.find((m) => m.present);
-    if (!first) { fillSelects(); showEmpty(`No ${C.label} checkpoint found. Put its weights in tritonia/live/detector/weights/.`); return; }
+    if (!first) { fillSelects(); showEmpty(`No ${C.label} checkpoint found. Put its weights in ${C.weights_dir}.`); return; }
     fillSelects();
     if (!wired) { wire(); wired = true; }
     const src = Math.max(0, C.sources.findIndex((s) => !s.held_out && s.images.length));
