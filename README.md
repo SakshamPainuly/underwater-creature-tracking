@@ -6,9 +6,11 @@ paths, naming and label policies live in `src/dataset_audit/config.py`.
 
 ## Code listing
 
+**[Full code listing](docs/CODE_LISTING.md)**: the code files of the lobster detector, each with a link and a one-line description.
+
 | Folder | What it contains |
 |---|---|
-| [`src/`](src) | Pipeline code: data audit and split, dataset building, training and evaluation, detection, reporting |
+| [`src/`](src) | Pipeline code: data audit and split, dataset building, training and evaluation, detection, tracking, reporting |
 | [`scripts/`](scripts) | Commands that run each step, and the lobster interface (`gui_app.py`) |
 | [`tests/`](tests) | Automated tests |
 | [`configs/experiments/`](configs/experiments) | One settings file per training run |
