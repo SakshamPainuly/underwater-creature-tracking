@@ -17,13 +17,15 @@ paths, naming and label policies live in `src/dataset_audit/config.py`.
 | [`harsh/`](harsh) | Harsh's lobster and Tritonia sea-slug work, including the live tracker |
 | [`docs/`](docs) | Data card, decision log, experiment log, reports |
 
-The raw data and model weights are not in this repository.
+The raw data is not in this repository. The lobster models are on the
+[Releases page](https://github.com/SakshamPainuly/underwater-creature-tracking/releases).
 
 ## Run the GUI
 
 1. Download the repository (green **Code** button, then **Download ZIP**, and unzip it) or clone it.
-2. Put the lobster models `E027_best.pt` and `E001_best.pt` in a folder named `weights` at the top of the
-   repository. They are not in the repository: ask Saksham for them.
+2. Download the lobster models [E027_best.pt](https://github.com/SakshamPainuly/underwater-creature-tracking/releases/download/lobster-models-v1/E027_best.pt) (53 MB, final model) and
+   [E001_best.pt](https://github.com/SakshamPainuly/underwater-creature-tracking/releases/download/lobster-models-v1/E001_best.pt) (20 MB, first baseline). Put both in a folder named `weights` at the top
+   of the repository.
 3. Install Python 3.10 or newer from python.org (on Windows, tick "Add python.exe to PATH").
 4. Open `harsh/tritonia/live/` and double-click `Start Live Tracker.bat` (Windows) or
    `Start Live Tracker.command` (Mac). The first start installs what it needs and takes a few minutes.
@@ -87,7 +89,7 @@ docs/                  data card, decision log, experiment log
   Never install it on the local PC.
 
 - Graphical interface (CPU, in a virtual environment): install as described in `requirements-gui.txt`,
-  then `streamlit run scripts/gui_app.py`. It needs the model weights, which are stored outside the repository.
+  then `streamlit run scripts/gui_app.py`. It needs the lobster models in `weights/` (see Run the GUI).
 
 ## Dataset versions
 
