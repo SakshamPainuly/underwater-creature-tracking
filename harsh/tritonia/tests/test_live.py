@@ -16,7 +16,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "live"))
 
-from app import clean, create_app  # noqa: E402
+from app import clean, create_app, start_engine  # noqa: E402
 from engine import Engine, load_labels, match_labels  # noqa: E402
 
 W, H, N = 640, 360, 40
@@ -127,6 +127,17 @@ def test_detector_tab_opens_with_and_without_the_bundle():
     assert reply.status_code == 200, reply.get_json()
     assert reply.get_json()["key"] == "lobster"
     assert Path(reply.get_json()["weights_dir"]) == DETECTOR_ROOT / "weights"
+
+
+def test_page_opens_without_the_slug_model():
+    with tempfile.TemporaryDirectory() as d:
+        eng = Engine(Path(d) / "none.pt", Path(d), device="cpu")  # a fresh clone has no slug model
+        assert start_engine(eng) is False
+        client = create_app(eng).test_client()
+        page = client.get("/")
+        assert page.status_code == 200
+        page.close()
+        assert "Image detector" in client.get("/api/state").get_json()["stats"]["error"]
 
 
 if __name__ == "__main__":

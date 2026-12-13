@@ -19,6 +19,20 @@ paths, naming and label policies live in `src/dataset_audit/config.py`.
 
 The raw data and model weights are not in this repository.
 
+## Run the GUI
+
+1. Download the repository (green **Code** button, then **Download ZIP**, and unzip it) or clone it.
+2. Put the lobster models `E027_best.pt` and `E001_best.pt` in a folder named `weights` at the top of the
+   repository. They are not in the repository: ask Saksham for them.
+3. Install Python 3.10 or newer from python.org (on Windows, tick "Add python.exe to PATH").
+4. Open `harsh/tritonia/live/` and double-click `Start Live Tracker.bat` (Windows) or
+   `Start Live Tracker.command` (Mac). The first start installs what it needs and takes a few minutes.
+5. The browser opens http://127.0.0.1:8600. If the page is not ready yet, wait a moment and reload it.
+   Open the **Image detector** tab and upload an image.
+
+The other tab, live sea-slug tracking, also needs Harsh's slug model and video clips (`harsh/README.md`).
+There is also a lobster-only Streamlit interface, `scripts/gui_app.py` (see Dependencies).
+
 Project rules for contributors and Claude Code: `CLAUDE.md`. Data card: `docs/DATASET.md`.
 Decisions: `docs/DECISIONS.md`. Experiments: `docs/EXPERIMENTS.md`.
 

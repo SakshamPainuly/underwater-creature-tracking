@@ -312,8 +312,8 @@ function render(j) {
   const sel = $("#video-sel");
   if (sel.options.length !== j.videos.length) sel.innerHTML = j.videos.map((v) => `<option value="${v}">${nice(v)}</option>`).join("");
   sel.value = s.video;
-  if (!j.videos.length) showErr("No clips found. Put .mp4 files in tritonia/unlabelled_results/local/live_demo/.");
-  else if (st.error) showErr(st.error); else showErr("");
+  if (st.error) showErr(st.error);
+  else if (!j.videos.length) showErr("No clips found. Put .mp4 files in tritonia/unlabelled_results/local/live_demo/."); else showErr("");
   $("#play").textContent = s.playing ? "❚❚ Pause" : "▶ Play";
   $("#live").classList.toggle("on", s.playing); $("#live-txt").textContent = s.playing ? "LIVE" : "PAUSED";
   document.querySelectorAll("#fstep button").forEach((b) => b.setAttribute("aria-pressed", +b.dataset.v === s.frame_step));
